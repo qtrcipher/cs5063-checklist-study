@@ -1,0 +1,61 @@
+{
+  "paper_id": "forecasting-02",
+  "source_url": "https://arxiv.org/abs/2610.07324v1",
+  "source_anchors": [
+    {
+      "phrase": "Scale-Swap Intervention Experiment",
+      "pdf_pages": [
+        7,
+        24
+      ]
+    },
+    {
+      "phrase": "TSFM",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        16,
+        26
+      ]
+    },
+    {
+      "phrase": "We report two scale-independent metrics.",
+      "pdf_pages": [
+        8
+      ]
+    }
+  ],
+  "datasets": {
+    "M1": [],
+    "M3": [],
+    "M4": [],
+    "Tourism": [],
+    "Favorita": [],
+    "GIFT-Eval": []
+  },
+  "baselines": {
+    "Scale-contaminated loss": [],
+    "Seasonal Naive": [
+      "SeasonalNaive"
+    ]
+  },
+  "metrics": {
+    "MASE": [
+      "mean absolute scaled error"
+    ],
+    "Normalized MSE": [
+      "nMSE",
+      "normalized mean squared error"
+    ]
+  },
+  "published_procedure": "Four architectures Chronos2/Moirai-2.0/TimesFM2.5/PatchTST, 80,000 updates, four seeds; matching data order/init; held-out forecast regions; paired dataset-level t-test in scale-swap study with five seeds.",
+  "limitations": "Scale invariance is conditional on stated scaler/loss assumptions; aggregate frequency weighting differs from equal-dataset weighting.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

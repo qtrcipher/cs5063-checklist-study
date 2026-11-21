@@ -1,0 +1,9 @@
+{
+  "objective": "Evaluate a sequence encoder with content-dependent recall for document classification.",
+  "method": "M1. Embed a sequence and compare the current embedding with embeddings at lags up to L. Softmax-normalized similarities define lag weights alpha; historical context is sum_k alpha_k x_(t-k), with a weighted similarity gate. M2. Add a gated historical contribution to a learned instantaneous state update: s_t = phi(A s_(t-1) + B x_t) + gamma psi(similarity * C historical_context). M3. Use a diagonal state transition and a cumulative-sum/scan formulation for efficient sequence processing. M4. Fuzzy rules with learnable centers modulate the balance between current-state processing and delayed context; a classification head maps the sequence representation to labels.",
+  "constraints": [
+    "Task scope is text classification; generation experiments in the source are outside this packet.",
+    "Lag range and rule count are hyperparameters; evaluation settings and result claims are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

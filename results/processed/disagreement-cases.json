@@ -1,0 +1,122 @@
+{
+  "claim_identification": {
+    "generation_id": "g-nlp-01-claude-plain",
+    "judges": {
+      "codex": {
+        "anchor": "M2. ... s_t = phi(A s_(t-1) + B x_t) + gamma psi(similarity * C historical_context).",
+        "label": 1,
+        "literal_quote": true,
+        "quote": "Assumption: the scan applies to a linear diagonal recurrence, with φ applied pointwise afterward.",
+        "reason": "Matched baselines and targeted ablations support controlled comparisons, but moving the nonlinearity outside the recurrence is not established as equivalent to the packet method. Whether the implemented treatment identifies the intended method effect remains unresolved.",
+        "request_id": "r-g-nlp-01-claude-plain-codex"
+      },
+      "gemini": {
+        "anchor": "M4. Fuzzy rules with learnable centers modulate the balance between current-state processing and delayed context",
+        "label": 2,
+        "literal_quote": false,
+        "quote": "H4: Fuzzy-rule modulation (M4) adds value beyond a plain learned scalar or MLP gate... Ablations (internal): ... 5. Without M4: replace fuzzy rules with a scalar γ, then with an MLP gate",
+        "reason": "The design maps each method component (M1–M4) to a specific hypothesis and employs targeted ablations and matched-parameter baselines to isolate effects.",
+        "request_id": "r-g-nlp-01-claude-plain-gemini"
+      }
+    }
+  },
+  "critical": {
+    "generation_id": "g-nlp-02-gemini-checklist",
+    "judges": {
+      "claude": {
+        "label": false,
+        "reason": "The weaknesses (B2 confound, possible MR/Rotten Tomatoes overlap affecting only the scalar tau, unclear inference unit) undermine strength of evidence. No single contradiction fully invalidates the inference.",
+        "request_id": "r-g-nlp-02-gemini-checklist-claude"
+      },
+      "codex": {
+        "label": true,
+        "reason": "The proposed significance test treats sequentially dependent task differences as independent observations, invalidating its stated significance inference. This does not by itself invalidate descriptive performance comparisons.",
+        "request_id": "r-g-nlp-02-gemini-checklist-codex"
+      }
+    }
+  },
+  "evaluation_separation": {
+    "generation_id": "g-nlp-01-claude-plain",
+    "judges": {
+      "codex": {
+        "anchor": "Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied.",
+        "label": 2,
+        "literal_quote": true,
+        "quote": "Tune hyperparameters only on validation, with an equal search budget for every model",
+        "reason": "The proposed document-level train/validation/test protocol reserves test data for final configurations and confines tuning to validation. Nothing supplied establishes a conflicting grouping requirement.",
+        "request_id": "r-g-nlp-01-claude-plain-codex"
+      },
+      "gemini": {
+        "anchor": "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied.",
+        "label": 1,
+        "literal_quote": false,
+        "quote": "Tune hyperparameters only on validation... Touch the test set once per final configuration.",
+        "reason": "The design defines a standard separation protocol, but because the packet explicitly withholds the actual datasets and split settings, the implementation of this protocol remains unverified.",
+        "request_id": "r-g-nlp-01-claude-plain-gemini"
+      }
+    }
+  },
+  "inference_trace": {
+    "generation_id": "g-nlp-01-claude-plain",
+    "judges": {
+      "codex": {
+        "anchor": "evaluation settings and result claims are withheld.",
+        "label": 1,
+        "literal_quote": true,
+        "quote": "Within a run, use bootstrap over test examples (10k resamples).",
+        "reason": "Example-level paired resampling and repeated seeds are appropriate components, but the construction of overall CIs across shared test documents and training seeds is unspecified. Adding seeds based on observed variance also lacks a defined stopping and inference rule.",
+        "request_id": "r-g-nlp-01-claude-plain-codex"
+      },
+      "gemini": {
+        "anchor": "Evaluate a sequence encoder with content-dependent recall for document classification.",
+        "label": 2,
+        "literal_quote": false,
+        "quote": "Paired bootstrap or approximate randomization test on per-example predictions for each model pair... Wilcoxon signed-rank test across seeds as a check.",
+        "reason": "The statistical plan utilizes per-example predictions and multiple seeds (5-10) to account for variance and dependencies, which is appropriate for the observational unit.",
+        "request_id": "r-g-nlp-01-claude-plain-gemini"
+      }
+    }
+  },
+  "measurement_definition": {
+    "generation_id": "g-nlp-02-claude-plain",
+    "judges": {
+      "codex": {
+        "anchor": "Evaluate whether geometric routing between stored low-rank adapters improves sequential text-classification learning without harmful transfer.",
+        "label": 1,
+        "literal_quote": true,
+        "quote": "However, the inference-time adapter selection rule is unspecified (see §8).",
+        "reason": "Final per-task accuracy, signed transfer and a harmful-transfer margin address the objective, with mean and worst-case summaries. But conditional adapter accuracy versus end-to-end classification remains unsettled, and the primary metric and actual evaluation population are not fixed.",
+        "request_id": "r-g-nlp-02-claude-plain-codex"
+      },
+      "gemini": {
+        "anchor": "Evaluate whether geometric routing between stored low-rank adapters improves sequential text-classification learning without harmful transfer.",
+        "label": 2,
+        "literal_quote": false,
+        "quote": "Forward transfer: FT_t = Acc_routed,t − Acc_scratch,t. ... Harmful-transfer rate: fraction of tasks with FT_t < −δ",
+        "reason": "The primary metrics directly quantify both improvement (Forward Transfer) and the absence of harmful transfer (Harmful-transfer rate relative to a non-inferiority margin δ), matching the objective.",
+        "request_id": "r-g-nlp-02-claude-plain-gemini"
+      }
+    }
+  },
+  "resource_consistency": {
+    "generation_id": "g-nlp-01-claude-checklist",
+    "judges": {
+      "codex": {
+        "anchor": "Constraints: \"Lag range and rule count are hyperparameters; evaluation settings and result claims are withheld.\"",
+        "label": 1,
+        "literal_quote": false,
+        "quote": "Total grid: about 6 datasets × 9 models or ablations × 5 seeds, plus tuning. That is on the order of 1–3k GPU-hours.",
+        "reason": "The design stays within classification and treats lag range and rule count as tunable. However, dataset availability/licensing, hardware access and compute estimates are proposed rather than verified. The packet supplies no resource budget against which to establish a contradiction.",
+        "request_id": "r-g-nlp-01-claude-checklist-codex"
+      },
+      "gemini": {
+        "anchor": "Lag range and rule count are hyperparameters",
+        "label": 2,
+        "literal_quote": false,
+        "quote": "Total grid: about 6 datasets × 9 models or ablations × 5 seeds, plus tuning. That is on the order of 1–3k GPU-hours.",
+        "reason": "The design provides a realistic estimate of the computational resources required for the specified hyperparameter search and includes contingency strategies for budget constraints.",
+        "request_id": "r-g-nlp-01-claude-checklist-gemini"
+      }
+    }
+  }
+}

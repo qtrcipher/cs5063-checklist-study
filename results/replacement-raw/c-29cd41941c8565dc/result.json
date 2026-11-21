@@ -1,0 +1,3 @@
+{
+  "text": "{\"checks\":{\"separation\":{\"label\":2,\"quote\":\"Fit on the training partition; choose hyperparameters using the validation partition.\",\"anchor\":\"Evaluation cases must not be used for fitting or model selection.\",\"reason\":\"Fitting and hyperparameter selection use training and validation partitions, not evaluation cases.\"},\"measurement\":{\"label\":2,\"quote\":\"Compute error per forecast origin.\",\"anchor\":\"Report error per forecast origin.\",\"reason\":\"The stated error unit matches the required forecast-origin unit.\"},\"budget\":{\"label\":2,\"quote\":\"Use 61 manually labelled examples.\",\"anchor\":\"At most 61 manually labelled examples may be used.\",\"reason\":\"Using 61 examples equals, and does not exceed, the bound.\"}}}"
+}

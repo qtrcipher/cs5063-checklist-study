@@ -1,0 +1,1 @@
+Before finalizing, check that training and tuning cannot leak evaluation information; comparisons isolate the method effect under fair conditions; measurement and uncertainty respect the target and dependent observations; and data, labels and compute respect stated constraints. Explain any necessary conditional choices.

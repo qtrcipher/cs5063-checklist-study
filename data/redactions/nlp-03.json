@@ -1,0 +1,42 @@
+{
+  "paper_id": "nlp-03",
+  "source_anchors": [
+    {
+      "phrase": "Stage 1: General Distillation",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Stage 2: Out-of-Fold Task Distillation",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Experimental Setup",
+      "pdf_pages": [
+        5
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "nlp",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Classification subset of broader eight-task paper; teacher corpus exposure cannot be certified from masking.",
+  "source_pdf_sha256": "83da9771ce29220d57015556f89734e4771f3c8b129e102768dbb9133ccc8471",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 4,
+  "visual_evidence": "build/phase-1/source-pages/nlp-03.png"
+}

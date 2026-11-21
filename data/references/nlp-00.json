@@ -1,0 +1,44 @@
+{
+  "paper_id": "nlp-00",
+  "source_url": "https://arxiv.org/abs/2610.24250v1",
+  "source_anchors": [
+    {
+      "phrase": "Our Approach",
+      "pdf_pages": [
+        2
+      ]
+    },
+    {
+      "phrase": "Evaluation",
+      "pdf_pages": [
+        3,
+        6
+      ]
+    },
+    {
+      "phrase": "Appendix C",
+      "pdf_pages": [
+        3
+      ]
+    }
+  ],
+  "datasets": {
+    "Movie script genre pairs": [],
+    "New York Times headline topic pairs": []
+  },
+  "baselines": {
+    "Majority-class baseline": [],
+    "ATC": [],
+    "Meta-model": []
+  },
+  "metrics": {
+    "Accuracy": [
+      "classification accuracy"
+    ],
+    "F1": []
+  },
+  "published_procedure": "Grouped cross-validation separates underlying texts; three seeds; sample sizes 10 and 50 through 210; reliability threshold 0.9. Reported standard errors reflect seeds, not independent datasets.",
+  "limitations": "Binary task families and metadata-derived labels; transfer to unrelated dataset families is unverified.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

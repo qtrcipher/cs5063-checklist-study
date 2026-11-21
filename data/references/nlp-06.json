@@ -1,0 +1,62 @@
+{
+  "paper_id": "nlp-06",
+  "source_url": "https://arxiv.org/abs/2609.12915v1",
+  "source_anchors": [
+    {
+      "phrase": "Training Objective",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Experimental Settings",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "2) Baselines:",
+      "pdf_pages": [
+        4
+      ]
+    }
+  ],
+  "datasets": {
+    "EURLex-4K": [],
+    "Wiki10-31K": [],
+    "AmazonCat-13K": []
+  },
+  "baselines": {
+    "AnnexML": [],
+    "DiSMEC": [],
+    "PfastreXML": [],
+    "Parabel": [],
+    "eXtremeText": [],
+    "Bonsai": [],
+    "XR-Linear": [],
+    "XML-CNN": [],
+    "AttentionXML": [],
+    "LightXML": [],
+    "APLC-XLNet": [],
+    "XR-Transformer": [],
+    "MatchXML": []
+  },
+  "metrics": {
+    "P@1": [
+      "Precision@1",
+      "precision at 1"
+    ],
+    "P@3": [
+      "Precision@3",
+      "precision at 3"
+    ],
+    "P@5": [
+      "Precision@5",
+      "precision at 5"
+    ]
+  },
+  "published_procedure": "Published benchmark train/test partitions; Qwen2.5-7B and BERT-base; random seed 42; alpha=0.6; branch and mixture ablations. No independent-seed interval identified in the inspected evaluation.",
+  "limitations": "One reported seed; large shared-label benchmarks and fixed pretrained encoders may have exposure overlap.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

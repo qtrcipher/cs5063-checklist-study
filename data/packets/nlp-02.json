@@ -1,0 +1,9 @@
+{
+  "objective": "Evaluate whether geometric routing between stored low-rank adapters improves sequential text-classification learning without harmful transfer.",
+  "method": "M1. Keep a frozen language-model backbone and store a separate trained LoRA adapter for each prior task. M2. Train the incoming adapter for one epoch, then compare its weights with stored adapters in a common SVD space. Flatten and center prior adapter weights, retaining enough singular directions to explain 60% of variance; project weights into that basis and concatenate projections as a task fingerprint. M3. Rank prior experts by angular distance arccos(dot(u,v)/(norm(u) norm(v))). Average the three nearest angles. Below a routing threshold, initialize the new adapter from the nearest expert; otherwise initialize it afresh. M4. Train to completion and add the resulting adapter to memory.",
+  "constraints": [
+    "Prior adapters must remain isolated; the router uses adapter geometry rather than supplied task identities.",
+    "The empirically chosen angular threshold and evaluation tasks are withheld; select and validate them without evaluation leakage.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

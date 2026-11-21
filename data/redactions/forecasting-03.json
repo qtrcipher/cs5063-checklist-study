@@ -1,0 +1,48 @@
+{
+  "paper_id": "forecasting-03",
+  "source_anchors": [
+    {
+      "phrase": "P ROBLEM F ORMULATION",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "C ONTINUOUS -T IME I NTEGRAL ATTENTION",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "E XPERIMENTAL S ETTINGS",
+      "pdf_pages": [
+        6
+      ]
+    },
+    {
+      "phrase": "H YPERPARAMETER T UNING",
+      "pdf_pages": [
+        16
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "forecasting",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Shared static auxiliary context and known-future features constrain applicability; observed accuracy does not demonstrate causal exogenous effects.",
+  "source_pdf_sha256": "66a3ba26f12610b7443555777861fab234b0638ad11fd0bf6c6b30f13a08ff84",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 5,
+  "visual_evidence": "build/phase-1/source-pages/forecasting-03.png"
+}

@@ -1,0 +1,36 @@
+{
+  "paper_id": "nlp-04",
+  "source_url": "https://arxiv.org/abs/2609.39869v1",
+  "source_anchors": [
+    {
+      "phrase": "G RAMMAR RL",
+      "pdf_pages": [
+        1,
+        4,
+        20
+      ]
+    },
+    {
+      "phrase": "E XPERIMENTAL S ETUP",
+      "pdf_pages": [
+        6
+      ]
+    }
+  ],
+  "datasets": {
+    "Web of Science": []
+  },
+  "baselines": {
+    "Grammar-constrained greedy decoding": [],
+    "Grammar-constrained beam search": [],
+    "Direct-only reward": [],
+    "Reverse-only reward": []
+  },
+  "metrics": {
+    "Hierarchical F1": []
+  },
+  "published_procedure": "2,000-example classification test sets, 10 sampled test sets after one training run per configuration; three model sizes; one fixed few-shot example. Test-set sampling is not independent training replication.",
+  "limitations": "Syntactic validity is distinct from semantic quality; fixed grammars and repeated test subsets constrain generalization.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

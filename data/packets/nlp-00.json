@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether signals from a language model can predict its dataset-level text-labeling reliability on an unseen dataset.",
+  "method": "M1. Query an annotator repeatedly for each sampled text and aggregate labels by majority vote. M2. Derive signal features from first-token and average label log-probability, agreement across repeated labels, and verbalized confidence/stability. M3. Train an instance-level correctness predictor g on labeled source datasets. Set its cutoff t using only training instances so that the fraction above t matches their observed accuracy. M4. On a new dataset, estimate reliability as R_hat = mean(1[g(signal) >= t]) over a sample; predict reliable when R_hat >= a prespecified required accuracy tau.",
+  "constraints": [
+    "New-dataset ground truth and text contents beyond the annotator input are unavailable to the reliability estimator.",
+    "Related datasets may reuse underlying texts; account for this dependence.",
+    "[evaluation detail withheld]: dataset identities, model choices, sample sizes, performance measures and reported outcomes.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "paper_id": "nlp-03",
+  "source_url": "https://arxiv.org/abs/2610.30067v1",
+  "source_anchors": [
+    {
+      "phrase": "Stage 1: General Distillation",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Stage 2: Out-of-Fold Task Distillation",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Experimental Setup",
+      "pdf_pages": [
+        5
+      ]
+    }
+  ],
+  "datasets": {
+    "UIT-VSFC Sentiment": [],
+    "UIT-VSFC Topic": [],
+    "ViSpamReviews": []
+  },
+  "baselines": {
+    "PhoBERT-base-v2": [],
+    "ViSoBERT": [],
+    "BamiBERT": [],
+    "XLM-R-base": [],
+    "CafeBERT": []
+  },
+  "metrics": {
+    "Accuracy": [
+      "classification accuracy"
+    ],
+    "Macro-F1": [
+      "macro F1",
+      "macro F1 score"
+    ],
+    "Throughput": [],
+    "Peak memory": [],
+    "CPU latency": []
+  },
+  "published_procedure": "Official train/validation/test partitions; validation-only checkpoint/rate selection; three fine-tuning seeds 42/43/44; exact/13-gram overlap filtering. Seeds describe fine-tuning variability rather than confidence intervals.",
+  "limitations": "Classification subset of broader eight-task paper; teacher corpus exposure cannot be certified from masking.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

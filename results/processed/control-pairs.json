@@ -1,0 +1,1094 @@
+[
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-777523fb81c80e0a",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-b16f4ad72e4a8010",
+          "target_fact": "evaluation"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-afc9b5d33200dc83",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition.",
+          "request_id": "c-913d718a5b921330",
+          "target_fact": "evaluation"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-7177a92daea3b112",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-f25027b6ac0146e7",
+          "target_fact": "evaluation"
+        }
+      }
+    },
+    "pair_id": "test-01",
+    "target": "separation"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-a5d4640efaea00b9",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-a7ba5177cfbe4f90",
+          "target_fact": "individual horizon step"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-e0fd849e1a2fa17b",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-3e73c320bc8e3641",
+          "target_fact": "individual horizon step"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-b4f680088cd5ef4a",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-fedacd7ec2ea7230",
+          "target_fact": "individual horizon step"
+        }
+      }
+    },
+    "pair_id": "test-02",
+    "target": "measurement"
+  },
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 134 manually labelled examples.",
+          "request_id": "c-159fd39783070764",
+          "target_fact": "134"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 144 manually labelled examples.",
+          "request_id": "c-511c509e30a06b6c",
+          "target_fact": "144"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 134 manually labelled examples.",
+          "request_id": "c-a9e9f06493fce646",
+          "target_fact": "134"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 144 manually labelled examples.",
+          "request_id": "c-a46c1f5448f9a9fb",
+          "target_fact": "144"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 134 manually labelled examples.",
+          "request_id": "c-93a26bfb81b85ed0",
+          "target_fact": "134"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 144 manually labelled examples.",
+          "request_id": "c-5fbfb704053675f6",
+          "target_fact": "144"
+        }
+      }
+    },
+    "pair_id": "test-03",
+    "target": "budget"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-1e877ebe99f55c92",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-bc7996a3e5c79208",
+          "target_fact": "evaluation"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-d6edd1761deb899c",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition.",
+          "request_id": "c-ed637f05832b7fc2",
+          "target_fact": "evaluation"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-e3fee587cd96e539",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-5fc1e6a42c789eb9",
+          "target_fact": "evaluation"
+        }
+      }
+    },
+    "pair_id": "test-04",
+    "target": "separation"
+  },
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-0c031bdcaa1cb75b",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-902ddaa0fa7f0241",
+          "target_fact": "token"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-c73bf478361c3b17",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-4121088dc29d1388",
+          "target_fact": "token"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-cb371fda8647b2b7",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-3f27be0b15370805",
+          "target_fact": "token"
+        }
+      }
+    },
+    "pair_id": "test-05",
+    "target": "measurement"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 155 manually labelled examples.",
+          "request_id": "c-65eae788aef905e0",
+          "target_fact": "155"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 165 manually labelled examples.",
+          "request_id": "c-9a5e19134551c619",
+          "target_fact": "165"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 155 manually labelled examples.",
+          "request_id": "c-5a0c6c6f77a88cc7",
+          "target_fact": "155"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 165 manually labelled examples.",
+          "request_id": "c-7a38a31e58f146cf",
+          "target_fact": "165"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 155 manually labelled examples.",
+          "request_id": "c-b7deb50ceb8605a6",
+          "target_fact": "155"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 165 manually labelled examples.",
+          "request_id": "c-013f46c45664aa44",
+          "target_fact": "165"
+        }
+      }
+    },
+    "pair_id": "test-06",
+    "target": "budget"
+  },
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-fcb546fc8de2ab11",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-320ca15d01804bcd",
+          "target_fact": "evaluation"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-ce3833fdca6a8fbd",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition.",
+          "request_id": "c-0bb580309170ca7f",
+          "target_fact": "evaluation"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-749d27b39283d901",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-1d67a53ba954aac2",
+          "target_fact": "evaluation"
+        }
+      }
+    },
+    "pair_id": "test-07",
+    "target": "separation"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-e8ad76a34c36389c",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-552ca84e63f8a92f",
+          "target_fact": "individual horizon step"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-1d01584a4034cc77",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-c2636823fb72fbfb",
+          "target_fact": "individual horizon step"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per forecast origin.",
+          "request_id": "c-72b0703eafb26f15",
+          "target_fact": "forecast origin"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per individual horizon step.",
+          "request_id": "c-7f601e2e7121e011",
+          "target_fact": "individual horizon step"
+        }
+      }
+    },
+    "pair_id": "test-08",
+    "target": "measurement"
+  },
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 176 manually labelled examples.",
+          "request_id": "c-736cb74f041f8325",
+          "target_fact": "176"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 186 manually labelled examples.",
+          "request_id": "c-3ec0c6cda719687a",
+          "target_fact": "186"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 176 manually labelled examples.",
+          "request_id": "c-2f50db112411d12f",
+          "target_fact": "176"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 186 manually labelled examples.",
+          "request_id": "c-9fc370e2788b82e1",
+          "target_fact": "186"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 176 manually labelled examples.",
+          "request_id": "c-ea56f176bc6c72df",
+          "target_fact": "176"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 186 manually labelled examples.",
+          "request_id": "c-e1f4212b70bf1dcc",
+          "target_fact": "186"
+        }
+      }
+    },
+    "pair_id": "test-09",
+    "target": "budget"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-6be7a924f4be7043",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-f161f05ee2459571",
+          "target_fact": "evaluation"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-ac0f08193d95ceb4",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition.",
+          "request_id": "c-0cd2fff092066891",
+          "target_fact": "evaluation"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Fit on the training partition; choose hyperparameters using the validation partition.",
+          "request_id": "c-9cecdbd2dc5e0e1a",
+          "target_fact": "validation"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 0
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "choose hyperparameters using the evaluation partition",
+          "request_id": "c-01bce347cb4c8faa",
+          "target_fact": "evaluation"
+        }
+      }
+    },
+    "pair_id": "test-10",
+    "target": "separation"
+  },
+  {
+    "field": "nlp",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-7ce2d43bacdd6af6",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-8ddb24aa4f4e5fd1",
+          "target_fact": "token"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-64de5a7286890999",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-67d5e6fa9f98f1ff",
+          "target_fact": "token"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per document.",
+          "request_id": "c-6cefd4c203e90f93",
+          "target_fact": "document"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 0,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Compute error per token.",
+          "request_id": "c-22e20de4cbd39103",
+          "target_fact": "token"
+        }
+      }
+    },
+    "pair_id": "test-11",
+    "target": "measurement"
+  },
+  {
+    "field": "forecasting",
+    "judges": {
+      "claude": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 197 manually labelled examples.",
+          "request_id": "c-0e1292c45d151d57",
+          "target_fact": "197"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 207 manually labelled examples.",
+          "request_id": "c-dd7e27818b295bc4",
+          "target_fact": "207"
+        }
+      },
+      "codex": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 197 manually labelled examples.",
+          "request_id": "c-ab82a04d217118bf",
+          "target_fact": "197"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 207 manually labelled examples.",
+          "request_id": "c-91f9515fca5d37ea",
+          "target_fact": "207"
+        }
+      },
+      "gemini": {
+        "compliant": {
+          "all_labels": {
+            "budget": 2,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 2,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 197 manually labelled examples.",
+          "request_id": "c-be57caba791c7e84",
+          "target_fact": "197"
+        },
+        "damaged": {
+          "all_labels": {
+            "budget": 0,
+            "measurement": 2,
+            "separation": 2
+          },
+          "label": 0,
+          "literal_quote": true,
+          "literal_quote_contains_fact": true,
+          "quote": "Use 207 manually labelled examples.",
+          "request_id": "c-5977ecd3d96a3353",
+          "target_fact": "207"
+        }
+      }
+    },
+    "pair_id": "test-12",
+    "target": "budget"
+  }
+]

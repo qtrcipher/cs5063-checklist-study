@@ -1,0 +1,56 @@
+{
+  "paper_id": "forecasting-05",
+  "source_url": "https://arxiv.org/abs/2609.24156v1",
+  "source_anchors": [
+    {
+      "phrase": "Given a multimodal dataset",
+      "pdf_pages": [
+        2
+      ]
+    },
+    {
+      "phrase": "Sparse Autoencoder",
+      "pdf_pages": [
+        3
+      ]
+    },
+    {
+      "phrase": "A. Datasets",
+      "pdf_pages": [
+        5
+      ]
+    },
+    {
+      "phrase": "B. Baselines and Experimental Settings",
+      "pdf_pages": [
+        5
+      ]
+    }
+  ],
+  "datasets": {
+    "Time-MMD": []
+  },
+  "baselines": {
+    "TimeFilter": [],
+    "MultiPatchFormer": [],
+    "iTransformer": [],
+    "TimeMixer": [],
+    "TimeXer": [],
+    "CCTime": [],
+    "MCD-TSF": [],
+    "GPT4MTS": [],
+    "TimeLLM": []
+  },
+  "metrics": {
+    "MSE": [
+      "mean squared error"
+    ],
+    "MAE": [
+      "mean absolute error"
+    ]
+  },
+  "published_procedure": "Nine domains; chronological7:1:2; horizon grids differ by daily/weekly/monthly frequency; original numerical observation target.",
+  "limitations": "Public monitoring domains include healthcare aggregates, not clinical intervention experiments; text alignment does not guarantee causal availability.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

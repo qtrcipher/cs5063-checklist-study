@@ -1,0 +1,62 @@
+{
+  "paper_id": "forecasting-04",
+  "source_url": "https://arxiv.org/abs/2610.12240v1",
+  "source_anchors": [
+    {
+      "phrase": "Conditional Parameter Generation",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ]
+    },
+    {
+      "phrase": "LoRA Injection and Initialization",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Experimental Setup",
+      "pdf_pages": [
+        5
+      ]
+    }
+  ],
+  "datasets": {
+    "ETTh1": [],
+    "ETTh2": [],
+    "ETTm1": [],
+    "ETTm2": [],
+    "Weather": [],
+    "Exchange": []
+  },
+  "baselines": {
+    "Chronos-BoltB": [],
+    "MOMENT": [],
+    "TTMB": [],
+    "MoiraiB": [],
+    "TimesFM": [],
+    "Static LoRA": []
+  },
+  "metrics": {
+    "MSE": [
+      "mean squared error"
+    ],
+    "MAE": [
+      "mean absolute error"
+    ]
+  },
+  "published_procedure": "GiftEvalPretrain excludes ETT/Weather/Exchange; frozen Chronos-Bolt-base; context512/horizon64; chronological splits; main seed1, input/update pairing sensitivity over seeds1/43/2021; validation selection.",
+  "limitations": "Backbone pretraining overlap is separate from generator pretraining; some zero-shot results omitted by source for exposure.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

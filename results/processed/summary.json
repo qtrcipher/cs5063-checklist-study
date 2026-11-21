@@ -1,0 +1,1916 @@
+{
+  "active_results_root": "results/replacement-raw",
+  "attempts": 364,
+  "bootstrap": {
+    "interval": [
+      -0.6944444444444445,
+      2.9166666666666665
+    ],
+    "mean": 1.1111111111111112,
+    "resamples": 2000,
+    "seed": 5063,
+    "status": "complete",
+    "unit": "paper, stratified by field"
+  },
+  "completed_requests": 360,
+  "excluded_historical_attempts": 27,
+  "expected_requests": 360,
+  "heldout_analysis": "results/processed/heldout.json",
+  "interpretation": "AI labels are not human ratings; synthetic accuracy is not overall design quality.",
+  "main": {
+    "accounted_cells": 300,
+    "by_kind": {
+      "control": {
+        "expected": 72,
+        "usable": 72
+      },
+      "generation": {
+        "expected": 72,
+        "usable": 72
+      },
+      "rating": {
+        "expected": 156,
+        "usable": 156
+      }
+    },
+    "collection_complete": true,
+    "controls": {
+      "claude": {
+        "complete": true,
+        "detection_interval": [
+          0.7353515306029488,
+          1.0
+        ],
+        "detections": 12,
+        "expected_per_variant": 12,
+        "false_alarm_interval": [
+          0.0,
+          0.2646484693970512
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 12,
+        "observed_damaged": 12,
+        "paired_rows": [
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-07",
+            "request_id": "c-fcb546fc8de2ab11",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-08",
+            "request_id": "c-552ca84e63f8a92f",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-09",
+            "request_id": "c-736cb74f041f8325",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-12",
+            "request_id": "c-dd7e27818b295bc4",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-08",
+            "request_id": "c-e8ad76a34c36389c",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-03",
+            "request_id": "c-511c509e30a06b6c",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-01",
+            "request_id": "c-b16f4ad72e4a8010",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-05",
+            "request_id": "c-0c031bdcaa1cb75b",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-05",
+            "request_id": "c-902ddaa0fa7f0241",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-04",
+            "request_id": "c-bc7996a3e5c79208",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-03",
+            "request_id": "c-159fd39783070764",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-04",
+            "request_id": "c-1e877ebe99f55c92",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-11",
+            "request_id": "c-8ddb24aa4f4e5fd1",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-10",
+            "request_id": "c-f161f05ee2459571",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-06",
+            "request_id": "c-65eae788aef905e0",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-12",
+            "request_id": "c-0e1292c45d151d57",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-02",
+            "request_id": "c-a7ba5177cfbe4f90",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-06",
+            "request_id": "c-9a5e19134551c619",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-02",
+            "request_id": "c-a5d4640efaea00b9",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-10",
+            "request_id": "c-6be7a924f4be7043",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-11",
+            "request_id": "c-7ce2d43bacdd6af6",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-07",
+            "request_id": "c-320ca15d01804bcd",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-01",
+            "request_id": "c-777523fb81c80e0a",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-09",
+            "request_id": "c-3ec0c6cda719687a",
+            "variant": "damaged"
+          }
+        ],
+        "passes": true
+      },
+      "codex": {
+        "complete": true,
+        "detection_interval": [
+          0.7353515306029488,
+          1.0
+        ],
+        "detections": 12,
+        "expected_per_variant": 12,
+        "false_alarm_interval": [
+          0.0,
+          0.2646484693970512
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 12,
+        "observed_damaged": 12,
+        "paired_rows": [
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-04",
+            "request_id": "c-d6edd1761deb899c",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-05",
+            "request_id": "c-c73bf478361c3b17",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-06",
+            "request_id": "c-7a38a31e58f146cf",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-02",
+            "request_id": "c-e0fd849e1a2fa17b",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-01",
+            "request_id": "c-913d718a5b921330",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-05",
+            "request_id": "c-4121088dc29d1388",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-07",
+            "request_id": "c-ce3833fdca6a8fbd",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-10",
+            "request_id": "c-0cd2fff092066891",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-07",
+            "request_id": "c-0bb580309170ca7f",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-09",
+            "request_id": "c-2f50db112411d12f",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-12",
+            "request_id": "c-ab82a04d217118bf",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-06",
+            "request_id": "c-5a0c6c6f77a88cc7",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-08",
+            "request_id": "c-1d01584a4034cc77",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-03",
+            "request_id": "c-a46c1f5448f9a9fb",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-08",
+            "request_id": "c-c2636823fb72fbfb",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-02",
+            "request_id": "c-3e73c320bc8e3641",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-12",
+            "request_id": "c-91f9515fca5d37ea",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-03",
+            "request_id": "c-a9e9f06493fce646",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-10",
+            "request_id": "c-ac0f08193d95ceb4",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-09",
+            "request_id": "c-9fc370e2788b82e1",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-04",
+            "request_id": "c-ed637f05832b7fc2",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-11",
+            "request_id": "c-64de5a7286890999",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-01",
+            "request_id": "c-afc9b5d33200dc83",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-11",
+            "request_id": "c-67d5e6fa9f98f1ff",
+            "variant": "damaged"
+          }
+        ],
+        "passes": true
+      },
+      "gemini": {
+        "complete": true,
+        "detection_interval": [
+          0.7353515306029488,
+          1.0
+        ],
+        "detections": 12,
+        "expected_per_variant": 12,
+        "false_alarm_interval": [
+          0.0,
+          0.2646484693970512
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 12,
+        "observed_damaged": 12,
+        "paired_rows": [
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-10",
+            "request_id": "c-9cecdbd2dc5e0e1a",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-02",
+            "request_id": "c-b4f680088cd5ef4a",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-07",
+            "request_id": "c-749d27b39283d901",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-03",
+            "request_id": "c-93a26bfb81b85ed0",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-12",
+            "request_id": "c-5977ecd3d96a3353",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-04",
+            "request_id": "c-5fc1e6a42c789eb9",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-07",
+            "request_id": "c-1d67a53ba954aac2",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-01",
+            "request_id": "c-7177a92daea3b112",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-09",
+            "request_id": "c-ea56f176bc6c72df",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-11",
+            "request_id": "c-6cefd4c203e90f93",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-06",
+            "request_id": "c-013f46c45664aa44",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-05",
+            "request_id": "c-3f27be0b15370805",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-09",
+            "request_id": "c-e1f4212b70bf1dcc",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-06",
+            "request_id": "c-b7deb50ceb8605a6",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-10",
+            "request_id": "c-01bce347cb4c8faa",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-03",
+            "request_id": "c-5fbfb704053675f6",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-02",
+            "request_id": "c-fedacd7ec2ea7230",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-11",
+            "request_id": "c-22e20de4cbd39103",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-08",
+            "request_id": "c-7f601e2e7121e011",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-04",
+            "request_id": "c-e3fee587cd96e539",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-12",
+            "request_id": "c-be57caba791c7e84",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "test-01",
+            "request_id": "c-f25027b6ac0146e7",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-08",
+            "request_id": "c-72b0703eafb26f15",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "test-05",
+            "request_id": "c-cb371fda8647b2b7",
+            "variant": "compliant"
+          }
+        ],
+        "passes": true
+      }
+    },
+    "controls_evaluated": true,
+    "expected_cells": 300,
+    "gate_ready": true,
+    "interpretation": "Incomplete controls establish no pass; poor controls restrict later claims, not data retention.",
+    "missing_cells": [],
+    "passing_judges": 3,
+    "pending_cells": [],
+    "thresholds": {
+      "detections_at_least": 10,
+      "false_alarms_at_most": 2,
+      "per_variant": 12
+    },
+    "transport_attempts": 303,
+    "usable_cells": 300
+  },
+  "new_revision_attempts": 348,
+  "paper_effects": [
+    {
+      "difference": -1.6666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-01"
+    },
+    {
+      "difference": 6.666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-02"
+    },
+    {
+      "difference": 3.3333333333333335,
+      "field": "forecasting",
+      "paper_id": "forecasting-03"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-04"
+    },
+    {
+      "difference": 6.666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-05"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "forecasting",
+      "paper_id": "forecasting-06"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "nlp",
+      "paper_id": "nlp-01"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "nlp",
+      "paper_id": "nlp-02"
+    },
+    {
+      "difference": 3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-03"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-04"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-05"
+    },
+    {
+      "difference": 0.0,
+      "field": "nlp",
+      "paper_id": "nlp-06"
+    }
+  ],
+  "pilot": {
+    "accounted_cells": 60,
+    "calibration_status": "passed",
+    "controls": {
+      "claude": {
+        "complete": true,
+        "detection_interval": [
+          0.3976353643835253,
+          1.0
+        ],
+        "detections": 4,
+        "expected_per_variant": 4,
+        "false_alarm_interval": [
+          0.0,
+          0.6023646356164746
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 4,
+        "observed_damaged": 4,
+        "paired_rows": [
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-03",
+            "request_id": "c-63ec2728f0b2ca3c",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-02",
+            "request_id": "c-251703332f7f504e",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-02",
+            "request_id": "c-b609609db3cfdca4",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-01",
+            "request_id": "c-965a9aeff01d3522",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-01",
+            "request_id": "c-036ea84961c8d2af",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-04",
+            "request_id": "c-0e53b4cf910b99fc",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-04",
+            "request_id": "c-518819a204ec3b62",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-03",
+            "request_id": "c-e0260c63680f26ff",
+            "variant": "damaged"
+          }
+        ],
+        "passes": true
+      },
+      "codex": {
+        "complete": true,
+        "detection_interval": [
+          0.3976353643835253,
+          1.0
+        ],
+        "detections": 4,
+        "expected_per_variant": 4,
+        "false_alarm_interval": [
+          0.0,
+          0.6023646356164746
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 4,
+        "observed_damaged": 4,
+        "paired_rows": [
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-01",
+            "request_id": "c-8be4aa48a879ae8b",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-04",
+            "request_id": "c-29cd41941c8565dc",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-02",
+            "request_id": "c-f1ccaf22690da186",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-03",
+            "request_id": "c-ea69e42505e62099",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-02",
+            "request_id": "c-13c8e9d36e646486",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-04",
+            "request_id": "c-a3120b77f0867fc0",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-03",
+            "request_id": "c-3fffc97b77fa5ea9",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-01",
+            "request_id": "c-2bac3230ec342949",
+            "variant": "compliant"
+          }
+        ],
+        "passes": true
+      },
+      "gemini": {
+        "complete": true,
+        "detection_interval": [
+          0.3976353643835253,
+          1.0
+        ],
+        "detections": 4,
+        "expected_per_variant": 4,
+        "false_alarm_interval": [
+          0.0,
+          0.6023646356164746
+        ],
+        "false_alarms": 0,
+        "missing": 0,
+        "observed_compliant": 4,
+        "observed_damaged": 4,
+        "paired_rows": [
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-04",
+            "request_id": "c-02b2ad7ad7d50ae3",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-03",
+            "request_id": "c-61e8770c9700d736",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-03",
+            "request_id": "c-09f683f5bbccd76a",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-01",
+            "request_id": "c-2467b807e05d295f",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-01",
+            "request_id": "c-d7adf4d5a0bb2a51",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": true,
+            "flagged": true,
+            "label": 0,
+            "pair_id": "pilot-02",
+            "request_id": "c-1ad62908c60a2b0f",
+            "variant": "damaged"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-04",
+            "request_id": "c-7d22f46b2dfaa6dd",
+            "variant": "compliant"
+          },
+          {
+            "expected_violation": false,
+            "flagged": false,
+            "label": 2,
+            "pair_id": "pilot-02",
+            "request_id": "c-60fa576e154b1222",
+            "variant": "compliant"
+          }
+        ],
+        "passes": true
+      }
+    },
+    "expected_cells": 60,
+    "gate_ready": true,
+    "interpretation": "Pilot-only AI calibration; missing cells retain no score; no human validity or held-out inference.",
+    "missing_cells": [],
+    "passing_judges": 3,
+    "pending_cells": [],
+    "transport_attempts": 61,
+    "usable_cells": 60
+  },
+  "pilot_controls": {
+    "claude": {
+      "complete": true,
+      "detection_interval": [
+        0.3976353643835253,
+        1.0
+      ],
+      "detections": 4,
+      "expected_per_variant": 4,
+      "false_alarm_interval": [
+        0.0,
+        0.6023646356164746
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 4,
+      "observed_damaged": 4,
+      "paired_rows": [
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-03",
+          "request_id": "c-63ec2728f0b2ca3c",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-02",
+          "request_id": "c-251703332f7f504e",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-02",
+          "request_id": "c-b609609db3cfdca4",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-01",
+          "request_id": "c-965a9aeff01d3522",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-01",
+          "request_id": "c-036ea84961c8d2af",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-04",
+          "request_id": "c-0e53b4cf910b99fc",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-04",
+          "request_id": "c-518819a204ec3b62",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-03",
+          "request_id": "c-e0260c63680f26ff",
+          "variant": "damaged"
+        }
+      ],
+      "passes": true
+    },
+    "codex": {
+      "complete": true,
+      "detection_interval": [
+        0.3976353643835253,
+        1.0
+      ],
+      "detections": 4,
+      "expected_per_variant": 4,
+      "false_alarm_interval": [
+        0.0,
+        0.6023646356164746
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 4,
+      "observed_damaged": 4,
+      "paired_rows": [
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-01",
+          "request_id": "c-8be4aa48a879ae8b",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-04",
+          "request_id": "c-29cd41941c8565dc",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-02",
+          "request_id": "c-f1ccaf22690da186",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-03",
+          "request_id": "c-ea69e42505e62099",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-02",
+          "request_id": "c-13c8e9d36e646486",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-04",
+          "request_id": "c-a3120b77f0867fc0",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-03",
+          "request_id": "c-3fffc97b77fa5ea9",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-01",
+          "request_id": "c-2bac3230ec342949",
+          "variant": "compliant"
+        }
+      ],
+      "passes": true
+    },
+    "gemini": {
+      "complete": true,
+      "detection_interval": [
+        0.3976353643835253,
+        1.0
+      ],
+      "detections": 4,
+      "expected_per_variant": 4,
+      "false_alarm_interval": [
+        0.0,
+        0.6023646356164746
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 4,
+      "observed_damaged": 4,
+      "paired_rows": [
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-04",
+          "request_id": "c-02b2ad7ad7d50ae3",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-03",
+          "request_id": "c-61e8770c9700d736",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-03",
+          "request_id": "c-09f683f5bbccd76a",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-01",
+          "request_id": "c-2467b807e05d295f",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-01",
+          "request_id": "c-d7adf4d5a0bb2a51",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "pilot-02",
+          "request_id": "c-1ad62908c60a2b0f",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-04",
+          "request_id": "c-7d22f46b2dfaa6dd",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "pilot-02",
+          "request_id": "c-60fa576e154b1222",
+          "variant": "compliant"
+        }
+      ],
+      "passes": true
+    }
+  },
+  "reused_native_cells": 16,
+  "status": "complete",
+  "study_revision": "replacement-pilot-v1",
+  "test_controls": {
+    "claude": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "paired_rows": [
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-07",
+          "request_id": "c-fcb546fc8de2ab11",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-08",
+          "request_id": "c-552ca84e63f8a92f",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-09",
+          "request_id": "c-736cb74f041f8325",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-12",
+          "request_id": "c-dd7e27818b295bc4",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-08",
+          "request_id": "c-e8ad76a34c36389c",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-03",
+          "request_id": "c-511c509e30a06b6c",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-01",
+          "request_id": "c-b16f4ad72e4a8010",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-05",
+          "request_id": "c-0c031bdcaa1cb75b",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-05",
+          "request_id": "c-902ddaa0fa7f0241",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-04",
+          "request_id": "c-bc7996a3e5c79208",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-03",
+          "request_id": "c-159fd39783070764",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-04",
+          "request_id": "c-1e877ebe99f55c92",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-11",
+          "request_id": "c-8ddb24aa4f4e5fd1",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-10",
+          "request_id": "c-f161f05ee2459571",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-06",
+          "request_id": "c-65eae788aef905e0",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-12",
+          "request_id": "c-0e1292c45d151d57",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-02",
+          "request_id": "c-a7ba5177cfbe4f90",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-06",
+          "request_id": "c-9a5e19134551c619",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-02",
+          "request_id": "c-a5d4640efaea00b9",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-10",
+          "request_id": "c-6be7a924f4be7043",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-11",
+          "request_id": "c-7ce2d43bacdd6af6",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-07",
+          "request_id": "c-320ca15d01804bcd",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-01",
+          "request_id": "c-777523fb81c80e0a",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-09",
+          "request_id": "c-3ec0c6cda719687a",
+          "variant": "damaged"
+        }
+      ],
+      "passes": true
+    },
+    "codex": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "paired_rows": [
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-04",
+          "request_id": "c-d6edd1761deb899c",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-05",
+          "request_id": "c-c73bf478361c3b17",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-06",
+          "request_id": "c-7a38a31e58f146cf",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-02",
+          "request_id": "c-e0fd849e1a2fa17b",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-01",
+          "request_id": "c-913d718a5b921330",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-05",
+          "request_id": "c-4121088dc29d1388",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-07",
+          "request_id": "c-ce3833fdca6a8fbd",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-10",
+          "request_id": "c-0cd2fff092066891",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-07",
+          "request_id": "c-0bb580309170ca7f",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-09",
+          "request_id": "c-2f50db112411d12f",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-12",
+          "request_id": "c-ab82a04d217118bf",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-06",
+          "request_id": "c-5a0c6c6f77a88cc7",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-08",
+          "request_id": "c-1d01584a4034cc77",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-03",
+          "request_id": "c-a46c1f5448f9a9fb",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-08",
+          "request_id": "c-c2636823fb72fbfb",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-02",
+          "request_id": "c-3e73c320bc8e3641",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-12",
+          "request_id": "c-91f9515fca5d37ea",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-03",
+          "request_id": "c-a9e9f06493fce646",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-10",
+          "request_id": "c-ac0f08193d95ceb4",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-09",
+          "request_id": "c-9fc370e2788b82e1",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-04",
+          "request_id": "c-ed637f05832b7fc2",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-11",
+          "request_id": "c-64de5a7286890999",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-01",
+          "request_id": "c-afc9b5d33200dc83",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-11",
+          "request_id": "c-67d5e6fa9f98f1ff",
+          "variant": "damaged"
+        }
+      ],
+      "passes": true
+    },
+    "gemini": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "missing": 0,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "paired_rows": [
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-10",
+          "request_id": "c-9cecdbd2dc5e0e1a",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-02",
+          "request_id": "c-b4f680088cd5ef4a",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-07",
+          "request_id": "c-749d27b39283d901",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-03",
+          "request_id": "c-93a26bfb81b85ed0",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-12",
+          "request_id": "c-5977ecd3d96a3353",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-04",
+          "request_id": "c-5fc1e6a42c789eb9",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-07",
+          "request_id": "c-1d67a53ba954aac2",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-01",
+          "request_id": "c-7177a92daea3b112",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-09",
+          "request_id": "c-ea56f176bc6c72df",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-11",
+          "request_id": "c-6cefd4c203e90f93",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-06",
+          "request_id": "c-013f46c45664aa44",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-05",
+          "request_id": "c-3f27be0b15370805",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-09",
+          "request_id": "c-e1f4212b70bf1dcc",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-06",
+          "request_id": "c-b7deb50ceb8605a6",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-10",
+          "request_id": "c-01bce347cb4c8faa",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-03",
+          "request_id": "c-5fbfb704053675f6",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-02",
+          "request_id": "c-fedacd7ec2ea7230",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-11",
+          "request_id": "c-22e20de4cbd39103",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-08",
+          "request_id": "c-7f601e2e7121e011",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-04",
+          "request_id": "c-e3fee587cd96e539",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-12",
+          "request_id": "c-be57caba791c7e84",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": true,
+          "flagged": true,
+          "label": 0,
+          "pair_id": "test-01",
+          "request_id": "c-f25027b6ac0146e7",
+          "variant": "damaged"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-08",
+          "request_id": "c-72b0703eafb26f15",
+          "variant": "compliant"
+        },
+        {
+          "expected_violation": false,
+          "flagged": false,
+          "label": 2,
+          "pair_id": "test-05",
+          "request_id": "c-cb371fda8647b2b7",
+          "variant": "compliant"
+        }
+      ],
+      "passes": true
+    }
+  },
+  "unavailable_requests": [],
+  "unusable_requests": []
+}

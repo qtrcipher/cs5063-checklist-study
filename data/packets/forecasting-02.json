@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether loss-space choice changes learning fairness across differently scaled forecasting series.",
+  "method": "M1. Transform a context and its target by z=(y-a)/b using context-derived shift a and positive scale b. A forecaster predicts normalized z_hat. M2. The usual alternative inverts scaling before the loss: L(y,a+b*z_hat). For a degree-p homogeneous residual loss, this weights normalized-space gradients by b^p. M3. Instead optimize L((y-a)/b,z_hat), leaving inverse scaling to forecast presentation. Under the stated scaling assumptions this removes series-scale weighting. M4. The intervention changes loss space only; architectures, data order, initialization and optimizer can be matched between conditions.",
+  "constraints": [
+    "Scale statistics must be computed from available context, not future targets.",
+    "The claim concerns positive affine rescaling and homogeneous losses; do not assume it holds for arbitrary transformations.",
+    "Published benchmark choices and comparison outcomes are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

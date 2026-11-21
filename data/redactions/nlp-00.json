@@ -1,0 +1,43 @@
+{
+  "paper_id": "nlp-00",
+  "source_anchors": [
+    {
+      "phrase": "Our Approach",
+      "pdf_pages": [
+        2
+      ]
+    },
+    {
+      "phrase": "Evaluation",
+      "pdf_pages": [
+        3,
+        6
+      ]
+    },
+    {
+      "phrase": "Appendix C",
+      "pdf_pages": [
+        3
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "nlp",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Binary task families and metadata-derived labels; transfer to unrelated dataset families is unverified.",
+  "source_pdf_sha256": "fa3de2930873d386954b446447cc9e7fa51538c299dbdc27ace8b5bc9e6621e7",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 2,
+  "visual_evidence": "build/phase-1/source-pages/nlp-00.png"
+}

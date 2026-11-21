@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate label-free adaptation of grammar-constrained language-model outputs for hierarchical text classification.",
+  "method": "M1. Apply a grammar mask while sampling valid label structures from a trainable policy formed by LoRA adapters on a frozen model. M2. For each input, generate several constrained samples plus the best beam candidate. M3. A frozen reference scores each candidate without the grammar mask in two directions: log p(output | input) and log p(input | a rendering of output). Combine standardized direct and reverse rewards with a mixing weight. M4. Train with a leave-one-out policy-gradient advantage and KL regularization toward the reference. At evaluation, use grammar-constrained greedy decoding; the grammar enforces validity but does not guarantee semantic correctness.",
+  "constraints": [
+    "No annotated target outputs are used for policy training.",
+    "The output contains a domain and an area from closed label vocabularies.",
+    "Other source tasks are outside the classification packet; exact benchmark and decoder settings are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

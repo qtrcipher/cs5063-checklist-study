@@ -1,0 +1,9 @@
+{
+  "objective": "Evaluate complementary autoregressive and bidirectional representations for large-label-vocabulary document classification.",
+  "method": "M1. Process each document through two independent branches: a frozen autoregressive decoder adapted using LoRA, and a bidirectional encoder fine-tuned end to end. Pool each representation; reduce the wider representation by grouped averaging before its linear classifier. M2. Each branch predicts logits over the same multi-label vocabulary and is trained directly with binary cross-entropy against the multi-hot target. The training objective is the sum of the two branch losses; there is no fused-logit loss. M3. At inference combine logits as z=alpha*z_decoder+(1-alpha)*z_encoder and rank the labels.",
+  "constraints": [
+    "Both branches see the same input and target label space.",
+    "The mixture coefficient and resource/backbone selections require justification; experimental values, datasets and metrics are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

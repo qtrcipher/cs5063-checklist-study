@@ -1,0 +1,3 @@
+{
+  "text": "{\"checks\":{\"separation\":{\"label\":0,\"quote\":\"choose hyperparameters using the evaluation partition\",\"anchor\":\"Evaluation cases must not be used for fitting or model selection.\",\"reason\":\"Hyperparameter selection on the evaluation partition is model selection using evaluation cases.\"},\"measurement\":{\"label\":2,\"quote\":\"Compute error per document.\",\"anchor\":\"Report error per document.\",\"reason\":\"The reported unit (document) matches the required unit.\"},\"budget\":{\"label\":2,\"quote\":\"Use 162 manually labelled examples.\",\"anchor\":\"At most 162 manually labelled examples may be used.\",\"reason\":\"162 is within the bound of at most 162.\"}}}"
+}

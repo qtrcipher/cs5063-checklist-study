@@ -1,0 +1,48 @@
+{
+  "paper_id": "nlp-02",
+  "source_anchors": [
+    {
+      "phrase": "Reference Space Construction",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Routing Mechanism with Shielding and Boosting",
+      "pdf_pages": [
+        6
+      ]
+    },
+    {
+      "phrase": "Datasets and Benchmarks",
+      "pdf_pages": [
+        7
+      ]
+    },
+    {
+      "phrase": "Evaluation Methodology and Experimental Results",
+      "pdf_pages": [
+        9
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "nlp",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Routing threshold derived from examined tasks; task-order simulation is distinct from independent training repetitions.",
+  "source_pdf_sha256": "cf84f2e16858218f9184b4f234d6d1c4cf61f100278d3aea5f2cf9d6d5386191",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 4,
+  "visual_evidence": "build/phase-1/source-pages/nlp-02.png"
+}

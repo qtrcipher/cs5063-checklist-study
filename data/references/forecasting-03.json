@@ -1,0 +1,63 @@
+{
+  "paper_id": "forecasting-03",
+  "source_url": "https://arxiv.org/abs/2610.19831v1",
+  "source_anchors": [
+    {
+      "phrase": "P ROBLEM F ORMULATION",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "C ONTINUOUS -T IME I NTEGRAL ATTENTION",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "E XPERIMENTAL S ETTINGS",
+      "pdf_pages": [
+        6
+      ]
+    },
+    {
+      "phrase": "H YPERPARAMETER T UNING",
+      "pdf_pages": [
+        16
+      ]
+    }
+  ],
+  "datasets": {
+    "Electricity": [],
+    "Exchange": [],
+    "Traffic": [],
+    "Weather": [],
+    "ETTh1": [],
+    "ETTh2": [],
+    "ETTm1": [],
+    "ETTm2": []
+  },
+  "baselines": {
+    "TimeXer": [],
+    "iTransformer": [],
+    "PatchTST": [],
+    "Crossformer": [],
+    "Autoformer": [],
+    "S-Mamba": [],
+    "DLinear": [],
+    "TimesNet": [],
+    "WaveTS-B": []
+  },
+  "metrics": {
+    "MSE": [
+      "mean squared error"
+    ],
+    "MAE": [
+      "mean absolute error"
+    ]
+  },
+  "published_procedure": "Lookback 96; horizons 96/192/336/720; chronological ETT 6:2:2 and others 7:1:2; validation-MSE early stopping. No formal significance or independent-seed interval identified in inspected setup.",
+  "limitations": "Shared static auxiliary context and known-future features constrain applicability; observed accuracy does not demonstrate causal exogenous effects.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

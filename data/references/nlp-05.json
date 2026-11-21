@@ -1,0 +1,38 @@
+{
+  "paper_id": "nlp-05",
+  "source_url": "https://arxiv.org/abs/2609.37861v1",
+  "source_anchors": [
+    {
+      "phrase": "Reliability contracts from a single cheap model",
+      "pdf_pages": [
+        2
+      ]
+    },
+    {
+      "phrase": "Data and protocol.",
+      "pdf_pages": [
+        3
+      ]
+    }
+  ],
+  "datasets": {
+    "MasakhaNEWS": [],
+    "AfriSenti": []
+  },
+  "baselines": {
+    "Pooled conformal threshold": []
+  },
+  "metrics": {
+    "Coverage": [],
+    "Deferral rate": [],
+    "Automatic-label accuracy": [],
+    "Macro-F1": [
+      "macro F1",
+      "macro F1 score"
+    ]
+  },
+  "published_procedure": "Character/word TF-IDF logistic regression; official development/test pooled then split into calibration/evaluation halves for 30 seeds; calibration-size ablation 20/50/100/200; alpha=0.10.",
+  "limitations": "Exchangeability assumption; unseen languages and unequal group sample sizes; marginal error bound must not be described as conditional selective accuracy.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

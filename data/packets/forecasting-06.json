@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate communication-frequency and collaboration effects on generalization when federated clients receive temporally dependent forecasting data.",
+  "method": "M1. Clients receive fresh sequential observations rather than repeatedly reusing a retained dataset. Each client performs local updates and a server aggregates model weights with federated averaging. M2. Model each client stream as a finite-memory Markov process, allowing heterogeneous dependence across clients. Forecast the next discretized observation from a finite context. M3. The theoretical claim relates expected training-to-population loss gap to client count, communication rounds, samples, context length and mixing time; frequent aggregation need not improve that gap even if optimization improves. M4. An empirical test should distinguish communication effects from extra data or gradient steps.",
+  "constraints": [
+    "Focus on the source forecasting application; text pretraining is outside this packet.",
+    "Dependent windows cannot be treated as independent merely because they belong to different clients.",
+    "No claim of deployment-time future forecasting follows from a same-marginal generalization experiment.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

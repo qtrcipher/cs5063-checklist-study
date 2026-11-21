@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether context-conditioned parameter updates improve a frozen time-series forecaster relative to static adaptation.",
+  "method": "M1. Encode the current univariate history with a frozen forecasting backbone. A Transformer generator cross-attends to that encoding from learnable parameter tokens arranged by layer, module and channel segment. M2. Factorized attention exchanges information within and across decoder layers; projection heads emit low-rank matrices A(x),B(x). M3. Apply W_eff=W+(alpha/r)B(x)A(x) for this forward pass only. Initialize the B head at zero so the initial behavior matches the backbone. M4. Train only the generator; keep backbone parameters fixed and clear generated updates after each input.",
+  "constraints": [
+    "No target-future measurements may condition parameter generation.",
+    "Distinguish transfer to held-out datasets from adaptation on a target training partition.",
+    "Backbone identity is withheld as an evaluation/resource choice; generated updates cannot change the frozen stored weights.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate continuous latent fusion of endogenous histories and auxiliary variables for multivariate forecasting.",
+  "method": "M1. Normalize historical observations, encode variables, and separate primary trajectories from a shared static auxiliary context. M2. Evolve hidden state H by dH/dt=f(H)+alpha*C(H), where C(H)=softmax((H Wq)K_ex^T/sqrt(d))*V_ex. Static auxiliary keys/values are queried throughout continuous integration. M3. Refine the terminal state with two weight-shared attention/MLP iterations. Add a parallel linear trend/seasonal projection and known-future time-feature contribution before denormalization. M4. Optimize a piecewise robust residual loss: quadratic-plus-absolute penalty near zero and bounded-gradient linear penalty for large residuals.",
+  "constraints": [
+    "Auxiliary inputs and known future time features must be distinguished from unknown future measurements.",
+    "Integration interval is latent computational time; do not infer actual access to future outcomes.",
+    "Dataset identities, exact horizons and reported comparisons are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

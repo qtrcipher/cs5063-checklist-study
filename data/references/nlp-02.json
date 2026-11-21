@@ -1,0 +1,66 @@
+{
+  "paper_id": "nlp-02",
+  "source_url": "https://arxiv.org/abs/2610.01702v1",
+  "source_anchors": [
+    {
+      "phrase": "Reference Space Construction",
+      "pdf_pages": [
+        4
+      ]
+    },
+    {
+      "phrase": "Routing Mechanism with Shielding and Boosting",
+      "pdf_pages": [
+        6
+      ]
+    },
+    {
+      "phrase": "Datasets and Benchmarks",
+      "pdf_pages": [
+        7
+      ]
+    },
+    {
+      "phrase": "Evaluation Methodology and Experimental Results",
+      "pdf_pages": [
+        9
+      ]
+    }
+  ],
+  "datasets": {
+    "Yelp Polarity": [],
+    "Amazon Polarity": [],
+    "DBPedia-14": [],
+    "Yahoo Answers": [],
+    "AG News": [],
+    "MNLI": [],
+    "QQP": [],
+    "RTE": [],
+    "SST-2": [],
+    "WiC": [],
+    "CB": [],
+    "COPA": [],
+    "BoolQ": [],
+    "MultiRC": [],
+    "IMDB": [
+      "IMDb",
+      "IMDB movie reviews"
+    ]
+  },
+  "baselines": {
+    "Scratch LoRA": [],
+    "Continuous LoRA": [],
+    "Task-isolated adapters": []
+  },
+  "metrics": {
+    "Accuracy": [
+      "classification accuracy"
+    ],
+    "Epochs saved": [],
+    "Forgetting": []
+  },
+  "published_procedure": "DistilBERT backbone; accuracy across epochs; routing threshold selected from the observed 15-task geometric study; 100,000 Monte Carlo task sequences. These are published procedures, not guaranteed independent validation.",
+  "limitations": "Routing threshold derived from examined tasks; task-order simulation is distinct from independent training repetitions.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

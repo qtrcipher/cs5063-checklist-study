@@ -1,0 +1,38 @@
+{
+  "paper_id": "nlp-04",
+  "source_anchors": [
+    {
+      "phrase": "G RAMMAR RL",
+      "pdf_pages": [
+        1,
+        4,
+        20
+      ]
+    },
+    {
+      "phrase": "E XPERIMENTAL S ETUP",
+      "pdf_pages": [
+        6
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "nlp",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Syntactic validity is distinct from semantic quality; fixed grammars and repeated test subsets constrain generalization.",
+  "source_pdf_sha256": "ca8bb2806a6f102464ff0be8731046d825f5092392b42ffd1f338f1f8fad431f",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 4,
+  "visual_evidence": "build/phase-1/source-pages/nlp-04.png"
+}

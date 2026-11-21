@@ -1,0 +1,47 @@
+{
+  "paper_id": "forecasting-06",
+  "source_url": "https://arxiv.org/abs/2610.38686v1",
+  "source_anchors": [
+    {
+      "phrase": "3 Notation and Problem Setup",
+      "pdf_pages": [
+        6
+      ]
+    },
+    {
+      "phrase": "7.2 Time Series Forecasting",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "phrase": "K.1 Data Processing and Sharding",
+      "pdf_pages": [
+        76
+      ]
+    },
+    {
+      "phrase": "K.2 Model and Hyperparameters",
+      "pdf_pages": [
+        77
+      ]
+    }
+  ],
+  "datasets": {
+    "ETTh2": [],
+    "ETTh1": [],
+    "Beijing Multi-Site Air-Quality": []
+  },
+  "baselines": {
+    "Centralized streaming learning": [],
+    "FedAvg communication schedules": []
+  },
+  "metrics": {
+    "Cross-entropy training loss": [],
+    "Generalization gap": []
+  },
+  "published_procedure": "Uniform20-bin discretization; 200-observation blocks assigned to test with probability0.2; buffer24; clients2/4/8; 2-layer GRU, fixed1000 steps/client while sweeping communication rounds.",
+  "limitations": "Same-marginal buffered block holdout is not prospective chronological deployment; dependent-data theoretical conditions require care.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

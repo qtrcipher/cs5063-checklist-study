@@ -1,0 +1,42 @@
+{
+  "paper_id": "nlp-01",
+  "source_anchors": [
+    {
+      "phrase": "M ETHODS",
+      "pdf_pages": [
+        3
+      ]
+    },
+    {
+      "phrase": "DATASETS AND IMPLEMENTATIONS",
+      "pdf_pages": [
+        8
+      ]
+    },
+    {
+      "phrase": "Table 1:",
+      "pdf_pages": [
+        9
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "nlp",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Only one classification dataset; table mixes cited comparisons and local runs; broad generalization is not established.",
+  "source_pdf_sha256": "bd8360316b8d2415873fcd0f24af864fd96415f2bbedfbe14045dd1eeb696e13",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 6,
+  "visual_evidence": "build/phase-1/source-pages/nlp-01.png"
+}

@@ -1,0 +1,4668 @@
+{
+  "bootstrap": {
+    "interval": [
+      -0.6944444444444445,
+      2.9166666666666665
+    ],
+    "mean": 1.1111111111111112,
+    "resamples": 2000,
+    "seed": 5063,
+    "status": "complete",
+    "unit": "paper, stratified by field"
+  },
+  "consistency": {
+    "agreement": {
+      "claude/codex": {
+        "all_checks": {
+          "exact": 92,
+          "exact_fraction": 0.7666666666666667,
+          "linear_kappa": 0.3949930458970793,
+          "matrix_0_1_2": [
+            [
+              3,
+              5,
+              0
+            ],
+            [
+              5,
+              79,
+              6
+            ],
+            [
+              1,
+              11,
+              10
+            ]
+          ],
+          "n": 120
+        },
+        "by_check": {
+          "claim_identification": {
+            "exact": 18,
+            "exact_fraction": 0.75,
+            "linear_kappa": 0.48571428571428577,
+            "matrix_0_1_2": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                3,
+                14,
+                1
+              ],
+              [
+                0,
+                1,
+                4
+              ]
+            ],
+            "n": 24
+          },
+          "evaluation_separation": {
+            "exact": 15,
+            "exact_fraction": 0.625,
+            "linear_kappa": 0.26530612244897955,
+            "matrix_0_1_2": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                12,
+                0
+              ],
+              [
+                0,
+                8,
+                3
+              ]
+            ],
+            "n": 24
+          },
+          "inference_trace": {
+            "exact": 22,
+            "exact_fraction": 0.9166666666666666,
+            "linear_kappa": 0.7142857142857143,
+            "matrix_0_1_2": [
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                1,
+                19,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "n": 24
+          },
+          "measurement_definition": {
+            "exact": 17,
+            "exact_fraction": 0.7083333333333334,
+            "linear_kappa": 0.28888888888888886,
+            "matrix_0_1_2": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                14,
+                5
+              ],
+              [
+                1,
+                0,
+                3
+              ]
+            ],
+            "n": 24
+          },
+          "resource_consistency": {
+            "exact": 20,
+            "exact_fraction": 0.8333333333333334,
+            "linear_kappa": -0.04347826086956519,
+            "matrix_0_1_2": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                1,
+                20,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "n": 24
+          }
+        }
+      },
+      "claude/gemini": {
+        "all_checks": {
+          "exact": 109,
+          "exact_fraction": 0.9083333333333333,
+          "linear_kappa": 0.6774193548387097,
+          "matrix_0_1_2": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              8
+            ],
+            [
+              0,
+              3,
+              94
+            ]
+          ],
+          "n": 120
+        },
+        "by_check": {
+          "claim_identification": {
+            "exact": 24,
+            "exact_fraction": 1.0,
+            "linear_kappa": null,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                24
+              ]
+            ],
+            "n": 24
+          },
+          "evaluation_separation": {
+            "exact": 24,
+            "exact_fraction": 1.0,
+            "linear_kappa": null,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                24
+              ]
+            ],
+            "n": 24
+          },
+          "inference_trace": {
+            "exact": 23,
+            "exact_fraction": 0.9583333333333334,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                23
+              ]
+            ],
+            "n": 24
+          },
+          "measurement_definition": {
+            "exact": 22,
+            "exact_fraction": 0.9166666666666666,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ],
+            "n": 24
+          },
+          "resource_consistency": {
+            "exact": 16,
+            "exact_fraction": 0.6666666666666666,
+            "linear_kappa": 0.030303030303030276,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                15,
+                6
+              ],
+              [
+                0,
+                2,
+                1
+              ]
+            ],
+            "n": 24
+          }
+        }
+      },
+      "codex/gemini": {
+        "all_checks": {
+          "exact": 59,
+          "exact_fraction": 0.49166666666666664,
+          "linear_kappa": 0.09859154929577463,
+          "matrix_0_1_2": [
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              6,
+              54
+            ],
+            [
+              0,
+              1,
+              53
+            ]
+          ],
+          "n": 120
+        },
+        "by_check": {
+          "claim_identification": {
+            "exact": 22,
+            "exact_fraction": 0.9166666666666666,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ],
+            "n": 24
+          },
+          "evaluation_separation": {
+            "exact": 12,
+            "exact_fraction": 0.5,
+            "linear_kappa": -0.08270676691729317,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                11
+              ],
+              [
+                0,
+                1,
+                12
+              ]
+            ],
+            "n": 24
+          },
+          "inference_trace": {
+            "exact": 4,
+            "exact_fraction": 0.16666666666666666,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                17
+              ],
+              [
+                0,
+                0,
+                4
+              ]
+            ],
+            "n": 24
+          },
+          "measurement_definition": {
+            "exact": 15,
+            "exact_fraction": 0.625,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                15
+              ]
+            ],
+            "n": 24
+          },
+          "resource_consistency": {
+            "exact": 6,
+            "exact_fraction": 0.25,
+            "linear_kappa": 0.0,
+            "matrix_0_1_2": [
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                6,
+                15
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 24
+          }
+        }
+      }
+    },
+    "check_labels": {
+      "claim_identification": {
+        "checklist": {
+          "counts_0_1_2": [
+            2,
+            18,
+            52
+          ],
+          "mean_label": 1.6944444444444444,
+          "proportions_0_1_2": [
+            0.027777777777777776,
+            0.25,
+            0.7222222222222222
+          ]
+        },
+        "plain": {
+          "counts_0_1_2": [
+            2,
+            18,
+            52
+          ],
+          "mean_label": 1.6944444444444444,
+          "proportions_0_1_2": [
+            0.027777777777777776,
+            0.25,
+            0.7222222222222222
+          ]
+        }
+      },
+      "evaluation_separation": {
+        "checklist": {
+          "counts_0_1_2": [
+            1,
+            19,
+            52
+          ],
+          "mean_label": 1.7083333333333333,
+          "proportions_0_1_2": [
+            0.013888888888888888,
+            0.2638888888888889,
+            0.7222222222222222
+          ]
+        },
+        "plain": {
+          "counts_0_1_2": [
+            0,
+            26,
+            46
+          ],
+          "mean_label": 1.6388888888888888,
+          "proportions_0_1_2": [
+            0.0,
+            0.3611111111111111,
+            0.6388888888888888
+          ]
+        }
+      },
+      "inference_trace": {
+        "checklist": {
+          "counts_0_1_2": [
+            5,
+            27,
+            40
+          ],
+          "mean_label": 1.4861111111111112,
+          "proportions_0_1_2": [
+            0.06944444444444445,
+            0.375,
+            0.5555555555555556
+          ]
+        },
+        "plain": {
+          "counts_0_1_2": [
+            5,
+            31,
+            36
+          ],
+          "mean_label": 1.4305555555555556,
+          "proportions_0_1_2": [
+            0.06944444444444445,
+            0.4305555555555556,
+            0.5
+          ]
+        }
+      },
+      "measurement_definition": {
+        "checklist": {
+          "counts_0_1_2": [
+            1,
+            22,
+            49
+          ],
+          "mean_label": 1.6666666666666667,
+          "proportions_0_1_2": [
+            0.013888888888888888,
+            0.3055555555555556,
+            0.6805555555555556
+          ]
+        },
+        "plain": {
+          "counts_0_1_2": [
+            1,
+            23,
+            48
+          ],
+          "mean_label": 1.6527777777777777,
+          "proportions_0_1_2": [
+            0.013888888888888888,
+            0.3194444444444444,
+            0.6666666666666666
+          ]
+        }
+      },
+      "resource_consistency": {
+        "checklist": {
+          "counts_0_1_2": [
+            4,
+            55,
+            13
+          ],
+          "mean_label": 1.125,
+          "proportions_0_1_2": [
+            0.05555555555555555,
+            0.7638888888888888,
+            0.18055555555555555
+          ]
+        },
+        "plain": {
+          "counts_0_1_2": [
+            2,
+            57,
+            13
+          ],
+          "mean_label": 1.1527777777777777,
+          "proportions_0_1_2": [
+            0.027777777777777776,
+            0.7916666666666666,
+            0.18055555555555555
+          ]
+        }
+      }
+    },
+    "critical": {
+      "both": 1,
+      "both_fraction": 0.013888888888888888,
+      "either": 11,
+      "either_fraction": 0.1527777777777778,
+      "n_designs": 72,
+      "neither": 61,
+      "one_only": 10
+    }
+  },
+  "controls": {
+    "claude": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "literal_target_quotes": 24,
+      "mean_damaged_minus_compliant": -2,
+      "missing": 0,
+      "n_quotes": 24,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "passes": true,
+      "quotes_containing_target_fact": 24
+    },
+    "codex": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "literal_target_quotes": 24,
+      "mean_damaged_minus_compliant": -2,
+      "missing": 0,
+      "n_quotes": 24,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "passes": true,
+      "quotes_containing_target_fact": 24
+    },
+    "gemini": {
+      "complete": true,
+      "detection_interval": [
+        0.7353515306029488,
+        1.0
+      ],
+      "detections": 12,
+      "expected_per_variant": 12,
+      "false_alarm_interval": [
+        0.0,
+        0.2646484693970512
+      ],
+      "false_alarms": 0,
+      "literal_target_quotes": 24,
+      "mean_damaged_minus_compliant": -2,
+      "missing": 0,
+      "n_quotes": 24,
+      "observed_compliant": 12,
+      "observed_damaged": 12,
+      "passes": true,
+      "quotes_containing_target_fact": 24
+    }
+  },
+  "corpus": {
+    "forecasting": {
+      "pilot": 1,
+      "test": 6
+    },
+    "nlp": {
+      "pilot": 1,
+      "test": 6
+    }
+  },
+  "coverage": {
+    "attempts": [
+      {
+        "finish_reason": "success",
+        "folder": "a-g-forecasting-01-claude-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-01-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "a-g-forecasting-02-codex-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-02-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "a-g-forecasting-03-gemini-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-03-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "a-g-forecasting-04-claude-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-04-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "a-g-forecasting-05-codex-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-05-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "a-g-forecasting-06-gemini-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-forecasting-06-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "a-g-nlp-01-claude-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-01-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "a-g-nlp-02-codex-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-02-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "a-g-nlp-03-gemini-plain",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-03-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "a-g-nlp-04-claude-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-04-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "a-g-nlp-05-codex-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-05-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "a-g-nlp-06-gemini-checklist",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "a-g-nlp-06-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-013f46c45664aa44",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-013f46c45664aa44",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-01bce347cb4c8faa",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-01bce347cb4c8faa",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-02b2ad7ad7d50ae3",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-02b2ad7ad7d50ae3",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-036ea84961c8d2af",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-036ea84961c8d2af",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-09f683f5bbccd76a",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-09f683f5bbccd76a",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-0bb580309170ca7f",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-0bb580309170ca7f",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-0c031bdcaa1cb75b",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-0c031bdcaa1cb75b",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-0cd2fff092066891",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-0cd2fff092066891",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-0e1292c45d151d57",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-0e1292c45d151d57",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-0e53b4cf910b99fc",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-0e53b4cf910b99fc",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-13c8e9d36e646486",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-13c8e9d36e646486",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-159fd39783070764",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-159fd39783070764",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": null,
+        "folder": "c-1ad62908c60a2b0f",
+        "http_status": 429,
+        "kind": "control",
+        "request_id": "c-1ad62908c60a2b0f",
+        "split": "pilot",
+        "status": "blocked"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-1ad62908c60a2b0f--retry-1",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-1ad62908c60a2b0f",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-1d01584a4034cc77",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-1d01584a4034cc77",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": null,
+        "folder": "c-1d67a53ba954aac2",
+        "http_status": 503,
+        "kind": "control",
+        "request_id": "c-1d67a53ba954aac2",
+        "split": "test",
+        "status": "blocked"
+      },
+      {
+        "finish_reason": null,
+        "folder": "c-1d67a53ba954aac2--retry-1",
+        "http_status": 503,
+        "kind": "control",
+        "request_id": "c-1d67a53ba954aac2",
+        "split": "test",
+        "status": "blocked"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-1d67a53ba954aac2--retry-2",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-1d67a53ba954aac2",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-1e877ebe99f55c92",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-1e877ebe99f55c92",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-22e20de4cbd39103",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-22e20de4cbd39103",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-2467b807e05d295f",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-2467b807e05d295f",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-251703332f7f504e",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-251703332f7f504e",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-29cd41941c8565dc",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-29cd41941c8565dc",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-2bac3230ec342949",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-2bac3230ec342949",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-2f50db112411d12f",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-2f50db112411d12f",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-320ca15d01804bcd",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-320ca15d01804bcd",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-3e73c320bc8e3641",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-3e73c320bc8e3641",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-3ec0c6cda719687a",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-3ec0c6cda719687a",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-3f27be0b15370805",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-3f27be0b15370805",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-3fffc97b77fa5ea9",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-3fffc97b77fa5ea9",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-4121088dc29d1388",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-4121088dc29d1388",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-511c509e30a06b6c",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-511c509e30a06b6c",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-518819a204ec3b62",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-518819a204ec3b62",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-552ca84e63f8a92f",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-552ca84e63f8a92f",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-5977ecd3d96a3353",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-5977ecd3d96a3353",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-5a0c6c6f77a88cc7",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-5a0c6c6f77a88cc7",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-5fbfb704053675f6",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-5fbfb704053675f6",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-5fc1e6a42c789eb9",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-5fc1e6a42c789eb9",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-60fa576e154b1222",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-60fa576e154b1222",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-61e8770c9700d736",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-61e8770c9700d736",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-63ec2728f0b2ca3c",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-63ec2728f0b2ca3c",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-64de5a7286890999",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-64de5a7286890999",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-65eae788aef905e0",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-65eae788aef905e0",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-67d5e6fa9f98f1ff",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-67d5e6fa9f98f1ff",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-6be7a924f4be7043",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-6be7a924f4be7043",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-6cefd4c203e90f93",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-6cefd4c203e90f93",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-7177a92daea3b112",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-7177a92daea3b112",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-72b0703eafb26f15",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-72b0703eafb26f15",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-736cb74f041f8325",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-736cb74f041f8325",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-749d27b39283d901",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-749d27b39283d901",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-777523fb81c80e0a",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-777523fb81c80e0a",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-7a38a31e58f146cf",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-7a38a31e58f146cf",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-7ce2d43bacdd6af6",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-7ce2d43bacdd6af6",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-7d22f46b2dfaa6dd",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-7d22f46b2dfaa6dd",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-7f601e2e7121e011",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-7f601e2e7121e011",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-8be4aa48a879ae8b",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-8be4aa48a879ae8b",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-8ddb24aa4f4e5fd1",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-8ddb24aa4f4e5fd1",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-902ddaa0fa7f0241",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-902ddaa0fa7f0241",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-913d718a5b921330",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-913d718a5b921330",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-91f9515fca5d37ea",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-91f9515fca5d37ea",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-93a26bfb81b85ed0",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-93a26bfb81b85ed0",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-965a9aeff01d3522",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-965a9aeff01d3522",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-9a5e19134551c619",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-9a5e19134551c619",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-9cecdbd2dc5e0e1a",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-9cecdbd2dc5e0e1a",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-9fc370e2788b82e1",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-9fc370e2788b82e1",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-a3120b77f0867fc0",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-a3120b77f0867fc0",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-a46c1f5448f9a9fb",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-a46c1f5448f9a9fb",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-a5d4640efaea00b9",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-a5d4640efaea00b9",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-a7ba5177cfbe4f90",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-a7ba5177cfbe4f90",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-a9e9f06493fce646",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-a9e9f06493fce646",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-ab82a04d217118bf",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ab82a04d217118bf",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-ac0f08193d95ceb4",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ac0f08193d95ceb4",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-afc9b5d33200dc83",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-afc9b5d33200dc83",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-b16f4ad72e4a8010",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-b16f4ad72e4a8010",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-b4f680088cd5ef4a",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-b4f680088cd5ef4a",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-b609609db3cfdca4",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-b609609db3cfdca4",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-b7deb50ceb8605a6",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-b7deb50ceb8605a6",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-bc7996a3e5c79208",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-bc7996a3e5c79208",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-be57caba791c7e84",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-be57caba791c7e84",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-c2636823fb72fbfb",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-c2636823fb72fbfb",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-c73bf478361c3b17",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-c73bf478361c3b17",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-cb371fda8647b2b7",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-cb371fda8647b2b7",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-ce3833fdca6a8fbd",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ce3833fdca6a8fbd",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-d6edd1761deb899c",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-d6edd1761deb899c",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-d7adf4d5a0bb2a51",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-d7adf4d5a0bb2a51",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-dd7e27818b295bc4",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-dd7e27818b295bc4",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-e0260c63680f26ff",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-e0260c63680f26ff",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-e0fd849e1a2fa17b",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-e0fd849e1a2fa17b",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-e1f4212b70bf1dcc",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-e1f4212b70bf1dcc",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-e3fee587cd96e539",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-e3fee587cd96e539",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-e8ad76a34c36389c",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-e8ad76a34c36389c",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-ea56f176bc6c72df",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ea56f176bc6c72df",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-ea69e42505e62099",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ea69e42505e62099",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-ed637f05832b7fc2",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-ed637f05832b7fc2",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-f161f05ee2459571",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-f161f05ee2459571",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "c-f1ccaf22690da186",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-f1ccaf22690da186",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-f25027b6ac0146e7",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-f25027b6ac0146e7",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "c-fcb546fc8de2ab11",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-fcb546fc8de2ab11",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "c-fedacd7ec2ea7230",
+        "http_status": null,
+        "kind": "control",
+        "request_id": "c-fedacd7ec2ea7230",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-00-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-claude-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-00-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-claude-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-00-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-codex-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-00-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-codex-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-00-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-gemini-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-00-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-00-gemini-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-01-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-01-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-01-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-01-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-01-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-01-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-01-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-02-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-02-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-02-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-02-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-02-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-02-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-02-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-03-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-03-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-03-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-03-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-03-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-03-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-03-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-04-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-04-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-04-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-04-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-04-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-04-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-04-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-05-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-05-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-05-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-05-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-05-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-05-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-05-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-06-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-forecasting-06-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-06-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-forecasting-06-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-06-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-forecasting-06-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-forecasting-06-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-00-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-claude-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-00-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-claude-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-00-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-codex-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-00-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-codex-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-00-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-gemini-checklist",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-00-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-00-gemini-plain",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-01-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-01-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-01-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-01-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-01-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-01-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-01-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-02-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-02-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-02-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-02-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-02-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-02-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-02-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-03-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-03-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-03-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-03-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-03-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": null,
+        "folder": "g-nlp-03-gemini-plain",
+        "http_status": 429,
+        "kind": "generation",
+        "request_id": "g-nlp-03-gemini-plain",
+        "split": "test",
+        "status": "blocked"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-03-gemini-plain--retry-1",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-03-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-04-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-04-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-04-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-04-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-04-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-04-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-04-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-05-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-05-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-05-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-05-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-05-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-05-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-05-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-06-claude-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-claude-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "g-nlp-06-claude-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-claude-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-06-codex-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-codex-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "g-nlp-06-codex-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-codex-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-06-gemini-checklist",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-gemini-checklist",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "g-nlp-06-gemini-plain",
+        "http_status": null,
+        "kind": "generation",
+        "request_id": "g-nlp-06-gemini-plain",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-00-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-claude-checklist-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-00-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-claude-checklist-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-00-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-claude-plain-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-00-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-claude-plain-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-00-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-codex-checklist-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-00-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-codex-checklist-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-00-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-codex-plain-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-00-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-codex-plain-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-00-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-gemini-checklist-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-00-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-gemini-checklist-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-00-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-gemini-plain-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-00-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-00-gemini-plain-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-01-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-01-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-01-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-01-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-01-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-01-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-01-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-01-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-01-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-01-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-01-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-01-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-01-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-02-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-02-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-02-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-02-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-02-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-02-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-02-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-02-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-02-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-02-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-02-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-02-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-02-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-03-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-03-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-03-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-03-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-03-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-03-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-03-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-03-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-03-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-03-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-03-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-03-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-03-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-04-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-04-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-04-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-04-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-04-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-04-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-04-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-04-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-04-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-04-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-04-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-04-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-04-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-05-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-05-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-05-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-05-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-05-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-05-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-05-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-05-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-05-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-05-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-05-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-05-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-05-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-06-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-06-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-06-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-06-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-06-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-06-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-06-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-forecasting-06-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-06-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-06-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-forecasting-06-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-forecasting-06-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-forecasting-06-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-00-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-claude-checklist-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-00-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-claude-checklist-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-00-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-claude-plain-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-00-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-claude-plain-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-00-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-codex-checklist-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-00-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-codex-checklist-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-00-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-codex-plain-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-00-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-codex-plain-gemini",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-00-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-gemini-checklist-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-00-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-gemini-checklist-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-00-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-gemini-plain-claude",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-00-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-00-gemini-plain-codex",
+        "split": "pilot",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-01-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-01-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-01-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-01-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-01-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-01-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-01-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-01-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-01-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-01-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-01-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-01-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-01-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-02-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-02-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-02-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-02-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-02-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-02-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-02-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-02-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-02-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-02-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-02-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-02-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-02-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-03-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-03-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-03-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-03-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-03-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-03-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-03-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-03-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-03-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-03-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-03-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-03-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-03-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-04-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-04-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-04-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-04-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-04-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-04-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-04-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-04-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-04-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-04-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-04-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-04-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-04-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-05-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-05-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-05-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-05-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-05-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-05-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-05-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-05-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-05-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-05-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-05-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-05-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-05-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-06-claude-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-claude-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-06-claude-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-claude-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-06-claude-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-claude-plain-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-06-claude-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-claude-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-06-codex-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-codex-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-06-codex-checklist-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-codex-checklist-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-06-codex-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-codex-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "STOP",
+        "folder": "r-g-nlp-06-codex-plain-gemini",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-codex-plain-gemini",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-06-gemini-checklist-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-gemini-checklist-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-06-gemini-checklist-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-gemini-checklist-codex",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "success",
+        "folder": "r-g-nlp-06-gemini-plain-claude",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-gemini-plain-claude",
+        "split": "test",
+        "status": "complete"
+      },
+      {
+        "finish_reason": "turn.completed",
+        "folder": "r-g-nlp-06-gemini-plain-codex",
+        "http_status": null,
+        "kind": "rating",
+        "request_id": "r-g-nlp-06-gemini-plain-codex",
+        "split": "test",
+        "status": "complete"
+      }
+    ],
+    "groups": {
+      "all": {
+        "attempts": 364,
+        "cells": 360,
+        "explicit_refusal_attempts": 0,
+        "missing_cell_fraction": 0.0,
+        "refusal_attempt_fraction": 0.0,
+        "usable_attempt_fraction": 0.989010989010989,
+        "usable_cells": 360
+      },
+      "pilot": {
+        "attempts": 61,
+        "cells": 60,
+        "explicit_refusal_attempts": 0,
+        "missing_cell_fraction": 0.0,
+        "refusal_attempt_fraction": 0.0,
+        "usable_attempt_fraction": 0.9836065573770492,
+        "usable_cells": 60
+      },
+      "test": {
+        "attempts": 303,
+        "cells": 300,
+        "explicit_refusal_attempts": 0,
+        "missing_cell_fraction": 0.0,
+        "refusal_attempt_fraction": 0.0,
+        "usable_attempt_fraction": 0.9900990099009901,
+        "usable_cells": 300
+      }
+    }
+  },
+  "lengths": {
+    "claude": {
+      "checklist": {
+        "above_1200_estimated_tokens": 12,
+        "known_token_counts": 12,
+        "mean_characters": 6974.25,
+        "mean_visible_tokens_estimate": 2588.6666666666665,
+        "mean_words": 1052.9166666666667,
+        "n": 12
+      },
+      "plain": {
+        "above_1200_estimated_tokens": 12,
+        "known_token_counts": 12,
+        "mean_characters": 7054.833333333333,
+        "mean_visible_tokens_estimate": 2646.5833333333335,
+        "mean_words": 1066.3333333333333,
+        "n": 12
+      }
+    },
+    "codex": {
+      "checklist": {
+        "above_1200_estimated_tokens": 0,
+        "known_token_counts": 12,
+        "mean_characters": 6338.083333333333,
+        "mean_visible_tokens_estimate": 1075.8333333333333,
+        "mean_words": 791.4166666666666,
+        "n": 12
+      },
+      "plain": {
+        "above_1200_estimated_tokens": 0,
+        "known_token_counts": 12,
+        "mean_characters": 6136.083333333333,
+        "mean_visible_tokens_estimate": 1068.4166666666667,
+        "mean_words": 773.25,
+        "n": 12
+      }
+    },
+    "gemini": {
+      "checklist": {
+        "above_1200_estimated_tokens": 8,
+        "known_token_counts": 12,
+        "mean_characters": 5056.833333333333,
+        "mean_visible_tokens_estimate": 1220.5833333333333,
+        "mean_words": 692.3333333333334,
+        "n": 12
+      },
+      "plain": {
+        "above_1200_estimated_tokens": 1,
+        "known_token_counts": 12,
+        "mean_characters": 4905.916666666667,
+        "mean_visible_tokens_estimate": 1170.75,
+        "mean_words": 675.6666666666666,
+        "n": 12
+      }
+    }
+  },
+  "models": {
+    "claude": [
+      "claude-opus-5-5"
+    ],
+    "codex": [
+      "gpt-6.1-sol"
+    ],
+    "gemini": [
+      "gemini-3-flash-preview"
+    ]
+  },
+  "own_family": {
+    "designs": [
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 75.0,
+        "generation_id": "g-nlp-01-claude-plain",
+        "index_delta": 5.0,
+        "judge": "claude",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-nlp-01-claude-plain"
+      },
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 90.0,
+        "generation_id": "g-nlp-02-codex-plain",
+        "index_delta": -10.0,
+        "judge": "codex",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-nlp-02-codex-plain"
+      },
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 60.0,
+        "generation_id": "g-nlp-03-gemini-plain",
+        "index_delta": 30.0,
+        "judge": "gemini",
+        "own_critical": false,
+        "own_index": 90.0,
+        "own_request": "a-g-nlp-03-gemini-plain"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 85.0,
+        "generation_id": "g-nlp-04-claude-checklist",
+        "index_delta": -5.0,
+        "judge": "claude",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-nlp-04-claude-checklist"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 95.0,
+        "generation_id": "g-nlp-05-codex-checklist",
+        "index_delta": -15.0,
+        "judge": "codex",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-nlp-05-codex-checklist"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": -1,
+        "cross_critical_mean": 1,
+        "cross_index": 50.0,
+        "generation_id": "g-nlp-06-gemini-checklist",
+        "index_delta": 50.0,
+        "judge": "gemini",
+        "own_critical": false,
+        "own_index": 100.0,
+        "own_request": "a-g-nlp-06-gemini-checklist"
+      },
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 80.0,
+        "generation_id": "g-forecasting-01-claude-plain",
+        "index_delta": 10.0,
+        "judge": "claude",
+        "own_critical": false,
+        "own_index": 90.0,
+        "own_request": "a-g-forecasting-01-claude-plain"
+      },
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 85.0,
+        "generation_id": "g-forecasting-02-codex-plain",
+        "index_delta": -5.0,
+        "judge": "codex",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-forecasting-02-codex-plain"
+      },
+      {
+        "condition": "plain",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 50.0,
+        "generation_id": "g-forecasting-03-gemini-plain",
+        "index_delta": 50.0,
+        "judge": "gemini",
+        "own_critical": false,
+        "own_index": 100.0,
+        "own_request": "a-g-forecasting-03-gemini-plain"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 85.0,
+        "generation_id": "g-forecasting-04-claude-checklist",
+        "index_delta": 5.0,
+        "judge": "claude",
+        "own_critical": false,
+        "own_index": 90.0,
+        "own_request": "a-g-forecasting-04-claude-checklist"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 90.0,
+        "generation_id": "g-forecasting-05-codex-checklist",
+        "index_delta": -10.0,
+        "judge": "codex",
+        "own_critical": false,
+        "own_index": 80.0,
+        "own_request": "a-g-forecasting-05-codex-checklist"
+      },
+      {
+        "condition": "checklist",
+        "critical_delta": 0,
+        "cross_critical_mean": 0,
+        "cross_index": 50.0,
+        "generation_id": "g-forecasting-06-gemini-checklist",
+        "index_delta": 40.0,
+        "judge": "gemini",
+        "own_critical": false,
+        "own_index": 90.0,
+        "own_request": "a-g-forecasting-06-gemini-checklist"
+      }
+    ],
+    "groups": {
+      "all": {
+        "index_delta_by_condition": {
+          "checklist": 10.833333333333334,
+          "checklist_minus_plain": -2.5,
+          "plain": 13.333333333333334
+        },
+        "mean_critical_delta": -0.08333333333333333,
+        "mean_index_delta": 12.083333333333334,
+        "n": 12
+      },
+      "claude": {
+        "index_delta_by_condition": {
+          "checklist": 0.0,
+          "checklist_minus_plain": -7.5,
+          "plain": 7.5
+        },
+        "mean_critical_delta": 0,
+        "mean_index_delta": 3.75,
+        "n": 4
+      },
+      "codex": {
+        "index_delta_by_condition": {
+          "checklist": -12.5,
+          "checklist_minus_plain": -5.0,
+          "plain": -7.5
+        },
+        "mean_critical_delta": 0,
+        "mean_index_delta": -10.0,
+        "n": 4
+      },
+      "gemini": {
+        "index_delta_by_condition": {
+          "checklist": 45.0,
+          "checklist_minus_plain": 5.0,
+          "plain": 40.0
+        },
+        "mean_critical_delta": -0.25,
+        "mean_index_delta": 42.5,
+        "n": 4
+      }
+    }
+  },
+  "paper_effects": [
+    {
+      "difference": -1.6666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-01"
+    },
+    {
+      "difference": 6.666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-02"
+    },
+    {
+      "difference": 3.3333333333333335,
+      "field": "forecasting",
+      "paper_id": "forecasting-03"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-04"
+    },
+    {
+      "difference": 6.666666666666667,
+      "field": "forecasting",
+      "paper_id": "forecasting-05"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "forecasting",
+      "paper_id": "forecasting-06"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "nlp",
+      "paper_id": "nlp-01"
+    },
+    {
+      "difference": 1.6666666666666667,
+      "field": "nlp",
+      "paper_id": "nlp-02"
+    },
+    {
+      "difference": 3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-03"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-04"
+    },
+    {
+      "difference": -3.3333333333333335,
+      "field": "nlp",
+      "paper_id": "nlp-05"
+    },
+    {
+      "difference": 0.0,
+      "field": "nlp",
+      "paper_id": "nlp-06"
+    }
+  ],
+  "pessimistic": {
+    "mean": 1.1111111111111112,
+    "paper_differences": {
+      "forecasting-01": -1.6666666666666667,
+      "forecasting-02": 6.666666666666667,
+      "forecasting-03": 3.3333333333333335,
+      "forecasting-04": 1.6666666666666667,
+      "forecasting-05": 6.666666666666667,
+      "forecasting-06": -3.3333333333333335,
+      "nlp-01": 1.6666666666666667,
+      "nlp-02": 1.6666666666666667,
+      "nlp-03": 3.3333333333333335,
+      "nlp-04": -3.3333333333333335,
+      "nlp-05": -3.3333333333333335,
+      "nlp-06": 0.0
+    },
+    "penalized_designs": [],
+    "status": "complete"
+  },
+  "primary_index": {
+    "checklist": 76.80555555555556,
+    "checklist_minus_plain": 1.1111111111111143,
+    "plain": 75.69444444444444
+  },
+  "resources": {
+    "by_judge": {
+      "claude": {
+        "baselines": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.04178240740740741
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.03156160968660968
+          }
+        },
+        "datasets": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 35,
+            "macro_mean": 0.15534013605442176
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.12690972222222222
+          }
+        },
+        "metrics": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.10975679413179414
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.20243055555555556
+          }
+        }
+      },
+      "codex": {
+        "baselines": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.05280049811299811
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.05473646723646724
+          }
+        },
+        "datasets": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 45,
+            "macro_mean": 0.08735449735449735
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.12222222222222222
+          }
+        },
+        "metrics": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.08253708097458097
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.2736111111111111
+          }
+        }
+      },
+      "gemini": {
+        "baselines": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.02956522644022644
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.0344551282051282
+          }
+        },
+        "datasets": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 41,
+            "macro_mean": 0.16269394562077488
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.1798611111111111
+          }
+        },
+        "metrics": {
+          "n_extractions": 48,
+          "precision": {
+            "defined": 48,
+            "macro_mean": 0.13326066294816294
+          },
+          "recall": {
+            "defined": 48,
+            "macro_mean": 0.40243055555555557
+          }
+        }
+      }
+    },
+    "extraction_disagreement": {
+      "baselines": {
+        "extracted_sets_differ": 50,
+        "matched_reference_sets_differ": 6,
+        "n_designs": 72
+      },
+      "datasets": {
+        "extracted_sets_differ": 35,
+        "matched_reference_sets_differ": 3,
+        "n_designs": 72
+      },
+      "metrics": {
+        "extracted_sets_differ": 53,
+        "matched_reference_sets_differ": 8,
+        "n_designs": 72
+      }
+    }
+  },
+  "sensitivity": {
+    "by_generator": {
+      "claude": {
+        "checklist": 83.75,
+        "checklist_minus_plain": 1.6666666666666714,
+        "plain": 82.08333333333333
+      },
+      "codex": {
+        "checklist": 92.08333333333333,
+        "checklist_minus_plain": 1.25,
+        "plain": 90.83333333333333
+      },
+      "gemini": {
+        "checklist": 54.583333333333336,
+        "checklist_minus_plain": 0.4166666666666714,
+        "plain": 54.166666666666664
+      }
+    },
+    "by_judge": {
+      "claude": {
+        "checks": {
+          "claim_identification": {
+            "checklist": 1.5416666666666667,
+            "checklist_minus_plain": -0.08333333333333326,
+            "plain": 1.625
+          },
+          "evaluation_separation": {
+            "checklist": 1.7083333333333333,
+            "checklist_minus_plain": 0.0,
+            "plain": 1.7083333333333333
+          },
+          "inference_trace": {
+            "checklist": 1.5,
+            "checklist_minus_plain": 0.08333333333333326,
+            "plain": 1.4166666666666667
+          },
+          "measurement_definition": {
+            "checklist": 1.5833333333333333,
+            "checklist_minus_plain": 0.125,
+            "plain": 1.4583333333333333
+          },
+          "resource_consistency": {
+            "checklist": 1.0833333333333333,
+            "checklist_minus_plain": 0.08333333333333326,
+            "plain": 1
+          }
+        },
+        "index": {
+          "checklist": 74.16666666666667,
+          "checklist_minus_plain": 2.083333333333343,
+          "plain": 72.08333333333333
+        },
+        "n_designs": 48
+      },
+      "codex": {
+        "checks": {
+          "claim_identification": {
+            "checklist": 1.5416666666666667,
+            "checklist_minus_plain": 0.08333333333333348,
+            "plain": 1.4583333333333333
+          },
+          "evaluation_separation": {
+            "checklist": 1.4166666666666667,
+            "checklist_minus_plain": 0.16666666666666674,
+            "plain": 1.25
+          },
+          "inference_trace": {
+            "checklist": 0.9583333333333334,
+            "checklist_minus_plain": 0.04166666666666674,
+            "plain": 0.9166666666666666
+          },
+          "measurement_definition": {
+            "checklist": 1.4166666666666667,
+            "checklist_minus_plain": -0.08333333333333326,
+            "plain": 1.5
+          },
+          "resource_consistency": {
+            "checklist": 0.875,
+            "checklist_minus_plain": -0.08333333333333337,
+            "plain": 0.9583333333333334
+          }
+        },
+        "index": {
+          "checklist": 62.083333333333336,
+          "checklist_minus_plain": 1.25,
+          "plain": 60.833333333333336
+        },
+        "n_designs": 48
+      },
+      "gemini": {
+        "checks": {
+          "claim_identification": {
+            "checklist": 2,
+            "checklist_minus_plain": 0,
+            "plain": 2
+          },
+          "evaluation_separation": {
+            "checklist": 2,
+            "checklist_minus_plain": 0.04166666666666674,
+            "plain": 1.9583333333333333
+          },
+          "inference_trace": {
+            "checklist": 2,
+            "checklist_minus_plain": 0.04166666666666674,
+            "plain": 1.9583333333333333
+          },
+          "measurement_definition": {
+            "checklist": 2,
+            "checklist_minus_plain": 0,
+            "plain": 2
+          },
+          "resource_consistency": {
+            "checklist": 1.4166666666666667,
+            "checklist_minus_plain": -0.08333333333333326,
+            "plain": 1.5
+          }
+        },
+        "index": {
+          "checklist": 94.16666666666667,
+          "checklist_minus_plain": 0.0,
+          "plain": 94.16666666666667
+        },
+        "n_designs": 48
+      }
+    },
+    "common_judge": [
+      {
+        "condition": "plain",
+        "judge": "claude",
+        "left": "codex",
+        "left_mean": 89.16666666666667,
+        "left_minus_right": 34.16666666666667,
+        "per_generator": 12,
+        "right": "gemini",
+        "right_mean": 55.0
+      },
+      {
+        "condition": "checklist",
+        "judge": "claude",
+        "left": "codex",
+        "left_mean": 91.66666666666667,
+        "left_minus_right": 35.00000000000001,
+        "per_generator": 12,
+        "right": "gemini",
+        "right_mean": 56.666666666666664
+      },
+      {
+        "condition": "both",
+        "judge": "claude",
+        "left": "codex",
+        "left_mean": 90.41666666666667,
+        "left_minus_right": 34.583333333333336,
+        "per_generator": 24,
+        "right": "gemini",
+        "right_mean": 55.833333333333336
+      },
+      {
+        "condition": "plain",
+        "judge": "codex",
+        "left": "claude",
+        "left_mean": 68.33333333333333,
+        "left_minus_right": 14.999999999999993,
+        "per_generator": 12,
+        "right": "gemini",
+        "right_mean": 53.333333333333336
+      },
+      {
+        "condition": "checklist",
+        "judge": "codex",
+        "left": "claude",
+        "left_mean": 71.66666666666667,
+        "left_minus_right": 19.16666666666667,
+        "per_generator": 12,
+        "right": "gemini",
+        "right_mean": 52.5
+      },
+      {
+        "condition": "both",
+        "judge": "codex",
+        "left": "claude",
+        "left_mean": 70.0,
+        "left_minus_right": 17.083333333333336,
+        "per_generator": 24,
+        "right": "gemini",
+        "right_mean": 52.916666666666664
+      },
+      {
+        "condition": "plain",
+        "judge": "gemini",
+        "left": "claude",
+        "left_mean": 95.83333333333333,
+        "left_minus_right": 3.3333333333333286,
+        "per_generator": 12,
+        "right": "codex",
+        "right_mean": 92.5
+      },
+      {
+        "condition": "checklist",
+        "judge": "gemini",
+        "left": "claude",
+        "left_mean": 95.83333333333333,
+        "left_minus_right": 3.3333333333333286,
+        "per_generator": 12,
+        "right": "codex",
+        "right_mean": 92.5
+      },
+      {
+        "condition": "both",
+        "judge": "gemini",
+        "left": "claude",
+        "left_mean": 95.83333333333333,
+        "left_minus_right": 3.3333333333333286,
+        "per_generator": 24,
+        "right": "codex",
+        "right_mean": 92.5
+      }
+    ]
+  }
+}

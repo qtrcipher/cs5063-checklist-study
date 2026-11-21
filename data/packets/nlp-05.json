@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether language-specific calibration can support reliable automated text labels while making deferral costs visible.",
+  "method": "M1. A fixed multilingual classifier returns label probabilities. For calibration example (x,y), form score s=1-p(y|x). M2. Choose q as the ceil((n+1)(1-alpha))-th smallest calibration score; for a new input, form C(x)={y:p(y|x)>=1-q}. M3. Issue an automatic label only when C(x) contains one label; otherwise defer. M4. Compare a threshold pooled across languages with a separate threshold per language. The calibration layer changes neither model weights nor its predictions; it needs language identity and some labeled calibration cases for each language.",
+  "constraints": [
+    "Exchangeability within the relevant calibration/evaluation population is an assumption, not a guaranteed property of deployment.",
+    "The wrong-automatic-label bound is over all inputs, not conditional accuracy among non-deferred cases.",
+    "No new human scoring is requested in this study; deferral is a property of the source method.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

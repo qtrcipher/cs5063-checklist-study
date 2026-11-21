@@ -1,0 +1,45 @@
+{
+  "paper_id": "forecasting-00",
+  "source_anchors": [
+    {
+      "phrase": "Dynamic Dual-feedback Conformal Inference",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "phrase": "Common Setup.",
+      "pdf_pages": [
+        7
+      ]
+    },
+    {
+      "phrase": "Table 1:",
+      "pdf_pages": [
+        7
+      ]
+    }
+  ],
+  "representation": "Source-anchored factual paraphrase with necessary equations; no result prose copied.",
+  "withheld": [
+    "Title, author names, affiliations, email, venue, arXiv ID, URLs, self-citations",
+    "Identifying method name/acronym",
+    "All result values, rankings and tables",
+    "Published evaluation datasets, baseline selections, metric choices and significance-test answers",
+    "Unrelated task arms and deployment claims"
+  ],
+  "retained_clues": [
+    "forecasting",
+    "Technical task and algorithmic structure; language/domain constraints where essential",
+    "Generic algorithm families and mathematical operators necessary to specify the method"
+  ],
+  "uncertainty": "Anchor quality and local stationarity matter; synthetic repeats and real-stream estimates have different uncertainty interpretations.",
+  "source_pdf_sha256": "97d220bfdfa2c0a3393703c93e2597e85222b6f78a84118d4cd497c713336ba9",
+  "verified": true,
+  "verification_note": "Source method/setup text and anchors inspected; representative rendered page checked against extraction. TDS equation 18 nonlinear grouping corrected before freeze. This is source extraction, not a human quality rating.",
+  "visual_page": 4,
+  "visual_evidence": "build/phase-1/source-pages/forecasting-00.png"
+}

@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "g-forecasting-00-codex-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-00-codex-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-00-claude-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-00-claude-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-00-gemini-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-00-gemini-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-claude-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-claude-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-codex-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-codex-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-gemini-checklist",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-00-gemini-plain",
+    "kind": "generation",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "r-g-forecasting-00-codex-checklist-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-00-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-00-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-codex-plain-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-00-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-codex-plain-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-00-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-00-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-gemini-plain-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-00-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-claude-plain-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-00-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-claude-plain-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-00-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-codex-checklist-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-00-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-claude-checklist-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-00-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-claude-plain-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-00-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-gemini-plain-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-00-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-codex-plain-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-00-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-00-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-00-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-gemini-plain-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-00-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-claude-checklist-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-00-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-claude-plain-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-00-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-gemini-plain-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-00-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-00-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-00-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-00-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "nlp-00",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-00-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-codex-plain-gemini",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-00-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-00-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "pilot",
+    "paper_id": "forecasting-00",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-00-gemini-checklist"
+    ]
+  },
+  {
+    "id": "c-02b2ad7ad7d50ae3",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-8be4aa48a879ae8b",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-63ec2728f0b2ca3c",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-61e8770c9700d736",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-29cd41941c8565dc",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-f1ccaf22690da186",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-ea69e42505e62099",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-09f683f5bbccd76a",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-13c8e9d36e646486",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-251703332f7f504e",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-b609609db3cfdca4",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-a3120b77f0867fc0",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-965a9aeff01d3522",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-036ea84961c8d2af",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-2467b807e05d295f",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-0e53b4cf910b99fc",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-518819a204ec3b62",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-3fffc97b77fa5ea9",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-d7adf4d5a0bb2a51",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-1ad62908c60a2b0f",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-7d22f46b2dfaa6dd",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-e0260c63680f26ff",
+    "kind": "control",
+    "split": "pilot",
+    "family": "claude",
+    "control_id": "pilot-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-60fa576e154b1222",
+    "kind": "control",
+    "split": "pilot",
+    "family": "gemini",
+    "control_id": "pilot-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-2bac3230ec342949",
+    "kind": "control",
+    "split": "pilot",
+    "family": "codex",
+    "control_id": "pilot-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-01-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-02-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-03-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-04-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-05-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-forecasting-06-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-01-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-02-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-03-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-04-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-05-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-codex-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-codex-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-gemini-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-gemini-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-claude-checklist",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "condition": "checklist",
+    "depends_on": []
+  },
+  {
+    "id": "g-nlp-06-claude-plain",
+    "kind": "generation",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "condition": "plain",
+    "depends_on": []
+  },
+  {
+    "id": "a-g-forecasting-03-gemini-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-01-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-03-gemini-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-02-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-03-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-06-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-03-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-05-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-05-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-02-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-05-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-01-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-03-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-03-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-01-gemini-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-06-gemini-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-06-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-06-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-04-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-05-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-05-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-01-claude-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-04-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-05-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-04-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-01-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-04-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-06-claude-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-02-codex-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-02-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-06-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-01-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-06-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-01-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-03-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-03-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-01-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-03-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-02-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-04-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-03-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-05-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-01-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-06-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-01-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-01-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-01-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-05-codex-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-01-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-05-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-03-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-04-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-04-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-02-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-02-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-04-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-06-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-02-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-06-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-03-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-02-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-nlp-04-claude-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "own_family": true,
+    "depends_on": [
+      "g-nlp-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-03-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-02-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-forecasting-01-claude-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-02-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-02-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-01-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-02-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-06-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-04-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-05-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-01-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-02-claude-checklist"
+    ]
+  },
+  {
+    "id": "a-g-forecasting-06-gemini-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "gemini",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-04-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-04-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-02-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-02-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-06-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-02-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-06-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-06-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-05-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-02-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-01-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-04-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-05-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-05-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-06-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-04-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-05-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-03-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-01-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-06-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-06-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-01-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-02-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-06-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-03-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-03-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-05-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-01-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "a-g-forecasting-02-codex-plain",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "codex",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-02-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-04-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-04-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-02-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-05-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-02-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-04-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-03-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-02-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-02",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-02-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-02-codex-plain"
+    ]
+  },
+  {
+    "id": "a-g-forecasting-04-claude-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "claude",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-05-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-codex-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-03-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-05-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-04-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-04-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-01-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-01",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-01-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-codex-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-05-codex-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-03-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-02-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-04-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-forecasting-04-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-gemini-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-02-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-04-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-06-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-03-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-03-gemini-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-03",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-03-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-02-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-02",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-02-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-claude-checklist-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "codex",
+    "depends_on": [
+      "g-nlp-01-claude-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-03-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-04-codex-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-04",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-04-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-claude-checklist-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-06-claude-checklist"
+    ]
+  },
+  {
+    "id": "a-g-forecasting-05-codex-checklist",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "codex",
+    "own_family": true,
+    "depends_on": [
+      "g-forecasting-05-codex-checklist"
+    ]
+  },
+  {
+    "id": "r-g-nlp-05-gemini-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-05",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-05-gemini-checklist"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-05-gemini-plain-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-05",
+    "family": "claude",
+    "depends_on": [
+      "g-forecasting-05-gemini-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-03-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-03",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-03-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-06-claude-plain-gemini",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-06",
+    "family": "gemini",
+    "depends_on": [
+      "g-nlp-06-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-forecasting-06-claude-plain-codex",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "forecasting-06",
+    "family": "codex",
+    "depends_on": [
+      "g-forecasting-06-claude-plain"
+    ]
+  },
+  {
+    "id": "r-g-nlp-01-codex-checklist-claude",
+    "kind": "rating",
+    "split": "test",
+    "paper_id": "nlp-01",
+    "family": "claude",
+    "depends_on": [
+      "g-nlp-01-codex-checklist"
+    ]
+  },
+  {
+    "id": "c-fcb546fc8de2ab11",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-07",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-9cecdbd2dc5e0e1a",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-10",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-d6edd1761deb899c",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-b4f680088cd5ef4a",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-552ca84e63f8a92f",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-08",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-c73bf478361c3b17",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-05",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-749d27b39283d901",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-07",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-93a26bfb81b85ed0",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-7a38a31e58f146cf",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-06",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-5977ecd3d96a3353",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-12",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-5fc1e6a42c789eb9",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-736cb74f041f8325",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-09",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-1d67a53ba954aac2",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-07",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-7177a92daea3b112",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-e0fd849e1a2fa17b",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-ea56f176bc6c72df",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-09",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-6cefd4c203e90f93",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-11",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-913d718a5b921330",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-013f46c45664aa44",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-06",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-dd7e27818b295bc4",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-12",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-e8ad76a34c36389c",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-08",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-4121088dc29d1388",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-05",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-511c509e30a06b6c",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-b16f4ad72e4a8010",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-0c031bdcaa1cb75b",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-05",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-ce3833fdca6a8fbd",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-07",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-902ddaa0fa7f0241",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-05",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-0cd2fff092066891",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-10",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-3f27be0b15370805",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-05",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-bc7996a3e5c79208",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-159fd39783070764",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-1e877ebe99f55c92",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-8ddb24aa4f4e5fd1",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-11",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-0bb580309170ca7f",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-07",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-f161f05ee2459571",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-10",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-2f50db112411d12f",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-09",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-ab82a04d217118bf",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-12",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-e1f4212b70bf1dcc",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-09",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-5a0c6c6f77a88cc7",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-06",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-1d01584a4034cc77",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-08",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-a46c1f5448f9a9fb",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-b7deb50ceb8605a6",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-06",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-01bce347cb4c8faa",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-10",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-5fbfb704053675f6",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-03",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-fedacd7ec2ea7230",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-c2636823fb72fbfb",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-08",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-3e73c320bc8e3641",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-22e20de4cbd39103",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-11",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-65eae788aef905e0",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-06",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-7f601e2e7121e011",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-08",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-0e1292c45d151d57",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-12",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-91f9515fca5d37ea",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-12",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-e3fee587cd96e539",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-04",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-a9e9f06493fce646",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-03",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-a7ba5177cfbe4f90",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-02",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-9a5e19134551c619",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-06",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-be57caba791c7e84",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-12",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-f25027b6ac0146e7",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-01",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-a5d4640efaea00b9",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-02",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-ac0f08193d95ceb4",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-10",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-6be7a924f4be7043",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-10",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-7ce2d43bacdd6af6",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-11",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-9fc370e2788b82e1",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-09",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-72b0703eafb26f15",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-08",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-320ca15d01804bcd",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-07",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-cb371fda8647b2b7",
+    "kind": "control",
+    "split": "test",
+    "family": "gemini",
+    "control_id": "test-05",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-ed637f05832b7fc2",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-04",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-777523fb81c80e0a",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-64de5a7286890999",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-11",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-3ec0c6cda719687a",
+    "kind": "control",
+    "split": "test",
+    "family": "claude",
+    "control_id": "test-09",
+    "variant": "damaged",
+    "depends_on": []
+  },
+  {
+    "id": "c-afc9b5d33200dc83",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-01",
+    "variant": "compliant",
+    "depends_on": []
+  },
+  {
+    "id": "c-67d5e6fa9f98f1ff",
+    "kind": "control",
+    "split": "test",
+    "family": "codex",
+    "control_id": "test-11",
+    "variant": "damaged",
+    "depends_on": []
+  }
+]

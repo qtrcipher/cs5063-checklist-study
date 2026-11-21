@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether two-stage distillation yields compact raw-text Vietnamese classifiers with useful accuracy and efficiency.",
+  "method": "M1. Train a compact encoder from a frozen tokenizer-compatible teacher using hidden-state matching after linear projection and head-averaged attention matching. General-distillation loss is L_hidden + L_attention. M2. Obtain task soft targets from a larger second teacher through cross-fitting: each teacher trains on other folds and predicts its held-out fold. M3. Fine-tune the student using alpha CE(gold,student) + (1-alpha) T^2 KL(teacher_T || student_T). Use layer-wise learning-rate decay so lower layers change less. M4. The student works on raw Vietnamese text without a separate word-segmentation stage.",
+  "constraints": [
+    "A compatible tokenizer is needed for the first stage; output-level second-stage targets may use a different tokenizer.",
+    "Teacher soft targets must be out of fold. General-distillation content must exclude validation/test overlap.",
+    "This packet concerns classification, not named-entity recognition or translation.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

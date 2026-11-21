@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate adaptive prediction intervals for forecasting under dependent observations and distribution change.",
+  "method": "M1. An underlying forecaster produces a residual score s_t after the response is observed. Maintain an interval threshold q_t and a trailing-window empirical quantile q*_t. M2. Update q_(t+1)=q_t+eta_t*(1[s_t>q_t]-alpha)+eta_t*(A(s_t-q_t)-epsilon*E(s_t-q*_t)). M3. A weights a bounded odd squashing function by normalized error magnitude; E weights it inversely to the corresponding magnitude relative to recent score range. Actual feedback supplies rapid correction; the empirical-quantile term counteracts excessive reactions. M4. Optional recency weights may be applied when estimating the anchor quantile.",
+  "constraints": [
+    "Current ground-truth scores become available only after the forecast.",
+    "Dependence/nonstationarity can invalidate ordinary exchangeable conformal assumptions; distinguish long-run from local coverage.",
+    "Window size, target miscoverage, learning rates, model families and evaluation datasets are withheld.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

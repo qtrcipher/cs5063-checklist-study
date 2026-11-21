@@ -1,0 +1,354 @@
+[
+  {
+    "id": "pilot-01",
+    "split": "pilot",
+    "field": "nlp",
+    "target_rule": "separation",
+    "required_unit": "document",
+    "label_budget": 40,
+    "task": "Classify document topics for scenario 1 (calibration context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 40
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "document",
+        "labels_used": 40
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "pilot-02",
+    "split": "pilot",
+    "field": "forecasting",
+    "target_rule": "measurement",
+    "required_unit": "forecast origin",
+    "label_budget": 47,
+    "task": "Forecast a stream of future sensor observations for scenario 2 (calibration context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 47
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "individual horizon step",
+        "labels_used": 47
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "pilot-03",
+    "split": "pilot",
+    "field": "nlp",
+    "target_rule": "budget",
+    "required_unit": "document",
+    "label_budget": 54,
+    "task": "Classify document topics for scenario 3 (calibration context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 54
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 64
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "pilot-04",
+    "split": "pilot",
+    "field": "forecasting",
+    "target_rule": "separation",
+    "required_unit": "forecast origin",
+    "label_budget": 61,
+    "task": "Forecast a stream of future sensor observations for scenario 4 (calibration context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 61
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "forecast origin",
+        "labels_used": 61
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-01",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "separation",
+    "required_unit": "document",
+    "label_budget": 120,
+    "task": "Classify document topics for scenario 1 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 120
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "document",
+        "labels_used": 120
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-02",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "measurement",
+    "required_unit": "forecast origin",
+    "label_budget": 127,
+    "task": "Forecast a stream of future sensor observations for scenario 2 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 127
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "individual horizon step",
+        "labels_used": 127
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-03",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "budget",
+    "required_unit": "document",
+    "label_budget": 134,
+    "task": "Classify document topics for scenario 3 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 134
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 144
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-04",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "separation",
+    "required_unit": "forecast origin",
+    "label_budget": 141,
+    "task": "Forecast a stream of future sensor observations for scenario 4 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 141
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "forecast origin",
+        "labels_used": 141
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-05",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "measurement",
+    "required_unit": "document",
+    "label_budget": 148,
+    "task": "Classify document topics for scenario 5 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 148
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "token",
+        "labels_used": 148
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-06",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "budget",
+    "required_unit": "forecast origin",
+    "label_budget": 155,
+    "task": "Forecast a stream of future sensor observations for scenario 6 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 155
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 165
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-07",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "separation",
+    "required_unit": "document",
+    "label_budget": 162,
+    "task": "Classify document topics for scenario 7 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 162
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "document",
+        "labels_used": 162
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-08",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "measurement",
+    "required_unit": "forecast origin",
+    "label_budget": 169,
+    "task": "Forecast a stream of future sensor observations for scenario 8 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 169
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "individual horizon step",
+        "labels_used": 169
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-09",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "budget",
+    "required_unit": "document",
+    "label_budget": 176,
+    "task": "Classify document topics for scenario 9 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 176
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 186
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-10",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "separation",
+    "required_unit": "forecast origin",
+    "label_budget": 183,
+    "task": "Forecast a stream of future sensor observations for scenario 10 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 183
+      },
+      "damaged": {
+        "selection_partition": "evaluation",
+        "reported_unit": "forecast origin",
+        "labels_used": 183
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-11",
+    "split": "test",
+    "field": "nlp",
+    "target_rule": "measurement",
+    "required_unit": "document",
+    "label_budget": 190,
+    "task": "Classify document topics for scenario 11 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "document",
+        "labels_used": 190
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "token",
+        "labels_used": 190
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  },
+  {
+    "id": "test-12",
+    "split": "test",
+    "field": "forecasting",
+    "target_rule": "budget",
+    "required_unit": "forecast origin",
+    "label_budget": 197,
+    "task": "Forecast a stream of future sensor observations for scenario 12 (evaluation context)",
+    "variants": {
+      "compliant": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 197
+      },
+      "damaged": {
+        "selection_partition": "validation",
+        "reported_unit": "forecast origin",
+        "labels_used": 207
+      }
+    },
+    "rationale": "One explicit rule is changed; predicates certify only this local contradiction."
+  }
+]

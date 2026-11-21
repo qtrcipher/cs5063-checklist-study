@@ -1,0 +1,10 @@
+{
+  "objective": "Evaluate whether temporally structured text channels improve forecasts of numerical observations.",
+  "method": "M1. Align text with each numerical timestamp. A pretrained text encoder keeps attention/feed-forward weights fixed while allowing normalization and positional parameters to adapt. Compress token representations into timestamp embeddings. M2. A sparse autoencoder learns latent semantic factors using reconstruction loss plus L1 sparsity. Project factors to numerical-channel dimensionality, with an orthogonality penalty on normalized channel columns. M3. Concatenate projected text and numerical channels. Decompose both into frequency-based trend and seasonal components, and use a common forecasting backbone to model their temporal patterns.",
+  "constraints": [
+    "Text timestamps and availability must align with numerical histories. Missing text is represented explicitly.",
+    "Forecast the original numerical observation, not a text-derived surrogate.",
+    "Domain names and published evaluation choices are withheld; do not assume text is always causally informative.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

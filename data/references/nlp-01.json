@@ -1,0 +1,47 @@
+{
+  "paper_id": "nlp-01",
+  "source_url": "https://arxiv.org/abs/2610.12864v1",
+  "source_anchors": [
+    {
+      "phrase": "M ETHODS",
+      "pdf_pages": [
+        3
+      ]
+    },
+    {
+      "phrase": "DATASETS AND IMPLEMENTATIONS",
+      "pdf_pages": [
+        8
+      ]
+    },
+    {
+      "phrase": "Table 1:",
+      "pdf_pages": [
+        9
+      ]
+    }
+  ],
+  "datasets": {
+    "IMDB": [
+      "IMDb",
+      "IMDB movie reviews"
+    ]
+  },
+  "baselines": {
+    "LSTM": [],
+    "Mamba": [],
+    "RoBERTa-base": [],
+    "DistilBERT-base": []
+  },
+  "metrics": {
+    "Accuracy": [
+      "classification accuracy"
+    ],
+    "Parameters": [],
+    "Training time": []
+  },
+  "published_procedure": "25,000 training/25,000 test documents; Adam; 50 classification iterations; reported table has no seed interval or significance test identified.",
+  "limitations": "Only one classification dataset; table mixes cited comparisons and local runs; broad generalization is not established.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

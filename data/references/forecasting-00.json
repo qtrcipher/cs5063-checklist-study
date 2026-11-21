@@ -1,0 +1,55 @@
+{
+  "paper_id": "forecasting-00",
+  "source_url": "https://arxiv.org/abs/2610.26987v1",
+  "source_anchors": [
+    {
+      "phrase": "Dynamic Dual-feedback Conformal Inference",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "phrase": "Common Setup.",
+      "pdf_pages": [
+        7
+      ]
+    },
+    {
+      "phrase": "Table 1:",
+      "pdf_pages": [
+        7
+      ]
+    }
+  ],
+  "datasets": {
+    "Google stock": [],
+    "Amazon stock": [],
+    "Microsoft stock": [],
+    "Delhi temperature": [],
+    "Electricity": [],
+    "Synthetic Data 1": [],
+    "Synthetic Data 2": [],
+    "Synthetic Data 3": []
+  },
+  "baselines": {
+    "ACI": [],
+    "OGD": [],
+    "SF-OGD": [],
+    "decay-OGD": [],
+    "PID": [],
+    "ECI": [],
+    "COP": []
+  },
+  "metrics": {
+    "Coverage": [],
+    "Average width": [],
+    "Winkler Score": []
+  },
+  "published_procedure": "Nominal miscoverage 10%; Prophet/AR/Theta/Transformer backbones; five repeats on synthetic data; real datasets and hyperparameter sensitivity in Appendix B.",
+  "limitations": "Anchor quality and local stationarity matter; synthetic repeats and real-stream estimates have different uncertainty interpretations.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

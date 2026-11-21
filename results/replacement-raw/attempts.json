@@ -1,0 +1,6290 @@
+[
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
+    "request_id": "a-g-forecasting-01-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2543,
+      "output_tokens_details": {
+        "thinking_tokens": 1208
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
+    "request_id": "a-g-forecasting-02-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2369,
+      "output_tokens": 890,
+      "reasoning_output_tokens": 118
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
+    "request_id": "a-g-forecasting-03-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 744,
+      "promptTokenCount": 1806,
+      "thoughtsTokenCount": 2475,
+      "totalTokenCount": 5025
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
+    "request_id": "a-g-forecasting-04-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1919,
+      "output_tokens_details": {
+        "thinking_tokens": 727
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
+    "request_id": "a-g-forecasting-05-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2373,
+      "output_tokens": 792,
+      "reasoning_output_tokens": 135
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
+    "request_id": "a-g-forecasting-06-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 739,
+      "promptTokenCount": 1947,
+      "thoughtsTokenCount": 4607,
+      "totalTokenCount": 7293
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
+    "request_id": "a-g-nlp-01-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2322,
+      "output_tokens_details": {
+        "thinking_tokens": 1004
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
+    "request_id": "a-g-nlp-02-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2289,
+      "output_tokens": 879,
+      "reasoning_output_tokens": 105
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
+    "request_id": "a-g-nlp-03-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 780,
+      "promptTokenCount": 1848,
+      "thoughtsTokenCount": 3858,
+      "totalTokenCount": 6486
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
+    "request_id": "a-g-nlp-04-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2255,
+      "output_tokens_details": {
+        "thinking_tokens": 930
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
+    "request_id": "a-g-nlp-05-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2356,
+      "output_tokens": 821,
+      "reasoning_output_tokens": 93
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
+    "request_id": "a-g-nlp-06-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 722,
+      "promptTokenCount": 2039,
+      "thoughtsTokenCount": 1559,
+      "totalTokenCount": 4320
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
+    "request_id": "c-013f46c45664aa44",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 224,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 903,
+      "totalTokenCount": 1414
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
+    "request_id": "c-01bce347cb4c8faa",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 236,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 758,
+      "totalTokenCount": 1282
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
+    "request_id": "c-02b2ad7ad7d50ae3",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 215,
+      "promptTokenCount": 285,
+      "thoughtsTokenCount": 997,
+      "totalTokenCount": 1497
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
+    "request_id": "c-036ea84961c8d2af",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 377,
+      "output_tokens_details": {
+        "thinking_tokens": 130
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
+    "request_id": "c-09f683f5bbccd76a",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 218,
+      "promptTokenCount": 280,
+      "thoughtsTokenCount": 650,
+      "totalTokenCount": 1148
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
+    "request_id": "c-0bb580309170ca7f",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 127,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
+    "request_id": "c-0c031bdcaa1cb75b",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 370,
+      "output_tokens_details": {
+        "thinking_tokens": 117
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
+    "request_id": "c-0cd2fff092066891",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
+    "request_id": "c-0e1292c45d151d57",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 479,
+      "output_tokens_details": {
+        "thinking_tokens": 193
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
+    "request_id": "c-0e53b4cf910b99fc",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 241,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
+    "request_id": "c-13c8e9d36e646486",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 932,
+      "output_tokens": 144,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
+    "request_id": "c-159fd39783070764",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 346,
+      "output_tokens_details": {
+        "thinking_tokens": 98
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "kind": "control",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
+    "request_id": "c-1ad62908c60a2b0f",
+    "split": "pilot",
+    "status": "blocked"
+  },
+  {
+    "attempt_folder": "c-1ad62908c60a2b0f--retry-1",
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
+    "request_id": "c-1ad62908c60a2b0f",
+    "retry_of": "c-1ad62908c60a2b0f",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 214,
+      "promptTokenCount": 286,
+      "thoughtsTokenCount": 834,
+      "totalTokenCount": 1334
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
+    "request_id": "c-1d01584a4034cc77",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 142,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "kind": "control",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
+    "request_id": "c-1d67a53ba954aac2",
+    "split": "test",
+    "status": "blocked"
+  },
+  {
+    "attempt_folder": "c-1d67a53ba954aac2--retry-1",
+    "client_version": null,
+    "family": "gemini",
+    "kind": "control",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
+    "request_id": "c-1d67a53ba954aac2",
+    "retry_of": "c-1d67a53ba954aac2",
+    "split": "test",
+    "status": "blocked"
+  },
+  {
+    "attempt_folder": "c-1d67a53ba954aac2--retry-2",
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
+    "request_id": "c-1d67a53ba954aac2",
+    "retry_of": "c-1d67a53ba954aac2--retry-1",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 228,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 773,
+      "totalTokenCount": 1283
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
+    "request_id": "c-1e877ebe99f55c92",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 433,
+      "output_tokens_details": {
+        "thinking_tokens": 164
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
+    "request_id": "c-22e20de4cbd39103",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 228,
+      "promptTokenCount": 283,
+      "thoughtsTokenCount": 867,
+      "totalTokenCount": 1378
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
+    "request_id": "c-2467b807e05d295f",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 222,
+      "promptTokenCount": 280,
+      "thoughtsTokenCount": 935,
+      "totalTokenCount": 1437
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
+    "request_id": "c-251703332f7f504e",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 386,
+      "output_tokens_details": {
+        "thinking_tokens": 123
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
+    "request_id": "c-29cd41941c8565dc",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 932,
+      "output_tokens": 145,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
+    "request_id": "c-2bac3230ec342949",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 927,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
+    "request_id": "c-2f50db112411d12f",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 146,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
+    "request_id": "c-320ca15d01804bcd",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 227,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
+    "request_id": "c-3e73c320bc8e3641",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 932,
+      "output_tokens": 178,
+      "reasoning_output_tokens": 31
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
+    "request_id": "c-3ec0c6cda719687a",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 384,
+      "output_tokens_details": {
+        "thinking_tokens": 143
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
+    "request_id": "c-3f27be0b15370805",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 213,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 677,
+      "totalTokenCount": 1172
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
+    "request_id": "c-3fffc97b77fa5ea9",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 927,
+      "output_tokens": 169,
+      "reasoning_output_tokens": 27
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
+    "request_id": "c-4121088dc29d1388",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 133,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
+    "request_id": "c-511c509e30a06b6c",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 348,
+      "output_tokens_details": {
+        "thinking_tokens": 82
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
+    "request_id": "c-518819a204ec3b62",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "thinking_tokens": 84
+      }
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
+    "request_id": "c-552ca84e63f8a92f",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 413,
+      "output_tokens_details": {
+        "thinking_tokens": 144
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
+    "request_id": "c-5977ecd3d96a3353",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 217,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 775,
+      "totalTokenCount": 1280
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
+    "request_id": "c-5a0c6c6f77a88cc7",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
+    "request_id": "c-5fbfb704053675f6",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 235,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 807,
+      "totalTokenCount": 1324
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
+    "request_id": "c-5fc1e6a42c789eb9",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 242,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 1246,
+      "totalTokenCount": 1775
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
+    "request_id": "c-60fa576e154b1222",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 237,
+      "promptTokenCount": 285,
+      "thoughtsTokenCount": 1015,
+      "totalTokenCount": 1537
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
+    "request_id": "c-61e8770c9700d736",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 229,
+      "promptTokenCount": 280,
+      "thoughtsTokenCount": 921,
+      "totalTokenCount": 1430
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
+    "request_id": "c-63ec2728f0b2ca3c",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 399,
+      "output_tokens_details": {
+        "thinking_tokens": 133
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
+    "request_id": "c-64de5a7286890999",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
+    "request_id": "c-65eae788aef905e0",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 412,
+      "output_tokens_details": {
+        "thinking_tokens": 148
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
+    "request_id": "c-67d5e6fa9f98f1ff",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 162,
+      "reasoning_output_tokens": 27
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
+    "request_id": "c-6be7a924f4be7043",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 474,
+      "output_tokens_details": {
+        "thinking_tokens": 209
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
+    "request_id": "c-6cefd4c203e90f93",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 232,
+      "promptTokenCount": 283,
+      "thoughtsTokenCount": 823,
+      "totalTokenCount": 1338
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
+    "request_id": "c-7177a92daea3b112",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 238,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 1050,
+      "totalTokenCount": 1570
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
+    "request_id": "c-72b0703eafb26f15",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 243,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 938,
+      "totalTokenCount": 1468
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
+    "request_id": "c-736cb74f041f8325",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 333,
+      "output_tokens_details": {
+        "thinking_tokens": 86
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
+    "request_id": "c-749d27b39283d901",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 234,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 944,
+      "totalTokenCount": 1460
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
+    "request_id": "c-777523fb81c80e0a",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 403,
+      "output_tokens_details": {
+        "thinking_tokens": 137
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
+    "request_id": "c-7a38a31e58f146cf",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 142,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
+    "request_id": "c-7ce2d43bacdd6af6",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 426,
+      "output_tokens_details": {
+        "thinking_tokens": 179
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
+    "request_id": "c-7d22f46b2dfaa6dd",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 232,
+      "promptTokenCount": 285,
+      "thoughtsTokenCount": 654,
+      "totalTokenCount": 1171
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
+    "request_id": "c-7f601e2e7121e011",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 235,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 993,
+      "totalTokenCount": 1516
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
+    "request_id": "c-8be4aa48a879ae8b",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 927,
+      "output_tokens": 132,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
+    "request_id": "c-8ddb24aa4f4e5fd1",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 416,
+      "output_tokens_details": {
+        "thinking_tokens": 162
+      }
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
+    "request_id": "c-902ddaa0fa7f0241",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "thinking_tokens": 88
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
+    "request_id": "c-913d718a5b921330",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 132,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
+    "request_id": "c-91f9515fca5d37ea",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
+    "request_id": "c-93a26bfb81b85ed0",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 225,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 1010,
+      "totalTokenCount": 1517
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
+    "request_id": "c-965a9aeff01d3522",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 233,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
+    "request_id": "c-9a5e19134551c619",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 398,
+      "output_tokens_details": {
+        "thinking_tokens": 135
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
+    "request_id": "c-9cecdbd2dc5e0e1a",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 229,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 920,
+      "totalTokenCount": 1437
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
+    "request_id": "c-9fc370e2788b82e1",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 139,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
+    "request_id": "c-a3120b77f0867fc0",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 932,
+      "output_tokens": 135,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
+    "request_id": "c-a46c1f5448f9a9fb",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
+    "request_id": "c-a5d4640efaea00b9",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 409,
+      "output_tokens_details": {
+        "thinking_tokens": 148
+      }
+    }
+  },
+  {
+    "client_version": "2.1.330 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
+    "request_id": "c-a7ba5177cfbe4f90",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 456,
+      "output_tokens_details": {
+        "thinking_tokens": 169
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
+    "request_id": "c-a9e9f06493fce646",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 169,
+      "reasoning_output_tokens": 26
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
+    "request_id": "c-ab82a04d217118bf",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
+    "request_id": "c-ac0f08193d95ceb4",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
+    "request_id": "c-afc9b5d33200dc83",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 142,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
+    "request_id": "c-b16f4ad72e4a8010",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 236,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
+    "request_id": "c-b4f680088cd5ef4a",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 220,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 1032,
+      "totalTokenCount": 1539
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
+    "request_id": "c-b609609db3cfdca4",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 395,
+      "output_tokens_details": {
+        "thinking_tokens": 113
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
+    "request_id": "c-b7deb50ceb8605a6",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 219,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 932,
+      "totalTokenCount": 1438
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
+    "request_id": "c-bc7996a3e5c79208",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 241,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
+    "request_id": "c-be57caba791c7e84",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 230,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 836,
+      "totalTokenCount": 1354
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
+    "request_id": "c-c2636823fb72fbfb",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 932,
+      "output_tokens": 169,
+      "reasoning_output_tokens": 27
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
+    "request_id": "c-c73bf478361c3b17",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 178,
+      "reasoning_output_tokens": 35
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
+    "request_id": "c-cb371fda8647b2b7",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 239,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 1028,
+      "totalTokenCount": 1549
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
+    "request_id": "c-ce3833fdca6a8fbd",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 926,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
+    "request_id": "c-d6edd1761deb899c",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 145,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
+    "request_id": "c-d7adf4d5a0bb2a51",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 214,
+      "promptTokenCount": 280,
+      "thoughtsTokenCount": 596,
+      "totalTokenCount": 1090
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
+    "request_id": "c-dd7e27818b295bc4",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "thinking_tokens": 126
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
+    "request_id": "c-e0260c63680f26ff",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 354,
+      "output_tokens_details": {
+        "thinking_tokens": 109
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
+    "request_id": "c-e0fd849e1a2fa17b",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 174,
+      "reasoning_output_tokens": 35
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
+    "request_id": "c-e1f4212b70bf1dcc",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 240,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 737,
+      "totalTokenCount": 1259
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
+    "request_id": "c-e3fee587cd96e539",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 238,
+      "promptTokenCount": 287,
+      "thoughtsTokenCount": 1016,
+      "totalTokenCount": 1541
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
+    "request_id": "c-e8ad76a34c36389c",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 485,
+      "output_tokens_details": {
+        "thinking_tokens": 216
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
+    "request_id": "c-ea56f176bc6c72df",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 233,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 1027,
+      "totalTokenCount": 1542
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
+    "request_id": "c-ea69e42505e62099",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 927,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "codex-cli 0.171.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
+    "request_id": "c-ed637f05832b7fc2",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 931,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": "2.1.329 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
+    "request_id": "c-f161f05ee2459571",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 270,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "control",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
+    "request_id": "c-f1ccaf22690da186",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 933,
+      "output_tokens": 180,
+      "reasoning_output_tokens": 33
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
+    "request_id": "c-f25027b6ac0146e7",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 224,
+      "promptTokenCount": 282,
+      "thoughtsTokenCount": 960,
+      "totalTokenCount": 1466
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "control",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
+    "request_id": "c-fcb546fc8de2ab11",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 440,
+      "output_tokens_details": {
+        "thinking_tokens": 169
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "control",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
+    "request_id": "c-fedacd7ec2ea7230",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 217,
+      "promptTokenCount": 288,
+      "thoughtsTokenCount": 864,
+      "totalTokenCount": 1369
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
+    "request_id": "g-forecasting-00-claude-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3388,
+      "output_tokens_details": {
+        "thinking_tokens": 716
+      }
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
+    "request_id": "g-forecasting-00-claude-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3325,
+      "output_tokens_details": {
+        "thinking_tokens": 790
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
+    "request_id": "g-forecasting-00-codex-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1081,
+      "output_tokens": 1092,
+      "reasoning_output_tokens": 93
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
+    "request_id": "g-forecasting-00-codex-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1032,
+      "output_tokens": 1086,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
+    "request_id": "g-forecasting-00-gemini-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1371,
+      "promptTokenCount": 456,
+      "thoughtsTokenCount": 906,
+      "totalTokenCount": 2733
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
+    "request_id": "g-forecasting-00-gemini-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1198,
+      "promptTokenCount": 407,
+      "thoughtsTokenCount": 808,
+      "totalTokenCount": 2413
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
+    "request_id": "g-forecasting-01-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3415,
+      "output_tokens_details": {
+        "thinking_tokens": 500
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
+    "request_id": "g-forecasting-01-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3543,
+      "output_tokens_details": {
+        "thinking_tokens": 481
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
+    "request_id": "g-forecasting-01-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1038,
+      "output_tokens": 1167,
+      "reasoning_output_tokens": 46
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
+    "request_id": "g-forecasting-01-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 989,
+      "output_tokens": 1084,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
+    "request_id": "g-forecasting-01-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1146,
+      "promptTokenCount": 394,
+      "thoughtsTokenCount": 859,
+      "totalTokenCount": 2399
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
+    "request_id": "g-forecasting-01-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1172,
+      "promptTokenCount": 345,
+      "thoughtsTokenCount": 696,
+      "totalTokenCount": 2213
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
+    "request_id": "g-forecasting-02-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3713,
+      "output_tokens_details": {
+        "thinking_tokens": 1189
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
+    "request_id": "g-forecasting-02-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3609,
+      "output_tokens_details": {
+        "thinking_tokens": 1020
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
+    "request_id": "g-forecasting-02-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1057,
+      "output_tokens": 1123,
+      "reasoning_output_tokens": 44
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
+    "request_id": "g-forecasting-02-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1008,
+      "output_tokens": 1134,
+      "reasoning_output_tokens": 68
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
+    "request_id": "g-forecasting-02-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1185,
+      "promptTokenCount": 433,
+      "thoughtsTokenCount": 1049,
+      "totalTokenCount": 2667
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
+    "request_id": "g-forecasting-02-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1182,
+      "promptTokenCount": 384,
+      "thoughtsTokenCount": 564,
+      "totalTokenCount": 2130
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
+    "request_id": "g-forecasting-03-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3079,
+      "output_tokens_details": {
+        "thinking_tokens": 562
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
+    "request_id": "g-forecasting-03-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3011,
+      "output_tokens_details": {
+        "thinking_tokens": 432
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
+    "request_id": "g-forecasting-03-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1073,
+      "output_tokens": 1079,
+      "reasoning_output_tokens": 40
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
+    "request_id": "g-forecasting-03-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1024,
+      "output_tokens": 1066,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
+    "request_id": "g-forecasting-03-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1098,
+      "promptTokenCount": 441,
+      "thoughtsTokenCount": 786,
+      "totalTokenCount": 2325
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
+    "request_id": "g-forecasting-03-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1135,
+      "promptTokenCount": 392,
+      "thoughtsTokenCount": 885,
+      "totalTokenCount": 2412
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
+    "request_id": "g-forecasting-04-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3608,
+      "output_tokens_details": {
+        "thinking_tokens": 1131
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
+    "request_id": "g-forecasting-04-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3426,
+      "output_tokens_details": {
+        "thinking_tokens": 780
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
+    "request_id": "g-forecasting-04-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1059,
+      "output_tokens": 1020,
+      "reasoning_output_tokens": 47
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
+    "request_id": "g-forecasting-04-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1010,
+      "output_tokens": 1097,
+      "reasoning_output_tokens": 37
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
+    "request_id": "g-forecasting-04-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1243,
+      "promptTokenCount": 431,
+      "thoughtsTokenCount": 807,
+      "totalTokenCount": 2481
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
+    "request_id": "g-forecasting-04-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1165,
+      "promptTokenCount": 382,
+      "thoughtsTokenCount": 824,
+      "totalTokenCount": 2371
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
+    "request_id": "g-forecasting-05-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3147,
+      "output_tokens_details": {
+        "thinking_tokens": 606
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
+    "request_id": "g-forecasting-05-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3435,
+      "output_tokens_details": {
+        "thinking_tokens": 828
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
+    "request_id": "g-forecasting-05-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1042,
+      "output_tokens": 1133,
+      "reasoning_output_tokens": 30
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
+    "request_id": "g-forecasting-05-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 993,
+      "output_tokens": 1059,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
+    "request_id": "g-forecasting-05-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1208,
+      "promptTokenCount": 404,
+      "thoughtsTokenCount": 723,
+      "totalTokenCount": 2335
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
+    "request_id": "g-forecasting-05-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1149,
+      "promptTokenCount": 355,
+      "thoughtsTokenCount": 602,
+      "totalTokenCount": 2106
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
+    "request_id": "g-forecasting-06-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3917,
+      "output_tokens_details": {
+        "thinking_tokens": 973
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
+    "request_id": "g-forecasting-06-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3147,
+      "output_tokens_details": {
+        "thinking_tokens": 526
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
+    "request_id": "g-forecasting-06-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1064,
+      "output_tokens": 1200,
+      "reasoning_output_tokens": 84
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
+    "request_id": "g-forecasting-06-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1015,
+      "output_tokens": 1113,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
+    "request_id": "g-forecasting-06-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1286,
+      "promptTokenCount": 423,
+      "thoughtsTokenCount": 861,
+      "totalTokenCount": 2570
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
+    "request_id": "g-forecasting-06-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1143,
+      "promptTokenCount": 374,
+      "thoughtsTokenCount": 865,
+      "totalTokenCount": 2382
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
+    "request_id": "g-nlp-00-claude-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3043,
+      "output_tokens_details": {
+        "thinking_tokens": 448
+      }
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
+    "request_id": "g-nlp-00-claude-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2825,
+      "output_tokens_details": {
+        "thinking_tokens": 285
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
+    "request_id": "g-nlp-00-codex-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1068,
+      "output_tokens": 1212,
+      "reasoning_output_tokens": 82
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
+    "request_id": "g-nlp-00-codex-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1019,
+      "output_tokens": 1168,
+      "reasoning_output_tokens": 61
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
+    "request_id": "g-nlp-00-gemini-checklist",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1249,
+      "promptTokenCount": 437,
+      "thoughtsTokenCount": 651,
+      "totalTokenCount": 2337
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
+    "request_id": "g-nlp-00-gemini-plain",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1174,
+      "promptTokenCount": 388,
+      "thoughtsTokenCount": 968,
+      "totalTokenCount": 2530
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
+    "request_id": "g-nlp-01-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3086,
+      "output_tokens_details": {
+        "thinking_tokens": 538
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
+    "request_id": "g-nlp-01-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2518,
+      "output_tokens_details": {
+        "thinking_tokens": 59
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
+    "request_id": "g-nlp-01-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1058,
+      "output_tokens": 1123,
+      "reasoning_output_tokens": 39
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
+    "request_id": "g-nlp-01-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1009,
+      "output_tokens": 955,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
+    "request_id": "g-nlp-01-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1076,
+      "promptTokenCount": 424,
+      "thoughtsTokenCount": 795,
+      "totalTokenCount": 2295
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
+    "request_id": "g-nlp-01-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1104,
+      "promptTokenCount": 375,
+      "thoughtsTokenCount": 534,
+      "totalTokenCount": 2013
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
+    "request_id": "g-nlp-02-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 4644,
+      "output_tokens_details": {
+        "thinking_tokens": 1770
+      }
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
+    "request_id": "g-nlp-02-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3730,
+      "output_tokens_details": {
+        "thinking_tokens": 978
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
+    "request_id": "g-nlp-02-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1069,
+      "output_tokens": 1119,
+      "reasoning_output_tokens": 45
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
+    "request_id": "g-nlp-02-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1020,
+      "output_tokens": 1057,
+      "reasoning_output_tokens": 55
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
+    "request_id": "g-nlp-02-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1253,
+      "promptTokenCount": 434,
+      "thoughtsTokenCount": 837,
+      "totalTokenCount": 2524
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
+    "request_id": "g-nlp-02-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1172,
+      "promptTokenCount": 385,
+      "thoughtsTokenCount": 468,
+      "totalTokenCount": 2025
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
+    "request_id": "g-nlp-03-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3934,
+      "output_tokens_details": {
+        "thinking_tokens": 1494
+      }
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
+    "request_id": "g-nlp-03-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3582,
+      "output_tokens_details": {
+        "thinking_tokens": 1104
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
+    "request_id": "g-nlp-03-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1075,
+      "output_tokens": 1129,
+      "reasoning_output_tokens": 71
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
+    "request_id": "g-nlp-03-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1026,
+      "output_tokens": 1059,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
+    "request_id": "g-nlp-03-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1220,
+      "promptTokenCount": 453,
+      "thoughtsTokenCount": 744,
+      "totalTokenCount": 2417
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "kind": "generation",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
+    "request_id": "g-nlp-03-gemini-plain",
+    "split": "test",
+    "status": "blocked"
+  },
+  {
+    "attempt_folder": "g-nlp-03-gemini-plain--retry-1",
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
+    "request_id": "g-nlp-03-gemini-plain",
+    "retry_of": "g-nlp-03-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1169,
+      "promptTokenCount": 404,
+      "thoughtsTokenCount": 1001,
+      "totalTokenCount": 2574
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
+    "request_id": "g-nlp-04-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3071,
+      "output_tokens_details": {
+        "thinking_tokens": 644
+      }
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
+    "request_id": "g-nlp-04-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 4094,
+      "output_tokens_details": {
+        "thinking_tokens": 966
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
+    "request_id": "g-nlp-04-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1061,
+      "output_tokens": 1161,
+      "reasoning_output_tokens": 55
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
+    "request_id": "g-nlp-04-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1012,
+      "output_tokens": 1084,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
+    "request_id": "g-nlp-04-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1303,
+      "promptTokenCount": 427,
+      "thoughtsTokenCount": 923,
+      "totalTokenCount": 2653
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
+    "request_id": "g-nlp-04-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1152,
+      "promptTokenCount": 378,
+      "thoughtsTokenCount": 856,
+      "totalTokenCount": 2386
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
+    "request_id": "g-nlp-05-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3356,
+      "output_tokens_details": {
+        "thinking_tokens": 1061
+      }
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
+    "request_id": "g-nlp-05-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2993,
+      "output_tokens_details": {
+        "thinking_tokens": 425
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
+    "request_id": "g-nlp-05-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1078,
+      "output_tokens": 1093,
+      "reasoning_output_tokens": 56
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
+    "request_id": "g-nlp-05-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1029,
+      "output_tokens": 1191,
+      "reasoning_output_tokens": 71
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
+    "request_id": "g-nlp-05-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1231,
+      "promptTokenCount": 451,
+      "thoughtsTokenCount": 1177,
+      "totalTokenCount": 2859
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
+    "request_id": "g-nlp-05-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1338,
+      "promptTokenCount": 402,
+      "thoughtsTokenCount": 1320,
+      "totalTokenCount": 3060
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
+    "request_id": "g-nlp-06-claude-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3496,
+      "output_tokens_details": {
+        "thinking_tokens": 934
+      }
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "generation",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
+    "request_id": "g-nlp-06-claude-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3122,
+      "output_tokens_details": {
+        "thinking_tokens": 852
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
+    "request_id": "g-nlp-06-codex-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 1039,
+      "output_tokens": 1218,
+      "reasoning_output_tokens": 98
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "generation",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
+    "request_id": "g-nlp-06-codex-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 990,
+      "output_tokens": 1153,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
+    "request_id": "g-nlp-06-gemini-checklist",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1398,
+      "promptTokenCount": 406,
+      "thoughtsTokenCount": 949,
+      "totalTokenCount": 2753
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "generation",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
+    "request_id": "g-nlp-06-gemini-plain",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1168,
+      "promptTokenCount": 357,
+      "thoughtsTokenCount": 817,
+      "totalTokenCount": 2342
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1236fcd8c79eb25bc329616b12e0b705d4e055feeef0d8451ae16d773611a1f6",
+    "request_id": "r-g-forecasting-00-claude-checklist-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3062,
+      "output_tokens": 1048,
+      "reasoning_output_tokens": 131
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1236fcd8c79eb25bc329616b12e0b705d4e055feeef0d8451ae16d773611a1f6",
+    "request_id": "r-g-forecasting-00-claude-checklist-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 923,
+      "promptTokenCount": 2499,
+      "thoughtsTokenCount": 1320,
+      "totalTokenCount": 4742
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "e6fbdd052a77dbea372f3e72e78ca551646c14e0e8f461256fbb5f0c6479d9b5",
+    "request_id": "r-g-forecasting-00-claude-plain-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2976,
+      "output_tokens": 1007,
+      "reasoning_output_tokens": 82
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "e6fbdd052a77dbea372f3e72e78ca551646c14e0e8f461256fbb5f0c6479d9b5",
+    "request_id": "r-g-forecasting-00-claude-plain-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 889,
+      "promptTokenCount": 2404,
+      "thoughtsTokenCount": 1678,
+      "totalTokenCount": 4971
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "311d8369b04b4a8d4f8e557ba352a08cae41da21755d69d07b695c435b0506f1",
+    "request_id": "r-g-forecasting-00-codex-checklist-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1561,
+      "output_tokens_details": {
+        "thinking_tokens": 512
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "311d8369b04b4a8d4f8e557ba352a08cae41da21755d69d07b695c435b0506f1",
+    "request_id": "r-g-forecasting-00-codex-checklist-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 826,
+      "promptTokenCount": 1729,
+      "thoughtsTokenCount": 1689,
+      "totalTokenCount": 4244
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "cfe5e8e78e18fe8808f5f0202bbf2e5e6eb9a508cf3d727b1a89a7d2fe10eea4",
+    "request_id": "r-g-forecasting-00-codex-plain-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2024,
+      "output_tokens_details": {
+        "thinking_tokens": 814
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "cfe5e8e78e18fe8808f5f0202bbf2e5e6eb9a508cf3d727b1a89a7d2fe10eea4",
+    "request_id": "r-g-forecasting-00-codex-plain-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 824,
+      "promptTokenCount": 1864,
+      "thoughtsTokenCount": 1786,
+      "totalTokenCount": 4474
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4e015ad9b52c3ae3d8f1ffe345e2dc1428bd6c837402a78df80c30ff6ff766e4",
+    "request_id": "r-g-forecasting-00-gemini-checklist-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2448,
+      "output_tokens_details": {
+        "thinking_tokens": 1269
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4e015ad9b52c3ae3d8f1ffe345e2dc1428bd6c837402a78df80c30ff6ff766e4",
+    "request_id": "r-g-forecasting-00-gemini-checklist-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2686,
+      "output_tokens": 858,
+      "reasoning_output_tokens": 61
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "ac19030797fba80d5d953b232d533287c5f7888f2cc198d8c100464e342b82d4",
+    "request_id": "r-g-forecasting-00-gemini-plain-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2295,
+      "output_tokens_details": {
+        "thinking_tokens": 1069
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "ac19030797fba80d5d953b232d533287c5f7888f2cc198d8c100464e342b82d4",
+    "request_id": "r-g-forecasting-00-gemini-plain-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2502,
+      "output_tokens": 1112,
+      "reasoning_output_tokens": 279
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0918556f217a16c668d359889318c665d3d9878327d13dc22aea9636ca2d606e",
+    "request_id": "r-g-forecasting-01-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3075,
+      "output_tokens": 1049,
+      "reasoning_output_tokens": 97
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "0918556f217a16c668d359889318c665d3d9878327d13dc22aea9636ca2d606e",
+    "request_id": "r-g-forecasting-01-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 901,
+      "promptTokenCount": 2464,
+      "thoughtsTokenCount": 1795,
+      "totalTokenCount": 5160
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
+    "request_id": "r-g-forecasting-01-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3140,
+      "output_tokens": 1003,
+      "reasoning_output_tokens": 106
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
+    "request_id": "r-g-forecasting-01-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 923,
+      "promptTokenCount": 2516,
+      "thoughtsTokenCount": 1605,
+      "totalTokenCount": 5044
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "9a69d15b9323801e3c79f050f0e0524f5c9b3c97d8112fcb14e878996818fa0e",
+    "request_id": "r-g-forecasting-01-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1829,
+      "output_tokens_details": {
+        "thinking_tokens": 602
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "9a69d15b9323801e3c79f050f0e0524f5c9b3c97d8112fcb14e878996818fa0e",
+    "request_id": "r-g-forecasting-01-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 747,
+      "promptTokenCount": 1786,
+      "thoughtsTokenCount": 2305,
+      "totalTokenCount": 4838
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4cfd00eff9036d2178ac21cd7d90e790a72706f895019d0ea02767daa44e8135",
+    "request_id": "r-g-forecasting-01-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1789,
+      "output_tokens_details": {
+        "thinking_tokens": 718
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4cfd00eff9036d2178ac21cd7d90e790a72706f895019d0ea02767daa44e8135",
+    "request_id": "r-g-forecasting-01-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 802,
+      "promptTokenCount": 1747,
+      "thoughtsTokenCount": 1921,
+      "totalTokenCount": 4470
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "6a239adab29a0a7ac98e9666441ab37fd5ae77b13b2356701af9609f2fcb7305",
+    "request_id": "r-g-forecasting-01-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2640,
+      "output_tokens_details": {
+        "thinking_tokens": 1348
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "6a239adab29a0a7ac98e9666441ab37fd5ae77b13b2356701af9609f2fcb7305",
+    "request_id": "r-g-forecasting-01-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2405,
+      "output_tokens": 1100,
+      "reasoning_output_tokens": 325
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "5e3f73743fafdbd6be8ba53cb6be41fa616d69232e2c68c5332f0c0a8660f59b",
+    "request_id": "r-g-forecasting-01-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2473,
+      "output_tokens_details": {
+        "thinking_tokens": 1214
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "5e3f73743fafdbd6be8ba53cb6be41fa616d69232e2c68c5332f0c0a8660f59b",
+    "request_id": "r-g-forecasting-01-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2430,
+      "output_tokens": 1068,
+      "reasoning_output_tokens": 249
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "2a0dcbc9cf3ec42752bd7c02af220996d3e957da3aa7ff8caba1b3aeadd9ae81",
+    "request_id": "r-g-forecasting-02-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2946,
+      "output_tokens": 904,
+      "reasoning_output_tokens": 110
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "2a0dcbc9cf3ec42752bd7c02af220996d3e957da3aa7ff8caba1b3aeadd9ae81",
+    "request_id": "r-g-forecasting-02-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 794,
+      "promptTokenCount": 2387,
+      "thoughtsTokenCount": 1602,
+      "totalTokenCount": 4783
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "15e7fd893bd3b4d060731907db5e01ac8bbdeb6239490d965f394e416d48c445",
+    "request_id": "r-g-forecasting-02-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2983,
+      "output_tokens": 976,
+      "reasoning_output_tokens": 132
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "15e7fd893bd3b4d060731907db5e01ac8bbdeb6239490d965f394e416d48c445",
+    "request_id": "r-g-forecasting-02-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 788,
+      "promptTokenCount": 2405,
+      "thoughtsTokenCount": 2258,
+      "totalTokenCount": 5451
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "16b4548b4ca74b238e4d2ded323983047da1b308674d5980ee2c31049d6d7b0e",
+    "request_id": "r-g-forecasting-02-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1697,
+      "output_tokens_details": {
+        "thinking_tokens": 567
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "16b4548b4ca74b238e4d2ded323983047da1b308674d5980ee2c31049d6d7b0e",
+    "request_id": "r-g-forecasting-02-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 540,
+      "promptTokenCount": 1818,
+      "thoughtsTokenCount": 1534,
+      "totalTokenCount": 3892
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
+    "request_id": "r-g-forecasting-02-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1814,
+      "output_tokens_details": {
+        "thinking_tokens": 627
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
+    "request_id": "r-g-forecasting-02-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 658,
+      "promptTokenCount": 1797,
+      "thoughtsTokenCount": 4156,
+      "totalTokenCount": 6611
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "02c27acea9abe232b9839d37b6abb857b438138c92d155a73f31df54c4aeaf86",
+    "request_id": "r-g-forecasting-02-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2308,
+      "output_tokens_details": {
+        "thinking_tokens": 1232
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "02c27acea9abe232b9839d37b6abb857b438138c92d155a73f31df54c4aeaf86",
+    "request_id": "r-g-forecasting-02-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2455,
+      "output_tokens": 804,
+      "reasoning_output_tokens": 132
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "838664bfeca0c7f93c3e515a3e3b9b91bfd33818618ea64d3ddf6313a90e542f",
+    "request_id": "r-g-forecasting-02-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2319,
+      "output_tokens_details": {
+        "thinking_tokens": 1218
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "838664bfeca0c7f93c3e515a3e3b9b91bfd33818618ea64d3ddf6313a90e542f",
+    "request_id": "r-g-forecasting-02-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2444,
+      "output_tokens": 1042,
+      "reasoning_output_tokens": 316
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "ef3a84222bc3fbf795cf10d1b6db0c8b79e25e4e4bcb01bfd786bdefa1b6e5fb",
+    "request_id": "r-g-forecasting-03-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2848,
+      "output_tokens": 943,
+      "reasoning_output_tokens": 130
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "ef3a84222bc3fbf795cf10d1b6db0c8b79e25e4e4bcb01bfd786bdefa1b6e5fb",
+    "request_id": "r-g-forecasting-03-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 892,
+      "promptTokenCount": 2264,
+      "thoughtsTokenCount": 1768,
+      "totalTokenCount": 4924
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "94261a00d63a8013d5e7c2fb8e3915ad565776faf652fb0151a0da68da5828e1",
+    "request_id": "r-g-forecasting-03-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2966,
+      "output_tokens": 965,
+      "reasoning_output_tokens": 120
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "94261a00d63a8013d5e7c2fb8e3915ad565776faf652fb0151a0da68da5828e1",
+    "request_id": "r-g-forecasting-03-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 875,
+      "promptTokenCount": 2334,
+      "thoughtsTokenCount": 4262,
+      "totalTokenCount": 7471
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "813c14d041619a59a7756d9adea034c77ef35eb90faca75da4c7fb89aeeb6c0b",
+    "request_id": "r-g-forecasting-03-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1535,
+      "output_tokens_details": {
+        "thinking_tokens": 387
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "813c14d041619a59a7756d9adea034c77ef35eb90faca75da4c7fb89aeeb6c0b",
+    "request_id": "r-g-forecasting-03-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 691,
+      "promptTokenCount": 1757,
+      "thoughtsTokenCount": 1295,
+      "totalTokenCount": 3743
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "acda07007e38682a3e106cfc8046673ddac227dc14b0f64a7ebc2f22013a16b0",
+    "request_id": "r-g-forecasting-03-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1896,
+      "output_tokens_details": {
+        "thinking_tokens": 769
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "acda07007e38682a3e106cfc8046673ddac227dc14b0f64a7ebc2f22013a16b0",
+    "request_id": "r-g-forecasting-03-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 767,
+      "promptTokenCount": 1778,
+      "thoughtsTokenCount": 1194,
+      "totalTokenCount": 3739
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "a8dbb6558956c66d522d1601f6f09ccbb4c2d04b2e14a211d471cccf5bd008ff",
+    "request_id": "r-g-forecasting-03-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1911,
+      "output_tokens_details": {
+        "thinking_tokens": 720
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a8dbb6558956c66d522d1601f6f09ccbb4c2d04b2e14a211d471cccf5bd008ff",
+    "request_id": "r-g-forecasting-03-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2413,
+      "output_tokens": 1052,
+      "reasoning_output_tokens": 280
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
+    "request_id": "r-g-forecasting-03-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2073,
+      "output_tokens_details": {
+        "thinking_tokens": 785
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
+    "request_id": "r-g-forecasting-03-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2424,
+      "output_tokens": 896,
+      "reasoning_output_tokens": 136
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
+    "request_id": "r-g-forecasting-04-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2876,
+      "output_tokens": 949,
+      "reasoning_output_tokens": 91
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
+    "request_id": "r-g-forecasting-04-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 793,
+      "promptTokenCount": 2309,
+      "thoughtsTokenCount": 1543,
+      "totalTokenCount": 4645
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "825316c21fdfd50f37c767b7a76eb807f6f699cacdad94ddca435c48d681dd41",
+    "request_id": "r-g-forecasting-04-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2962,
+      "output_tokens": 953,
+      "reasoning_output_tokens": 96
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "825316c21fdfd50f37c767b7a76eb807f6f699cacdad94ddca435c48d681dd41",
+    "request_id": "r-g-forecasting-04-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 798,
+      "promptTokenCount": 2402,
+      "thoughtsTokenCount": 1423,
+      "totalTokenCount": 4623
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "493fd02b7a13527245902b08a493dbcf4c8a1873f1169aa0e78b26825b0b2182",
+    "request_id": "r-g-forecasting-04-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1734,
+      "output_tokens_details": {
+        "thinking_tokens": 598
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "493fd02b7a13527245902b08a493dbcf4c8a1873f1169aa0e78b26825b0b2182",
+    "request_id": "r-g-forecasting-04-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 689,
+      "promptTokenCount": 1654,
+      "thoughtsTokenCount": 1884,
+      "totalTokenCount": 4227
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "21478c48bbd9a207808f77588ff3f3a9cdd823798b8dd062a181e4834bc84b6e",
+    "request_id": "r-g-forecasting-04-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1370,
+      "output_tokens_details": {
+        "thinking_tokens": 277
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "21478c48bbd9a207808f77588ff3f3a9cdd823798b8dd062a181e4834bc84b6e",
+    "request_id": "r-g-forecasting-04-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 637,
+      "promptTokenCount": 1773,
+      "thoughtsTokenCount": 2546,
+      "totalTokenCount": 4956
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "550d4a55d602c721379d5012a05b3f4de4023b1ae98270fc7f5e5813f4084182",
+    "request_id": "r-g-forecasting-04-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2338,
+      "output_tokens_details": {
+        "thinking_tokens": 1110
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "550d4a55d602c721379d5012a05b3f4de4023b1ae98270fc7f5e5813f4084182",
+    "request_id": "r-g-forecasting-04-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2488,
+      "output_tokens": 957,
+      "reasoning_output_tokens": 168
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "3183a36819f446c1c1b182171fb6d83e94cfed2cc1fea2738426330e2a2dbdae",
+    "request_id": "r-g-forecasting-04-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2407,
+      "output_tokens_details": {
+        "thinking_tokens": 1039
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "3183a36819f446c1c1b182171fb6d83e94cfed2cc1fea2738426330e2a2dbdae",
+    "request_id": "r-g-forecasting-04-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2424,
+      "output_tokens": 898,
+      "reasoning_output_tokens": 62
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1b909158337e9d1e9d8d0639798340277e543f576804c3c015b64772711d02cf",
+    "request_id": "r-g-forecasting-05-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2873,
+      "output_tokens": 907,
+      "reasoning_output_tokens": 151
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "1b909158337e9d1e9d8d0639798340277e543f576804c3c015b64772711d02cf",
+    "request_id": "r-g-forecasting-05-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 682,
+      "promptTokenCount": 2240,
+      "thoughtsTokenCount": 1673,
+      "totalTokenCount": 4595
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "183757de86c1c42ef9575b098d82a2c3ce0415c5321fd3b091d1c9c0939395f2",
+    "request_id": "r-g-forecasting-05-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2941,
+      "output_tokens": 868,
+      "reasoning_output_tokens": 67
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "183757de86c1c42ef9575b098d82a2c3ce0415c5321fd3b091d1c9c0939395f2",
+    "request_id": "r-g-forecasting-05-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 774,
+      "promptTokenCount": 2334,
+      "thoughtsTokenCount": 4897,
+      "totalTokenCount": 8005
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
+    "request_id": "r-g-forecasting-05-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1621,
+      "output_tokens_details": {
+        "thinking_tokens": 500
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
+    "request_id": "r-g-forecasting-05-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 695,
+      "promptTokenCount": 1788,
+      "thoughtsTokenCount": 1857,
+      "totalTokenCount": 4340
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "863ed8fffe3a783ebeb9dfed8beef4a646720d5d2f1c41a4b70ad01786715ffb",
+    "request_id": "r-g-forecasting-05-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2120,
+      "output_tokens_details": {
+        "thinking_tokens": 757
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "863ed8fffe3a783ebeb9dfed8beef4a646720d5d2f1c41a4b70ad01786715ffb",
+    "request_id": "r-g-forecasting-05-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 759,
+      "promptTokenCount": 1751,
+      "thoughtsTokenCount": 1681,
+      "totalTokenCount": 4191
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "f14f2dfc77593db4e7939922902a92e201e6d9e37a6abf4c1ced8582eb4c7085",
+    "request_id": "r-g-forecasting-05-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2360,
+      "output_tokens_details": {
+        "thinking_tokens": 1283
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "f14f2dfc77593db4e7939922902a92e201e6d9e37a6abf4c1ced8582eb4c7085",
+    "request_id": "r-g-forecasting-05-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2464,
+      "output_tokens": 845,
+      "reasoning_output_tokens": 175
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "9a8d6114fdbdc8e1118e0cf30e7d53633c548492e04fe756c6c40b3a089d3ee2",
+    "request_id": "r-g-forecasting-05-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2328,
+      "output_tokens_details": {
+        "thinking_tokens": 1022
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "9a8d6114fdbdc8e1118e0cf30e7d53633c548492e04fe756c6c40b3a089d3ee2",
+    "request_id": "r-g-forecasting-05-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2421,
+      "output_tokens": 980,
+      "reasoning_output_tokens": 250
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "01ba74bc733c11ff1e9910d5f29547a5b14f66ecbbf9049a85eeb328ba9bf1fa",
+    "request_id": "r-g-forecasting-06-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3267,
+      "output_tokens": 964,
+      "reasoning_output_tokens": 158
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "01ba74bc733c11ff1e9910d5f29547a5b14f66ecbbf9049a85eeb328ba9bf1fa",
+    "request_id": "r-g-forecasting-06-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 747,
+      "promptTokenCount": 2663,
+      "thoughtsTokenCount": 2619,
+      "totalTokenCount": 6029
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "782c52cd524b7cfe19303c63e634c42faf576b998b800884f3670b3939581593",
+    "request_id": "r-g-forecasting-06-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3037,
+      "output_tokens": 922,
+      "reasoning_output_tokens": 90
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "782c52cd524b7cfe19303c63e634c42faf576b998b800884f3670b3939581593",
+    "request_id": "r-g-forecasting-06-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 799,
+      "promptTokenCount": 2434,
+      "thoughtsTokenCount": 2276,
+      "totalTokenCount": 5509
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "8c853515aea32e5cbf7c06839ba324b90f56482128ff48310205e44efd2bd045",
+    "request_id": "r-g-forecasting-06-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1675,
+      "output_tokens_details": {
+        "thinking_tokens": 535
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "8c853515aea32e5cbf7c06839ba324b90f56482128ff48310205e44efd2bd045",
+    "request_id": "r-g-forecasting-06-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 768,
+      "promptTokenCount": 1819,
+      "thoughtsTokenCount": 1262,
+      "totalTokenCount": 3849
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "e660d3d82ae0f82618e52ddac180fa33917b5235c6220e227ae9fbb11c41a9a8",
+    "request_id": "r-g-forecasting-06-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1649,
+      "output_tokens_details": {
+        "thinking_tokens": 385
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "e660d3d82ae0f82618e52ddac180fa33917b5235c6220e227ae9fbb11c41a9a8",
+    "request_id": "r-g-forecasting-06-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 795,
+      "promptTokenCount": 1820,
+      "thoughtsTokenCount": 1378,
+      "totalTokenCount": 3993
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
+    "request_id": "r-g-forecasting-06-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2792,
+      "output_tokens_details": {
+        "thinking_tokens": 1539
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
+    "request_id": "r-g-forecasting-06-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2591,
+      "output_tokens": 894,
+      "reasoning_output_tokens": 136
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "a273c89d2c0126eff919f972aba5099a693134372c5ecf794c44516dbb4f2239",
+    "request_id": "r-g-forecasting-06-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 3111,
+      "output_tokens_details": {
+        "thinking_tokens": 1859
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a273c89d2c0126eff919f972aba5099a693134372c5ecf794c44516dbb4f2239",
+    "request_id": "r-g-forecasting-06-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2441,
+      "output_tokens": 948,
+      "reasoning_output_tokens": 213
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "fa64241fd92025023bcd5786b6740ba245ea312a6664e474287e60cef3bcee3e",
+    "request_id": "r-g-nlp-00-claude-checklist-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2957,
+      "output_tokens": 915,
+      "reasoning_output_tokens": 151
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "fa64241fd92025023bcd5786b6740ba245ea312a6664e474287e60cef3bcee3e",
+    "request_id": "r-g-nlp-00-claude-checklist-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 811,
+      "promptTokenCount": 2357,
+      "thoughtsTokenCount": 2770,
+      "totalTokenCount": 5938
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "a02138938d64af0c201473eca7c74c0cd7aaf02ad06019b9ca737753e8f90306",
+    "request_id": "r-g-nlp-00-claude-plain-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2965,
+      "output_tokens": 930,
+      "reasoning_output_tokens": 109
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "a02138938d64af0c201473eca7c74c0cd7aaf02ad06019b9ca737753e8f90306",
+    "request_id": "r-g-nlp-00-claude-plain-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 860,
+      "promptTokenCount": 2434,
+      "thoughtsTokenCount": 1675,
+      "totalTokenCount": 4969
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "d692d7c9e0af34303032bf39bc32662b9f680c2e7c34430c94f5fafb99dc9ac6",
+    "request_id": "r-g-nlp-00-codex-checklist-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1616,
+      "output_tokens_details": {
+        "thinking_tokens": 441
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d692d7c9e0af34303032bf39bc32662b9f680c2e7c34430c94f5fafb99dc9ac6",
+    "request_id": "r-g-nlp-00-codex-checklist-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 717,
+      "promptTokenCount": 1869,
+      "thoughtsTokenCount": 1361,
+      "totalTokenCount": 3947
+    }
+  },
+  {
+    "client_version": "2.1.321 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "d9b61b2cbbfc3a9a97ecd05b2d1a925e2cae062028840d61dd6d625830961992",
+    "request_id": "r-g-nlp-00-codex-plain-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1758,
+      "output_tokens_details": {
+        "thinking_tokens": 503
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d9b61b2cbbfc3a9a97ecd05b2d1a925e2cae062028840d61dd6d625830961992",
+    "request_id": "r-g-nlp-00-codex-plain-gemini",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 787,
+      "promptTokenCount": 1851,
+      "thoughtsTokenCount": 1787,
+      "totalTokenCount": 4425
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "6c91ab3069494f42b91b37c58c89af7673594851fa8ef354e7db800c10c2f24c",
+    "request_id": "r-g-nlp-00-gemini-checklist-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2624,
+      "output_tokens_details": {
+        "thinking_tokens": 1473
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "6c91ab3069494f42b91b37c58c89af7673594851fa8ef354e7db800c10c2f24c",
+    "request_id": "r-g-nlp-00-gemini-checklist-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2544,
+      "output_tokens": 967,
+      "reasoning_output_tokens": 249
+    }
+  },
+  {
+    "client_version": "2.1.322 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b3c07d9edcdbef094d44c82233eb62dcf1248c6662c7f3d508b21026d901a6d5",
+    "request_id": "r-g-nlp-00-gemini-plain-claude",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2399,
+      "output_tokens_details": {
+        "thinking_tokens": 1167
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.167.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "b3c07d9edcdbef094d44c82233eb62dcf1248c6662c7f3d508b21026d901a6d5",
+    "request_id": "r-g-nlp-00-gemini-plain-codex",
+    "split": "pilot",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2447,
+      "output_tokens": 889,
+      "reasoning_output_tokens": 130
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "04b76a67b60a282b129659fd398403c0f3112c25159a0f810a3a59b8b3a07724",
+    "request_id": "r-g-nlp-01-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2931,
+      "output_tokens": 906,
+      "reasoning_output_tokens": 59
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "04b76a67b60a282b129659fd398403c0f3112c25159a0f810a3a59b8b3a07724",
+    "request_id": "r-g-nlp-01-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 816,
+      "promptTokenCount": 2354,
+      "thoughtsTokenCount": 3934,
+      "totalTokenCount": 7104
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
+    "request_id": "r-g-nlp-01-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2840,
+      "output_tokens": 1050,
+      "reasoning_output_tokens": 185
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
+    "request_id": "r-g-nlp-01-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 1037,
+      "promptTokenCount": 2266,
+      "thoughtsTokenCount": 7293,
+      "totalTokenCount": 10596
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "f85645b38a7d9e49c8f62bdc55a46efad72ae42c6603f7af09fba5d65876cccc",
+    "request_id": "r-g-nlp-01-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1698,
+      "output_tokens_details": {
+        "thinking_tokens": 531
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "f85645b38a7d9e49c8f62bdc55a46efad72ae42c6603f7af09fba5d65876cccc",
+    "request_id": "r-g-nlp-01-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 723,
+      "promptTokenCount": 1815,
+      "thoughtsTokenCount": 2311,
+      "totalTokenCount": 4849
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b2c222d594d79148f49c1739760a7db2b3675b6a1f915cc616d8980757d5f2ff",
+    "request_id": "r-g-nlp-01-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1181,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "b2c222d594d79148f49c1739760a7db2b3675b6a1f915cc616d8980757d5f2ff",
+    "request_id": "r-g-nlp-01-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 760,
+      "promptTokenCount": 1640,
+      "thoughtsTokenCount": 2141,
+      "totalTokenCount": 4541
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0c8fc143cc81a4421ef4263b2622556943720079fcd0c0c09a9a2c4695d8780a",
+    "request_id": "r-g-nlp-01-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2450,
+      "output_tokens_details": {
+        "thinking_tokens": 1235
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0c8fc143cc81a4421ef4263b2622556943720079fcd0c0c09a9a2c4695d8780a",
+    "request_id": "r-g-nlp-01-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2317,
+      "output_tokens": 883,
+      "reasoning_output_tokens": 129
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "c2b3c71747504902638ad4e1904c8dadbfc1b6625780b6e5729ef3a3e8fe8cee",
+    "request_id": "r-g-nlp-01-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2017,
+      "output_tokens_details": {
+        "thinking_tokens": 731
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "c2b3c71747504902638ad4e1904c8dadbfc1b6625780b6e5729ef3a3e8fe8cee",
+    "request_id": "r-g-nlp-01-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2336,
+      "output_tokens": 835,
+      "reasoning_output_tokens": 97
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "043c2fa459a43c0d7fc4a2fc9945e19a0c3c5f305976d192f12450e3a00376b9",
+    "request_id": "r-g-nlp-02-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3157,
+      "output_tokens": 1093,
+      "reasoning_output_tokens": 161
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "043c2fa459a43c0d7fc4a2fc9945e19a0c3c5f305976d192f12450e3a00376b9",
+    "request_id": "r-g-nlp-02-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 833,
+      "promptTokenCount": 2590,
+      "thoughtsTokenCount": 1975,
+      "totalTokenCount": 5398
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "66813b3c0537370127fe5cfb25d070592bfebdcee53a430cddaf8345b9def3f6",
+    "request_id": "r-g-nlp-02-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3041,
+      "output_tokens": 1019,
+      "reasoning_output_tokens": 129
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "66813b3c0537370127fe5cfb25d070592bfebdcee53a430cddaf8345b9def3f6",
+    "request_id": "r-g-nlp-02-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 888,
+      "promptTokenCount": 2471,
+      "thoughtsTokenCount": 5056,
+      "totalTokenCount": 8415
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "49fa1055e5a0f5b6fecd8749c8da713cc7cb091fa97e5f7209482f8fb666c468",
+    "request_id": "r-g-nlp-02-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1691,
+      "output_tokens_details": {
+        "thinking_tokens": 567
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "49fa1055e5a0f5b6fecd8749c8da713cc7cb091fa97e5f7209482f8fb666c468",
+    "request_id": "r-g-nlp-02-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 752,
+      "promptTokenCount": 1782,
+      "thoughtsTokenCount": 1623,
+      "totalTokenCount": 4157
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
+    "request_id": "r-g-nlp-02-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1834,
+      "output_tokens_details": {
+        "thinking_tokens": 641
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
+    "request_id": "r-g-nlp-02-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 853,
+      "promptTokenCount": 1712,
+      "thoughtsTokenCount": 4676,
+      "totalTokenCount": 7241
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "b9be65486ec93578c800201e759f6408d6284f9a703ca6def42fe65863abc70f",
+    "request_id": "r-g-nlp-02-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2385,
+      "output_tokens_details": {
+        "thinking_tokens": 1229
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "b9be65486ec93578c800201e759f6408d6284f9a703ca6def42fe65863abc70f",
+    "request_id": "r-g-nlp-02-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2537,
+      "output_tokens": 954,
+      "reasoning_output_tokens": 132
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "8c93dcead9998a09d02cf16232bb5418acfd66e203a9990d8965f67dc3c139ce",
+    "request_id": "r-g-nlp-02-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2618,
+      "output_tokens_details": {
+        "thinking_tokens": 1428
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "8c93dcead9998a09d02cf16232bb5418acfd66e203a9990d8965f67dc3c139ce",
+    "request_id": "r-g-nlp-02-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2441,
+      "output_tokens": 946,
+      "reasoning_output_tokens": 173
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "610b30626ae79ea4ee19c9e035c3e36e8cd679b6ea062f522eaa0cf9c2d56f71",
+    "request_id": "r-g-nlp-03-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2837,
+      "output_tokens": 1169,
+      "reasoning_output_tokens": 250
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "610b30626ae79ea4ee19c9e035c3e36e8cd679b6ea062f522eaa0cf9c2d56f71",
+    "request_id": "r-g-nlp-03-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 789,
+      "promptTokenCount": 2283,
+      "thoughtsTokenCount": 1754,
+      "totalTokenCount": 4826
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "f42524e6c425616ae18103b78613fea958a8bd8672b194822c112102da6f9811",
+    "request_id": "r-g-nlp-03-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2875,
+      "output_tokens": 1043,
+      "reasoning_output_tokens": 207
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "f42524e6c425616ae18103b78613fea958a8bd8672b194822c112102da6f9811",
+    "request_id": "r-g-nlp-03-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 788,
+      "promptTokenCount": 2305,
+      "thoughtsTokenCount": 1458,
+      "totalTokenCount": 4551
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "aca752ef5c6f6bfc64e699e37a83afcba173adef9618bb63b61f0a481e21e5f1",
+    "request_id": "r-g-nlp-03-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1899,
+      "output_tokens_details": {
+        "thinking_tokens": 650
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "aca752ef5c6f6bfc64e699e37a83afcba173adef9618bb63b61f0a481e21e5f1",
+    "request_id": "r-g-nlp-03-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 769,
+      "promptTokenCount": 1781,
+      "thoughtsTokenCount": 1830,
+      "totalTokenCount": 4380
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4e9857ceffa992664faf8199d686fdd81958f3006a8c28da70ec206390616965",
+    "request_id": "r-g-nlp-03-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1868,
+      "output_tokens_details": {
+        "thinking_tokens": 730
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4e9857ceffa992664faf8199d686fdd81958f3006a8c28da70ec206390616965",
+    "request_id": "r-g-nlp-03-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 834,
+      "promptTokenCount": 1809,
+      "thoughtsTokenCount": 1670,
+      "totalTokenCount": 4313
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0449bade4617fe5c18012a97acd5e0d24318faae3e558f85cf8c310da3838b70",
+    "request_id": "r-g-nlp-03-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2886,
+      "output_tokens_details": {
+        "thinking_tokens": 1502
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0449bade4617fe5c18012a97acd5e0d24318faae3e558f85cf8c310da3838b70",
+    "request_id": "r-g-nlp-03-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2487,
+      "output_tokens": 833,
+      "reasoning_output_tokens": 105
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
+    "request_id": "r-g-nlp-03-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2419,
+      "output_tokens_details": {
+        "thinking_tokens": 1212
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
+    "request_id": "r-g-nlp-03-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2427,
+      "output_tokens": 1004,
+      "reasoning_output_tokens": 238
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
+    "request_id": "r-g-nlp-04-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2881,
+      "output_tokens": 1015,
+      "reasoning_output_tokens": 199
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
+    "request_id": "r-g-nlp-04-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 694,
+      "promptTokenCount": 2315,
+      "thoughtsTokenCount": 3565,
+      "totalTokenCount": 6574
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "c777c54f86a646a11833d7440cc657b8abfdabccae5b0922def6432ba157702a",
+    "request_id": "r-g-nlp-04-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 3348,
+      "output_tokens": 1096,
+      "reasoning_output_tokens": 229
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "c777c54f86a646a11833d7440cc657b8abfdabccae5b0922def6432ba157702a",
+    "request_id": "r-g-nlp-04-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 821,
+      "promptTokenCount": 2779,
+      "thoughtsTokenCount": 4188,
+      "totalTokenCount": 7788
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "e23a4a42e019a197f8bb7f5b3d81bbb7227df957dd3d97e70e61da05b0b56cec",
+    "request_id": "r-g-nlp-04-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1678,
+      "output_tokens_details": {
+        "thinking_tokens": 488
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "e23a4a42e019a197f8bb7f5b3d81bbb7227df957dd3d97e70e61da05b0b56cec",
+    "request_id": "r-g-nlp-04-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 727,
+      "promptTokenCount": 1829,
+      "thoughtsTokenCount": 3602,
+      "totalTokenCount": 6158
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "805c219583765ce76df7aa058bb4acac54082822a2f83e945787ba4d4de18afb",
+    "request_id": "r-g-nlp-04-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1659,
+      "output_tokens_details": {
+        "thinking_tokens": 384
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "805c219583765ce76df7aa058bb4acac54082822a2f83e945787ba4d4de18afb",
+    "request_id": "r-g-nlp-04-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 749,
+      "promptTokenCount": 1814,
+      "thoughtsTokenCount": 3526,
+      "totalTokenCount": 6089
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "fac93f410c8c8ca0ebaa94dc18249f1f2e296683519cdd9163a599f50f92df4c",
+    "request_id": "r-g-nlp-04-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2519,
+      "output_tokens_details": {
+        "thinking_tokens": 1186
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "fac93f410c8c8ca0ebaa94dc18249f1f2e296683519cdd9163a599f50f92df4c",
+    "request_id": "r-g-nlp-04-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2554,
+      "output_tokens": 932,
+      "reasoning_output_tokens": 176
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "4089872623084d1aae9cf2e3960776233a79a747e69454f818a58a50f7cd6723",
+    "request_id": "r-g-nlp-04-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2242,
+      "output_tokens_details": {
+        "thinking_tokens": 984
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4089872623084d1aae9cf2e3960776233a79a747e69454f818a58a50f7cd6723",
+    "request_id": "r-g-nlp-04-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2393,
+      "output_tokens": 968,
+      "reasoning_output_tokens": 212
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "f342599544ee71a3a531d6698573bc5ae84f1013604dfb6c6606810df2bafed2",
+    "request_id": "r-g-nlp-05-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2789,
+      "output_tokens": 1044,
+      "reasoning_output_tokens": 348
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "f342599544ee71a3a531d6698573bc5ae84f1013604dfb6c6606810df2bafed2",
+    "request_id": "r-g-nlp-05-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 716,
+      "promptTokenCount": 2219,
+      "thoughtsTokenCount": 2857,
+      "totalTokenCount": 5792
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "d2b06735751b999210a07a6c1cd88e89ccf2223e30dd67ba620d842d5fd3e8fa",
+    "request_id": "r-g-nlp-05-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2998,
+      "output_tokens": 877,
+      "reasoning_output_tokens": 151
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d2b06735751b999210a07a6c1cd88e89ccf2223e30dd67ba620d842d5fd3e8fa",
+    "request_id": "r-g-nlp-05-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 760,
+      "promptTokenCount": 2435,
+      "thoughtsTokenCount": 1455,
+      "totalTokenCount": 4650
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
+    "request_id": "r-g-nlp-05-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1449,
+      "output_tokens_details": {
+        "thinking_tokens": 525
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
+    "request_id": "r-g-nlp-05-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 754,
+      "promptTokenCount": 1776,
+      "thoughtsTokenCount": 1163,
+      "totalTokenCount": 3693
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "cc221214eb00f50c58904cd68df72f35c8e6f310ebd53dfed3a3e76b98e904aa",
+    "request_id": "r-g-nlp-05-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1975,
+      "output_tokens_details": {
+        "thinking_tokens": 821
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "cc221214eb00f50c58904cd68df72f35c8e6f310ebd53dfed3a3e76b98e904aa",
+    "request_id": "r-g-nlp-05-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 710,
+      "promptTokenCount": 1883,
+      "thoughtsTokenCount": 2808,
+      "totalTokenCount": 5401
+    }
+  },
+  {
+    "client_version": "2.1.328 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "1a77bc1db27b0aa8fb7af14367bb956bdf3edb62f284a850203e17e2b606a61b",
+    "request_id": "r-g-nlp-05-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2924,
+      "output_tokens_details": {
+        "thinking_tokens": 1681
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "1a77bc1db27b0aa8fb7af14367bb956bdf3edb62f284a850203e17e2b606a61b",
+    "request_id": "r-g-nlp-05-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2509,
+      "output_tokens": 937,
+      "reasoning_output_tokens": 190
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "20d875b4a2aa4ae91ca28730489e07922d8ddb6a9c3ae72749d02e0b414ffc8d",
+    "request_id": "r-g-nlp-05-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2683,
+      "output_tokens_details": {
+        "thinking_tokens": 1443
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.169.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "20d875b4a2aa4ae91ca28730489e07922d8ddb6a9c3ae72749d02e0b414ffc8d",
+    "request_id": "r-g-nlp-05-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2621,
+      "output_tokens": 1014,
+      "reasoning_output_tokens": 219
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "4b8e44b4d522bfbc3117660bdc8fdd68c65550943210464877d4e57988f1b66a",
+    "request_id": "r-g-nlp-06-claude-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2926,
+      "output_tokens": 1146,
+      "reasoning_output_tokens": 218
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "4b8e44b4d522bfbc3117660bdc8fdd68c65550943210464877d4e57988f1b66a",
+    "request_id": "r-g-nlp-06-claude-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 972,
+      "promptTokenCount": 2376,
+      "thoughtsTokenCount": 3319,
+      "totalTokenCount": 6667
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "7993d7ea93028db1a5c1d484580411841adf1c79ab6024cd9bbfdd7eab385ee7",
+    "request_id": "r-g-nlp-06-claude-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2736,
+      "output_tokens": 983,
+      "reasoning_output_tokens": 124
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "7993d7ea93028db1a5c1d484580411841adf1c79ab6024cd9bbfdd7eab385ee7",
+    "request_id": "r-g-nlp-06-claude-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 835,
+      "promptTokenCount": 2149,
+      "thoughtsTokenCount": 1583,
+      "totalTokenCount": 4567
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "d95931e1ec3e13f4a40cc28222b2c20e06d154d19ee05b6d951979a5006fd0d4",
+    "request_id": "r-g-nlp-06-codex-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1843,
+      "output_tokens_details": {
+        "thinking_tokens": 458
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "d95931e1ec3e13f4a40cc28222b2c20e06d154d19ee05b6d951979a5006fd0d4",
+    "request_id": "r-g-nlp-06-codex-checklist-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 713,
+      "promptTokenCount": 1805,
+      "thoughtsTokenCount": 2240,
+      "totalTokenCount": 4758
+    }
+  },
+  {
+    "client_version": "2.1.327 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "f3870ea932af4adb683018ab0546369ba537765a576906e4e817a17d3aa20b56",
+    "request_id": "r-g-nlp-06-codex-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 1033,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      }
+    }
+  },
+  {
+    "client_version": null,
+    "family": "gemini",
+    "finish_reason": "STOP",
+    "kind": "rating",
+    "model": "gemini-3-flash-preview",
+    "model_requested": "gemini-3-flash-preview",
+    "prompt_sha256": "f3870ea932af4adb683018ab0546369ba537765a576906e4e817a17d3aa20b56",
+    "request_id": "r-g-nlp-06-codex-plain-gemini",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "candidatesTokenCount": 793,
+      "promptTokenCount": 1866,
+      "thoughtsTokenCount": 1412,
+      "totalTokenCount": 4071
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
+    "request_id": "r-g-nlp-06-gemini-checklist-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2000,
+      "output_tokens_details": {
+        "thinking_tokens": 794
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
+    "request_id": "r-g-nlp-06-gemini-checklist-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2612,
+      "output_tokens": 837,
+      "reasoning_output_tokens": 96
+    }
+  },
+  {
+    "client_version": "2.1.326 (Claude Code)",
+    "family": "claude",
+    "finish_reason": "success",
+    "kind": "rating",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0a89ee900be70d7d949b29b200b1b70396c120966fb3e46bf2c962e8fad7702b",
+    "request_id": "r-g-nlp-06-gemini-plain-claude",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 2529,
+      "output_tokens_details": {
+        "thinking_tokens": 1174
+      }
+    }
+  },
+  {
+    "client_version": "codex-cli 0.170.0",
+    "family": "codex",
+    "finish_reason": "turn.completed",
+    "kind": "rating",
+    "model": "gpt-6.1-sol",
+    "prompt_sha256": "0a89ee900be70d7d949b29b200b1b70396c120966fb3e46bf2c962e8fad7702b",
+    "request_id": "r-g-nlp-06-gemini-plain-codex",
+    "split": "test",
+    "status": "complete",
+    "usage": {
+      "input_tokens": 2391,
+      "output_tokens": 1059,
+      "reasoning_output_tokens": 255
+    }
+  }
+]

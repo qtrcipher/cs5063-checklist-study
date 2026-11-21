@@ -1,0 +1,61 @@
+{
+  "paper_id": "forecasting-01",
+  "source_url": "https://arxiv.org/abs/2610.23394v1",
+  "source_anchors": [
+    {
+      "phrase": "Temporal Structure Extraction and GAN-Based Time Series",
+      "pdf_pages": [
+        8
+      ]
+    },
+    {
+      "phrase": "Dataset Description",
+      "pdf_pages": [
+        12
+      ]
+    },
+    {
+      "phrase": "Benchmark Models",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "phrase": "Data and Code Availability",
+      "pdf_pages": [
+        21
+      ]
+    }
+  ],
+  "datasets": {
+    "Millisecond-PMU": [],
+    "Minute-Load-Renewable": [],
+    "Minute-PMU": []
+  },
+  "baselines": {
+    "WGAN-DIV": [],
+    "CWGAN": [],
+    "WGAN-QC": [],
+    "WGAN-LP": [],
+    "WGAN-CT": []
+  },
+  "metrics": {
+    "Correlation coefficient": [],
+    "Relative RMSE": [
+      "RRMSE",
+      "relative root mean squared error"
+    ],
+    "Power ratio": [],
+    "MSE": [
+      "mean squared error"
+    ],
+    "Wasserstein distance": [],
+    "KL divergence": [
+      "Kullback-Leibler divergence"
+    ]
+  },
+  "published_procedure": "Source states matched architecture/window/split/optimizer across GAN variants; Table 2 identifies PMU and CAISO/ERCOT/NYISO sources. Dataset/code DOI 10.5281/zenodo.23264966; exact split proportions and inferential testing not established in the inspected sections.",
+  "limitations": "Many metrics assess generated-distribution fidelity rather than strictly future forecast error; source ambiguities remain recorded.",
+  "allowable_alternatives": "Not an exhaustive answer key. Justified alternatives can be adequate; concordance measures agreement only.",
+  "missing_reporting_policy": "Not identified in inspected sections is not equivalent to not applicable or scientifically unnecessary."
+}

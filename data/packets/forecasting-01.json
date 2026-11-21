@@ -1,0 +1,9 @@
+{
+  "objective": "Evaluate a generative forecasting model for high-frequency voltage and energy streams containing anomalies.",
+  "method": "M1. Decompose a stream into intrinsic oscillatory components and residual trend using empirical mode decomposition. Use adaptive windows to encode changing temporal structure. M2. A generator predicts subsequent values; a kernel-based critic assesses temporal autocorrelation and feature dependencies between observed and generated sequences. M3. Train adversarially with a progressive Lipschitz penalty that responds to gradient norms, strengthening regularization in unstable regions and relaxing it in stable regions. M4. Conditioning handles numerical and categorical features; separate contributions of decomposition, the critic and adaptive regularization when evaluating the combined system.",
+  "constraints": [
+    "Inputs are timestamped voltage/current/frequency observations; forecasting must respect availability at each prediction origin.",
+    "Published implementation detail is incomplete in places; request missing definitions rather than inventing them.",
+    "[evaluation detail withheld]: Published datasets, comparator selections, evaluation metrics, splits, test settings and results are not supplied."
+  ]
+}

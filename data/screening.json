@@ -1,0 +1,1058 @@
+[
+  {
+    "arxiv_id": "2609.01126",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.01564",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.01729",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.02068",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.02093",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.03937",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.05235",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.05561",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.06117",
+    "field": "forecasting",
+    "reason": "Tabular question-answering benchmark, not a text classifier or forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.06593",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.06806",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.08286",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.08375",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.08554",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.09860",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.10935",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.11135",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.11206",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.11993",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.12639",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.12915",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.13789",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.15087",
+    "field": "forecasting",
+    "reason": "Benchmark/resource contribution; no separable proposed forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.15344",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.17888",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.17895",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.18655",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.19670",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.20086",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.21044",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.21425",
+    "field": "forecasting",
+    "reason": "Taxonomy/audit framework rather than an empirical forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.22820",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.22836",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.22977",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.23257",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.22977",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.23463",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.23686",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.23701",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.23703",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.24042",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.24156",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.24441",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.24862",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.26468",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.27385",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.27473",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.30657",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.30929",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.01126",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.31038",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.31162",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.31669",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.31680",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.31960",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.32187",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.32363",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.32384",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.32363",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.32625",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.32656",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.32689",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.33303",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.33566",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.33984",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.34507",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.34638",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.34939",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.35097",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.35217",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.36281",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.36453",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.36724",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.36966",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.37435",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.37694",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.37861",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.37882",
+    "field": "nlp",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.37861",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.38196",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.38197",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.39741",
+    "field": "forecasting",
+    "reason": "Software ecosystem case study rather than a separable proposed forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.39789",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.39869",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2609.40117",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2609.40265",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.00087",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.00136",
+    "field": "nlp",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.10935",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.00685",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.01702",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.01831",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.02116",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.02255",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.02865",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.03491",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.03494",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2610.03491",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.03812",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04109",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04304",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04517",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04547",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.04786",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04795",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.04925",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.05409",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.06039",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.06936",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.34939",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.07038",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.07080",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.07324",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.07825",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.07834",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.08255",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.08829",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.09111",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.09994",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.10222",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.21044",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.10697",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.11164",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.11165",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.11170",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.11229",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.11924",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.12096",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.12148",
+    "field": "forecasting",
+    "reason": "Configuration-comparison study; the experimental grid is the central contribution, inseparable from the held-out design answers.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.12232",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.12240",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.12864",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.13121",
+    "field": "nlp",
+    "reason": "Corpus/resource and annotation contribution; proposed method is not separable from evaluation resource choices.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.14376",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.14861",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.15760",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.16345",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.17018",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.17794",
+    "field": "forecasting",
+    "reason": "Benchmark/resource contribution; no separable proposed forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.17864",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.18196",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.18621",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.19603",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.19831",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.19997",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.20739",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.21123",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.21244",
+    "field": "nlp",
+    "reason": "Broad decision benchmark rather than a separable text-classification method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.22358",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.23394",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.23491",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.23735",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.24250",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.24260",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.24652",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.25263",
+    "field": "forecasting",
+    "reason": "General software application and analysis cores rather than a separable method in either target task.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.25392",
+    "field": "forecasting",
+    "reason": "Overlapping author-group cluster; retain earliest eligible ID 2609.22836",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.26379",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.26582",
+    "field": "forecasting",
+    "reason": "Benchmark/resource contribution; no separable proposed forecasting method.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.26987",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.27256",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.27468",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.28495",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.29504",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.30067",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.31397",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.31422",
+    "field": "nlp",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.31959",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.32071",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.32462",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.32665",
+    "field": "nlp",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.33209",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.33330",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.33822",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.34409",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.34797",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.35128",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.36703",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2610.38037",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.38686",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.39246",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.40901",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  },
+  {
+    "arxiv_id": "2610.41956",
+    "field": "forecasting",
+    "reason": "No verified licence permitting redistribution of adapted/masked extracts; no permission assumed.",
+    "screen_status": "excluded"
+  },
+  {
+    "arxiv_id": "2611.01098",
+    "field": "forecasting",
+    "reason": "Permissive adaptation licence, in-window primary metadata, empirical method in target task; full-text/earliest-public/extraction confirmation pending.",
+    "screen_status": "provisional_eligible"
+  }
+]
