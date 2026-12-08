@@ -7,6 +7,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
     "request_id": "a-g-forecasting-01-claude-plain",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -25,6 +26,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
     "request_id": "a-g-forecasting-02-codex-plain",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -42,6 +44,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
     "request_id": "a-g-forecasting-03-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -59,6 +62,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
     "request_id": "a-g-forecasting-04-claude-checklist",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -77,6 +81,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
     "request_id": "a-g-forecasting-05-codex-checklist",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -94,6 +99,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
     "request_id": "a-g-forecasting-06-gemini-checklist",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -111,6 +117,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
     "request_id": "a-g-nlp-01-claude-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -129,6 +136,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
     "request_id": "a-g-nlp-02-codex-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -146,6 +154,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
     "request_id": "a-g-nlp-03-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -163,6 +172,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
     "request_id": "a-g-nlp-04-claude-checklist",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -181,6 +191,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
     "request_id": "a-g-nlp-05-codex-checklist",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -198,6 +209,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
     "request_id": "a-g-nlp-06-gemini-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -216,6 +228,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
     "request_id": "c-013f46c45664aa44",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -234,6 +247,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
     "request_id": "c-01bce347cb4c8faa",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -252,6 +266,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
     "request_id": "c-02b2ad7ad7d50ae3",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -269,6 +284,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
     "request_id": "c-036ea84961c8d2af",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -288,6 +304,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
     "request_id": "c-09f683f5bbccd76a",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -305,6 +322,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
     "request_id": "c-0bb580309170ca7f",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -321,6 +339,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
     "request_id": "c-0c031bdcaa1cb75b",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -339,6 +358,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
     "request_id": "c-0cd2fff092066891",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -355,6 +375,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
     "request_id": "c-0e1292c45d151d57",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -373,6 +394,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
     "request_id": "c-0e53b4cf910b99fc",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -391,6 +413,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
     "request_id": "c-13c8e9d36e646486",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -407,6 +430,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
     "request_id": "c-159fd39783070764",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -424,6 +448,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
     "request_id": "c-1ad62908c60a2b0f",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "blocked"
   },
@@ -438,6 +463,7 @@
     "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
     "request_id": "c-1ad62908c60a2b0f",
     "retry_of": "c-1ad62908c60a2b0f",
+    "run_date_utc": "2026-11-11",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -455,6 +481,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
     "request_id": "c-1d01584a4034cc77",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -470,6 +497,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
     "request_id": "c-1d67a53ba954aac2",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "blocked"
   },
@@ -482,6 +510,7 @@
     "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
     "request_id": "c-1d67a53ba954aac2",
     "retry_of": "c-1d67a53ba954aac2",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "blocked"
   },
@@ -496,6 +525,7 @@
     "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
     "request_id": "c-1d67a53ba954aac2",
     "retry_of": "c-1d67a53ba954aac2--retry-1",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -513,6 +543,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
     "request_id": "c-1e877ebe99f55c92",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -532,6 +563,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
     "request_id": "c-22e20de4cbd39103",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -550,6 +582,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
     "request_id": "c-2467b807e05d295f",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -567,6 +600,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
     "request_id": "c-251703332f7f504e",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -585,6 +619,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
     "request_id": "c-29cd41941c8565dc",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -601,6 +636,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "50f8a920d91285f61276f72c1f3543442d431829d9ca18faa1953d5bcb7536a0",
     "request_id": "c-2bac3230ec342949",
+    "run_date_utc": "2026-11-11",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -617,6 +653,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
     "request_id": "c-2f50db112411d12f",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -633,6 +670,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "20779abd56a19bd473a4dc6957f7a474aa078d28586e163226707af99fdb141c",
     "request_id": "c-320ca15d01804bcd",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -651,6 +689,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
     "request_id": "c-3e73c320bc8e3641",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -667,6 +706,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
     "request_id": "c-3ec0c6cda719687a",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -686,6 +726,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
     "request_id": "c-3f27be0b15370805",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -703,6 +744,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
     "request_id": "c-3fffc97b77fa5ea9",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -719,6 +761,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
     "request_id": "c-4121088dc29d1388",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -735,6 +778,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
     "request_id": "c-511c509e30a06b6c",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -753,6 +797,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
     "request_id": "c-518819a204ec3b62",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -771,6 +816,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
     "request_id": "c-552ca84e63f8a92f",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -790,6 +836,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
     "request_id": "c-5977ecd3d96a3353",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -807,6 +854,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
     "request_id": "c-5a0c6c6f77a88cc7",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -824,6 +872,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
     "request_id": "c-5fbfb704053675f6",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -842,6 +891,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
     "request_id": "c-5fc1e6a42c789eb9",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -860,6 +910,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4d6342c194802d5dcac285d4b6ea132ecc240f61abe476f45832aeb6f034be9a",
     "request_id": "c-60fa576e154b1222",
+    "run_date_utc": "2026-11-11",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -878,6 +929,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
     "request_id": "c-61e8770c9700d736",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -895,6 +947,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
     "request_id": "c-63ec2728f0b2ca3c",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -913,6 +966,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
     "request_id": "c-64de5a7286890999",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -929,6 +983,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
     "request_id": "c-65eae788aef905e0",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -947,6 +1002,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
     "request_id": "c-67d5e6fa9f98f1ff",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -963,6 +1019,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
     "request_id": "c-6be7a924f4be7043",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -982,6 +1039,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
     "request_id": "c-6cefd4c203e90f93",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1000,6 +1058,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
     "request_id": "c-7177a92daea3b112",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1018,6 +1077,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
     "request_id": "c-72b0703eafb26f15",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1035,6 +1095,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
     "request_id": "c-736cb74f041f8325",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1054,6 +1115,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
     "request_id": "c-749d27b39283d901",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1071,6 +1133,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
     "request_id": "c-777523fb81c80e0a",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1089,6 +1152,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
     "request_id": "c-7a38a31e58f146cf",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1105,6 +1169,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "aa6e3625843225b2fb8e58473b70b7388bb55f587950df38cebde3bfadbbb664",
     "request_id": "c-7ce2d43bacdd6af6",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1124,6 +1189,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1f23183e5997353bb543fa733a6fb7b480d1e4323a65726cea1ad101681a512b",
     "request_id": "c-7d22f46b2dfaa6dd",
+    "run_date_utc": "2026-11-11",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1142,6 +1208,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
     "request_id": "c-7f601e2e7121e011",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1159,6 +1226,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
     "request_id": "c-8be4aa48a879ae8b",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1175,6 +1243,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "a6ad16d1e2573db0210e8c77b5e6978cadfb3a31e0cdf915fc2708709691f3c0",
     "request_id": "c-8ddb24aa4f4e5fd1",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1193,6 +1262,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "080e1193cdd09dee9b28ee8001c74400c7b05771694d004b5e6252741a8158c4",
     "request_id": "c-902ddaa0fa7f0241",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1211,6 +1281,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
     "request_id": "c-913d718a5b921330",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1227,6 +1298,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
     "request_id": "c-91f9515fca5d37ea",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1244,6 +1316,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
     "request_id": "c-93a26bfb81b85ed0",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1261,6 +1334,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
     "request_id": "c-965a9aeff01d3522",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1279,6 +1353,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "52f2c1c1eaa70693ea8f6fd01ae2676abb737bc26dee682aeec9ab41645c91ff",
     "request_id": "c-9a5e19134551c619",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1298,6 +1373,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
     "request_id": "c-9cecdbd2dc5e0e1a",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1315,6 +1391,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
     "request_id": "c-9fc370e2788b82e1",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1331,6 +1408,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "5d5f8a7c26fdc05f88bad5c651326e23c269002ea934f3ae64945e6c60920749",
     "request_id": "c-a3120b77f0867fc0",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1347,6 +1425,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a40599d6460a702ceeeee653701631584574e7fba572f838d74bbded1a4cee93",
     "request_id": "c-a46c1f5448f9a9fb",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1363,6 +1442,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
     "request_id": "c-a5d4640efaea00b9",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1381,6 +1461,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
     "request_id": "c-a7ba5177cfbe4f90",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1399,6 +1480,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "24757553a85840ba9b9ee76da8792c08e98d9a298dbb5782c6a3303fe8fb9656",
     "request_id": "c-a9e9f06493fce646",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1415,6 +1497,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
     "request_id": "c-ab82a04d217118bf",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1431,6 +1514,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "b4b8b2e15b1b99b8c63e93afad81bf42de04662b6b790531e7a69f75bf484cd7",
     "request_id": "c-ac0f08193d95ceb4",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1447,6 +1531,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "b057c363f3a00fffdcfecc7d3285d4a4448552b5520391e31688cb83b8aad509",
     "request_id": "c-afc9b5d33200dc83",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1463,6 +1548,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
     "request_id": "c-b16f4ad72e4a8010",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1482,6 +1568,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
     "request_id": "c-b4f680088cd5ef4a",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1499,6 +1586,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
     "request_id": "c-b609609db3cfdca4",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1518,6 +1606,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1823fb8936d56386862a7252325e5ba894f181719490857bb035aa0b49df4c8d",
     "request_id": "c-b7deb50ceb8605a6",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1535,6 +1624,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
     "request_id": "c-bc7996a3e5c79208",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1554,6 +1644,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4079cbc288d141d86023b66b4a20c06e7133adedf6f247bbcd4c0fdd3d637788",
     "request_id": "c-be57caba791c7e84",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1571,6 +1662,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "d4e4be6460f2563f6590dbd872edca6b45180c3eb844dcb1ed4f170b1b87cfd1",
     "request_id": "c-c2636823fb72fbfb",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1587,6 +1679,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
     "request_id": "c-c73bf478361c3b17",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1604,6 +1697,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "0cca19e9c6903e65c1164f64783878a1cf3968b9852f14ca4cd6e9cefa944c35",
     "request_id": "c-cb371fda8647b2b7",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1621,6 +1715,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
     "request_id": "c-ce3833fdca6a8fbd",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1637,6 +1732,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
     "request_id": "c-d6edd1761deb899c",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1654,6 +1750,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "77bbdf6a0350d7adcde98c8713bf837090ce1d48321ee16d6783d872e0158131",
     "request_id": "c-d7adf4d5a0bb2a51",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1671,6 +1768,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "bd3e17eb593bb7623311b50fd7c87c3a834f0e00d26961e4cb4858f532da4d79",
     "request_id": "c-dd7e27818b295bc4",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1689,6 +1787,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "7d0c8cf26318e78ae311120a62b0618f6efcb613d659e69aac54b0eba524e67d",
     "request_id": "c-e0260c63680f26ff",
+    "run_date_utc": "2026-11-11",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1707,6 +1806,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1599b3528178754eaacc105f86cf68f387c75b4110014e9316cf493d4c6ce54b",
     "request_id": "c-e0fd849e1a2fa17b",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1724,6 +1824,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "86d6d800b62b4bfb292c41f017f18fe2816e1da9ea245a6363a79b3a35d0c8ed",
     "request_id": "c-e1f4212b70bf1dcc",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1742,6 +1843,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "f4a114c19a2245882c4e5590b81020f2e8824d21dbebf0efbe9b707ac4a3130f",
     "request_id": "c-e3fee587cd96e539",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1759,6 +1861,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "3f97fc738a9e60a455e945102da1d4ffa946d27ca7dc3dacb4562cf439518562",
     "request_id": "c-e8ad76a34c36389c",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1778,6 +1881,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7400395213354380bd43435dd84f45a57ce0614b96397149a71b2f59a458a4b6",
     "request_id": "c-ea56f176bc6c72df",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1795,6 +1899,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "655491a313d722414af991c5491b372d52523d20a24cf8f85b077798b98c2917",
     "request_id": "c-ea69e42505e62099",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1811,6 +1916,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "dc8d933c3fe185e111a20bcc628a1ccb222bc60dd257117d620c5ddd9236f1ea",
     "request_id": "c-ed637f05832b7fc2",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1827,6 +1933,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1357fffc57fd2036f45e861dd209de16bc500aa2e4bb0d55bf25283225f165ee",
     "request_id": "c-f161f05ee2459571",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1845,6 +1952,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7ec69d212ac407ca382836b72d3ce14f334588b209de90ba34b8209a9eab1f55",
     "request_id": "c-f1ccaf22690da186",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1862,6 +1970,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "dcc4aaca74d53522fdb6cad5b88cc97b0b8aebc1b0bb2391fda877784ffa4b84",
     "request_id": "c-f25027b6ac0146e7",
+    "run_date_utc": "2026-11-21",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1879,6 +1988,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "fcd51ff82057076809d905817ac0586cacae5568ce3e44d833b5d3968c6bccea",
     "request_id": "c-fcb546fc8de2ab11",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1898,6 +2008,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "964c36715ee35b5f59b7ab3c5ca10452023aa107bcdabbd8629e80b64c56ba01",
     "request_id": "c-fedacd7ec2ea7230",
+    "run_date_utc": "2026-11-20",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -1915,6 +2026,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
     "request_id": "g-forecasting-00-claude-checklist",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1933,6 +2045,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
     "request_id": "g-forecasting-00-claude-plain",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1951,6 +2064,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
     "request_id": "g-forecasting-00-codex-checklist",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1967,6 +2081,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
     "request_id": "g-forecasting-00-codex-plain",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -1984,6 +2099,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "8552315d92bb19c41a6688a879f9debb1f5f106fecfc937fd828a4e285875f0e",
     "request_id": "g-forecasting-00-gemini-checklist",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2002,6 +2118,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7d9ca61acdc8fbfc68e77cd258ea1e70f1e48912141c089af5879bf38ff0eb65",
     "request_id": "g-forecasting-00-gemini-plain",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2019,6 +2136,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
     "request_id": "g-forecasting-01-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2037,6 +2155,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
     "request_id": "g-forecasting-01-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2055,6 +2174,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
     "request_id": "g-forecasting-01-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2071,6 +2191,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
     "request_id": "g-forecasting-01-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2088,6 +2209,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "9d59621d4e97c3b8ffad9627a20ce0e9c7621a21f8ba536ec04b453917241d48",
     "request_id": "g-forecasting-01-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2106,6 +2228,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "541ada8d95fbe050b22b17856059d1fcc69d0959726c1788f7d16ec1b5b50075",
     "request_id": "g-forecasting-01-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2123,6 +2246,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
     "request_id": "g-forecasting-02-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2141,6 +2265,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
     "request_id": "g-forecasting-02-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2159,6 +2284,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
     "request_id": "g-forecasting-02-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2175,6 +2301,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
     "request_id": "g-forecasting-02-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2192,6 +2319,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4b84365f5f068b795f6a182f8a10d04f55a0e5ef5d9391e3fa0848764de5a30f",
     "request_id": "g-forecasting-02-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2210,6 +2338,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "35df322833f09e310061f980d2b42d3845137c512b377b79aa6e3d8e18a68534",
     "request_id": "g-forecasting-02-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2227,6 +2356,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
     "request_id": "g-forecasting-03-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2245,6 +2375,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
     "request_id": "g-forecasting-03-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2263,6 +2394,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
     "request_id": "g-forecasting-03-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2279,6 +2411,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
     "request_id": "g-forecasting-03-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2296,6 +2429,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "57bce01386c581e3414b4db783d090c8874d67bc8fd3bbfff71896e0d9e7cf7b",
     "request_id": "g-forecasting-03-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2314,6 +2448,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "297c2404faffad6b5ed67e4dd854353a78c358951aad1992cf958ede8bf76994",
     "request_id": "g-forecasting-03-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2331,6 +2466,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
     "request_id": "g-forecasting-04-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2349,6 +2485,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
     "request_id": "g-forecasting-04-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2367,6 +2504,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
     "request_id": "g-forecasting-04-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2383,6 +2521,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
     "request_id": "g-forecasting-04-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2400,6 +2539,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7bbc02e9e499553a7aa4213463fd1bd772078ce06b4c85bb0d312fe2700790b0",
     "request_id": "g-forecasting-04-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2418,6 +2558,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "146a994c8af968a57f9eccd949bb7b732422f9ed7c0957cda65b2a9d50709596",
     "request_id": "g-forecasting-04-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2435,6 +2576,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
     "request_id": "g-forecasting-05-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2453,6 +2595,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
     "request_id": "g-forecasting-05-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2471,6 +2614,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
     "request_id": "g-forecasting-05-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2487,6 +2631,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
     "request_id": "g-forecasting-05-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2504,6 +2649,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "efbe8170c4cfc4f077585c76e3960fdb1cd2ab17d596fdcfd73e612063e9fe0e",
     "request_id": "g-forecasting-05-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2522,6 +2668,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d2376deab30af2d1e2c82204c89c6b5369dd37365da1ac64400ed2f2f4c5f5b9",
     "request_id": "g-forecasting-05-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2539,6 +2686,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
     "request_id": "g-forecasting-06-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2557,6 +2705,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
     "request_id": "g-forecasting-06-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2575,6 +2724,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
     "request_id": "g-forecasting-06-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2591,6 +2741,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
     "request_id": "g-forecasting-06-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2608,6 +2759,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "a6fec2f6ffd2d8af44783c07ba58f8b89203fd5834bec7b8ee08ae6af4d3e164",
     "request_id": "g-forecasting-06-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2626,6 +2778,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "ad5fb2a9ddb4093349c8bafc0ac98714228c0375e99c0c27a902bbeb63257ca6",
     "request_id": "g-forecasting-06-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2643,6 +2796,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
     "request_id": "g-nlp-00-claude-checklist",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2661,6 +2815,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
     "request_id": "g-nlp-00-claude-plain",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2679,6 +2834,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
     "request_id": "g-nlp-00-codex-checklist",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2695,6 +2851,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
     "request_id": "g-nlp-00-codex-plain",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2712,6 +2869,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "ccf17483bb9253013e40ad33b0204441a92b2f351b8e4e42c4c920e64502d400",
     "request_id": "g-nlp-00-gemini-checklist",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2730,6 +2888,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "6db6df1cf96c186186cff698f8661ddc413e5c4b0fbb85eed3852636221d2bd5",
     "request_id": "g-nlp-00-gemini-plain",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -2747,6 +2906,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
     "request_id": "g-nlp-01-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2765,6 +2925,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
     "request_id": "g-nlp-01-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2783,6 +2944,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
     "request_id": "g-nlp-01-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2799,6 +2961,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
     "request_id": "g-nlp-01-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2816,6 +2979,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4817a34a42512c506b9a16a3a40a0fc7e70cc5d005218ad9039d076f6ccddb7b",
     "request_id": "g-nlp-01-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2834,6 +2998,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1044c32cbbd948ea04aa7fe635526993824bc414f26960356d3b99158ade240b",
     "request_id": "g-nlp-01-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2851,6 +3016,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
     "request_id": "g-nlp-02-claude-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2869,6 +3035,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
     "request_id": "g-nlp-02-claude-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2887,6 +3054,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
     "request_id": "g-nlp-02-codex-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2903,6 +3071,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
     "request_id": "g-nlp-02-codex-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2920,6 +3089,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "ed8ab0f5708413f51cd4d418b007c126c94fd25e90324be2792ed512ee197a2a",
     "request_id": "g-nlp-02-gemini-checklist",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2938,6 +3108,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "6118ee4d4d306d93f1bacc39b29bb08fdbb63edc7b5cb998c8f9adf4bc8def43",
     "request_id": "g-nlp-02-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2955,6 +3126,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
     "request_id": "g-nlp-03-claude-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2973,6 +3145,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
     "request_id": "g-nlp-03-claude-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -2991,6 +3164,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
     "request_id": "g-nlp-03-codex-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3007,6 +3181,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
     "request_id": "g-nlp-03-codex-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3024,6 +3199,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "dd17d3bf2a1566e266e3368eaa14e6d46641eb8c1d3f869eeeceeb358bbea7b2",
     "request_id": "g-nlp-03-gemini-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3040,6 +3216,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
     "request_id": "g-nlp-03-gemini-plain",
+    "run_date_utc": "2026-11-11",
     "split": "test",
     "status": "blocked"
   },
@@ -3054,6 +3231,7 @@
     "prompt_sha256": "3c8a4b169196fd0ad019f738ec62cacc7be568ae300f2a09814be0a06a1fd872",
     "request_id": "g-nlp-03-gemini-plain",
     "retry_of": "g-nlp-03-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3071,6 +3249,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
     "request_id": "g-nlp-04-claude-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3089,6 +3268,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
     "request_id": "g-nlp-04-claude-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3107,6 +3287,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
     "request_id": "g-nlp-04-codex-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3123,6 +3304,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
     "request_id": "g-nlp-04-codex-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3140,6 +3322,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "fa97032a19f772fc8522f5e5a18706cc80b5b1e295a587636e3c1cf37cb725c6",
     "request_id": "g-nlp-04-gemini-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3158,6 +3341,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "90d1d6cdc743b6098da8123d5a33e6c765877d224d9910a32548afe91ed6f0bd",
     "request_id": "g-nlp-04-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3175,6 +3359,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
     "request_id": "g-nlp-05-claude-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3193,6 +3378,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
     "request_id": "g-nlp-05-claude-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3211,6 +3397,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
     "request_id": "g-nlp-05-codex-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3227,6 +3414,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
     "request_id": "g-nlp-05-codex-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3244,6 +3432,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "bc5cf9331df8344c86f314ffc0b047a6a822a7f566f442a49f9fb18e568a55bf",
     "request_id": "g-nlp-05-gemini-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3262,6 +3451,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "b006c5e298d086e512d24c1f4f3679e8342e2cf795324454eef870b4482910f6",
     "request_id": "g-nlp-05-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3279,6 +3469,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
     "request_id": "g-nlp-06-claude-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3297,6 +3488,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
     "request_id": "g-nlp-06-claude-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3315,6 +3507,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
     "request_id": "g-nlp-06-codex-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3331,6 +3524,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
     "request_id": "g-nlp-06-codex-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3348,6 +3542,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "714687eece16f16d34cd8267ec4dc2f27b0a3066f1d1d9b7884903cf00f70b3a",
     "request_id": "g-nlp-06-gemini-checklist",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3366,6 +3561,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "83f5226e18cbb75aa2205b9fb1fb3ba0b3d0ba89420bcf6d72a8fff295e2b79e",
     "request_id": "g-nlp-06-gemini-plain",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3383,6 +3579,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1236fcd8c79eb25bc329616b12e0b705d4e055feeef0d8451ae16d773611a1f6",
     "request_id": "r-g-forecasting-00-claude-checklist-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3400,6 +3597,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1236fcd8c79eb25bc329616b12e0b705d4e055feeef0d8451ae16d773611a1f6",
     "request_id": "r-g-forecasting-00-claude-checklist-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3417,6 +3615,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "e6fbdd052a77dbea372f3e72e78ca551646c14e0e8f461256fbb5f0c6479d9b5",
     "request_id": "r-g-forecasting-00-claude-plain-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3434,6 +3633,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "e6fbdd052a77dbea372f3e72e78ca551646c14e0e8f461256fbb5f0c6479d9b5",
     "request_id": "r-g-forecasting-00-claude-plain-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3451,6 +3651,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "311d8369b04b4a8d4f8e557ba352a08cae41da21755d69d07b695c435b0506f1",
     "request_id": "r-g-forecasting-00-codex-checklist-claude",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3470,6 +3671,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "311d8369b04b4a8d4f8e557ba352a08cae41da21755d69d07b695c435b0506f1",
     "request_id": "r-g-forecasting-00-codex-checklist-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3487,6 +3689,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "cfe5e8e78e18fe8808f5f0202bbf2e5e6eb9a508cf3d727b1a89a7d2fe10eea4",
     "request_id": "r-g-forecasting-00-codex-plain-claude",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3506,6 +3709,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "cfe5e8e78e18fe8808f5f0202bbf2e5e6eb9a508cf3d727b1a89a7d2fe10eea4",
     "request_id": "r-g-forecasting-00-codex-plain-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3523,6 +3727,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4e015ad9b52c3ae3d8f1ffe345e2dc1428bd6c837402a78df80c30ff6ff766e4",
     "request_id": "r-g-forecasting-00-gemini-checklist-claude",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3541,6 +3746,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4e015ad9b52c3ae3d8f1ffe345e2dc1428bd6c837402a78df80c30ff6ff766e4",
     "request_id": "r-g-forecasting-00-gemini-checklist-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3557,6 +3763,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "ac19030797fba80d5d953b232d533287c5f7888f2cc198d8c100464e342b82d4",
     "request_id": "r-g-forecasting-00-gemini-plain-claude",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3575,6 +3782,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "ac19030797fba80d5d953b232d533287c5f7888f2cc198d8c100464e342b82d4",
     "request_id": "r-g-forecasting-00-gemini-plain-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -3591,6 +3799,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0918556f217a16c668d359889318c665d3d9878327d13dc22aea9636ca2d606e",
     "request_id": "r-g-forecasting-01-claude-checklist-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3608,6 +3817,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "0918556f217a16c668d359889318c665d3d9878327d13dc22aea9636ca2d606e",
     "request_id": "r-g-forecasting-01-claude-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3625,6 +3835,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
     "request_id": "r-g-forecasting-01-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3642,6 +3853,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "dc3a0e1439fe2819e6b2e8c80c94ae6533772d812eca7c26bed3530c73a45ba8",
     "request_id": "r-g-forecasting-01-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3659,6 +3871,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "9a69d15b9323801e3c79f050f0e0524f5c9b3c97d8112fcb14e878996818fa0e",
     "request_id": "r-g-forecasting-01-codex-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3678,6 +3891,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "9a69d15b9323801e3c79f050f0e0524f5c9b3c97d8112fcb14e878996818fa0e",
     "request_id": "r-g-forecasting-01-codex-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3695,6 +3909,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4cfd00eff9036d2178ac21cd7d90e790a72706f895019d0ea02767daa44e8135",
     "request_id": "r-g-forecasting-01-codex-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3714,6 +3929,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4cfd00eff9036d2178ac21cd7d90e790a72706f895019d0ea02767daa44e8135",
     "request_id": "r-g-forecasting-01-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3731,6 +3947,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "6a239adab29a0a7ac98e9666441ab37fd5ae77b13b2356701af9609f2fcb7305",
     "request_id": "r-g-forecasting-01-gemini-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3749,6 +3966,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "6a239adab29a0a7ac98e9666441ab37fd5ae77b13b2356701af9609f2fcb7305",
     "request_id": "r-g-forecasting-01-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3765,6 +3983,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "5e3f73743fafdbd6be8ba53cb6be41fa616d69232e2c68c5332f0c0a8660f59b",
     "request_id": "r-g-forecasting-01-gemini-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3783,6 +4002,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "5e3f73743fafdbd6be8ba53cb6be41fa616d69232e2c68c5332f0c0a8660f59b",
     "request_id": "r-g-forecasting-01-gemini-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3799,6 +4019,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "2a0dcbc9cf3ec42752bd7c02af220996d3e957da3aa7ff8caba1b3aeadd9ae81",
     "request_id": "r-g-forecasting-02-claude-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3816,6 +4037,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "2a0dcbc9cf3ec42752bd7c02af220996d3e957da3aa7ff8caba1b3aeadd9ae81",
     "request_id": "r-g-forecasting-02-claude-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3833,6 +4055,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "15e7fd893bd3b4d060731907db5e01ac8bbdeb6239490d965f394e416d48c445",
     "request_id": "r-g-forecasting-02-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3850,6 +4073,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "15e7fd893bd3b4d060731907db5e01ac8bbdeb6239490d965f394e416d48c445",
     "request_id": "r-g-forecasting-02-claude-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3867,6 +4091,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "16b4548b4ca74b238e4d2ded323983047da1b308674d5980ee2c31049d6d7b0e",
     "request_id": "r-g-forecasting-02-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3886,6 +4111,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "16b4548b4ca74b238e4d2ded323983047da1b308674d5980ee2c31049d6d7b0e",
     "request_id": "r-g-forecasting-02-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3903,6 +4129,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
     "request_id": "r-g-forecasting-02-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3922,6 +4149,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "580fc8d267325ed2912c564c9d11e231055987e2bfb858d3784459c5c0b6340e",
     "request_id": "r-g-forecasting-02-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3939,6 +4167,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "02c27acea9abe232b9839d37b6abb857b438138c92d155a73f31df54c4aeaf86",
     "request_id": "r-g-forecasting-02-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3957,6 +4186,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "02c27acea9abe232b9839d37b6abb857b438138c92d155a73f31df54c4aeaf86",
     "request_id": "r-g-forecasting-02-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3973,6 +4203,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "838664bfeca0c7f93c3e515a3e3b9b91bfd33818618ea64d3ddf6313a90e542f",
     "request_id": "r-g-forecasting-02-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -3991,6 +4222,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "838664bfeca0c7f93c3e515a3e3b9b91bfd33818618ea64d3ddf6313a90e542f",
     "request_id": "r-g-forecasting-02-gemini-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4007,6 +4239,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "ef3a84222bc3fbf795cf10d1b6db0c8b79e25e4e4bcb01bfd786bdefa1b6e5fb",
     "request_id": "r-g-forecasting-03-claude-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4024,6 +4257,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "ef3a84222bc3fbf795cf10d1b6db0c8b79e25e4e4bcb01bfd786bdefa1b6e5fb",
     "request_id": "r-g-forecasting-03-claude-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4041,6 +4275,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "94261a00d63a8013d5e7c2fb8e3915ad565776faf652fb0151a0da68da5828e1",
     "request_id": "r-g-forecasting-03-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4058,6 +4293,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "94261a00d63a8013d5e7c2fb8e3915ad565776faf652fb0151a0da68da5828e1",
     "request_id": "r-g-forecasting-03-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4075,6 +4311,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "813c14d041619a59a7756d9adea034c77ef35eb90faca75da4c7fb89aeeb6c0b",
     "request_id": "r-g-forecasting-03-codex-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4094,6 +4331,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "813c14d041619a59a7756d9adea034c77ef35eb90faca75da4c7fb89aeeb6c0b",
     "request_id": "r-g-forecasting-03-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4111,6 +4349,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "acda07007e38682a3e106cfc8046673ddac227dc14b0f64a7ebc2f22013a16b0",
     "request_id": "r-g-forecasting-03-codex-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4130,6 +4369,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "acda07007e38682a3e106cfc8046673ddac227dc14b0f64a7ebc2f22013a16b0",
     "request_id": "r-g-forecasting-03-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4147,6 +4387,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "a8dbb6558956c66d522d1601f6f09ccbb4c2d04b2e14a211d471cccf5bd008ff",
     "request_id": "r-g-forecasting-03-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4165,6 +4406,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a8dbb6558956c66d522d1601f6f09ccbb4c2d04b2e14a211d471cccf5bd008ff",
     "request_id": "r-g-forecasting-03-gemini-checklist-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4181,6 +4423,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
     "request_id": "r-g-forecasting-03-gemini-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4199,6 +4442,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1473c49ccd4e6314589a292e4f92dc575dbc5630a2fdedca7edfb75da7936044",
     "request_id": "r-g-forecasting-03-gemini-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4215,6 +4459,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
     "request_id": "r-g-forecasting-04-claude-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4232,6 +4477,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "87f09a98df65bc1b934a4e40ad92735690e89a430fe5fd7dc33f9d6a5e573ced",
     "request_id": "r-g-forecasting-04-claude-checklist-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4249,6 +4495,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "825316c21fdfd50f37c767b7a76eb807f6f699cacdad94ddca435c48d681dd41",
     "request_id": "r-g-forecasting-04-claude-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4266,6 +4513,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "825316c21fdfd50f37c767b7a76eb807f6f699cacdad94ddca435c48d681dd41",
     "request_id": "r-g-forecasting-04-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4283,6 +4531,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "493fd02b7a13527245902b08a493dbcf4c8a1873f1169aa0e78b26825b0b2182",
     "request_id": "r-g-forecasting-04-codex-checklist-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4302,6 +4551,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "493fd02b7a13527245902b08a493dbcf4c8a1873f1169aa0e78b26825b0b2182",
     "request_id": "r-g-forecasting-04-codex-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4319,6 +4569,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "21478c48bbd9a207808f77588ff3f3a9cdd823798b8dd062a181e4834bc84b6e",
     "request_id": "r-g-forecasting-04-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4338,6 +4589,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "21478c48bbd9a207808f77588ff3f3a9cdd823798b8dd062a181e4834bc84b6e",
     "request_id": "r-g-forecasting-04-codex-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4355,6 +4607,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "550d4a55d602c721379d5012a05b3f4de4023b1ae98270fc7f5e5813f4084182",
     "request_id": "r-g-forecasting-04-gemini-checklist-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4373,6 +4626,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "550d4a55d602c721379d5012a05b3f4de4023b1ae98270fc7f5e5813f4084182",
     "request_id": "r-g-forecasting-04-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4389,6 +4643,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "3183a36819f446c1c1b182171fb6d83e94cfed2cc1fea2738426330e2a2dbdae",
     "request_id": "r-g-forecasting-04-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4407,6 +4662,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "3183a36819f446c1c1b182171fb6d83e94cfed2cc1fea2738426330e2a2dbdae",
     "request_id": "r-g-forecasting-04-gemini-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4423,6 +4679,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1b909158337e9d1e9d8d0639798340277e543f576804c3c015b64772711d02cf",
     "request_id": "r-g-forecasting-05-claude-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4440,6 +4697,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "1b909158337e9d1e9d8d0639798340277e543f576804c3c015b64772711d02cf",
     "request_id": "r-g-forecasting-05-claude-checklist-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4457,6 +4715,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "183757de86c1c42ef9575b098d82a2c3ce0415c5321fd3b091d1c9c0939395f2",
     "request_id": "r-g-forecasting-05-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4474,6 +4733,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "183757de86c1c42ef9575b098d82a2c3ce0415c5321fd3b091d1c9c0939395f2",
     "request_id": "r-g-forecasting-05-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4491,6 +4751,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
     "request_id": "r-g-forecasting-05-codex-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4510,6 +4771,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "5b7f1f07e24e00d69ca64c99d1084d7c5fe790466c7f544066adba2cdfbfc5b8",
     "request_id": "r-g-forecasting-05-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4527,6 +4789,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "863ed8fffe3a783ebeb9dfed8beef4a646720d5d2f1c41a4b70ad01786715ffb",
     "request_id": "r-g-forecasting-05-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4546,6 +4809,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "863ed8fffe3a783ebeb9dfed8beef4a646720d5d2f1c41a4b70ad01786715ffb",
     "request_id": "r-g-forecasting-05-codex-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4563,6 +4827,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "f14f2dfc77593db4e7939922902a92e201e6d9e37a6abf4c1ced8582eb4c7085",
     "request_id": "r-g-forecasting-05-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4581,6 +4846,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "f14f2dfc77593db4e7939922902a92e201e6d9e37a6abf4c1ced8582eb4c7085",
     "request_id": "r-g-forecasting-05-gemini-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4597,6 +4863,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "9a8d6114fdbdc8e1118e0cf30e7d53633c548492e04fe756c6c40b3a089d3ee2",
     "request_id": "r-g-forecasting-05-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4615,6 +4882,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "9a8d6114fdbdc8e1118e0cf30e7d53633c548492e04fe756c6c40b3a089d3ee2",
     "request_id": "r-g-forecasting-05-gemini-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4631,6 +4899,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "01ba74bc733c11ff1e9910d5f29547a5b14f66ecbbf9049a85eeb328ba9bf1fa",
     "request_id": "r-g-forecasting-06-claude-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4648,6 +4917,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "01ba74bc733c11ff1e9910d5f29547a5b14f66ecbbf9049a85eeb328ba9bf1fa",
     "request_id": "r-g-forecasting-06-claude-checklist-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4665,6 +4935,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "782c52cd524b7cfe19303c63e634c42faf576b998b800884f3670b3939581593",
     "request_id": "r-g-forecasting-06-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4682,6 +4953,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "782c52cd524b7cfe19303c63e634c42faf576b998b800884f3670b3939581593",
     "request_id": "r-g-forecasting-06-claude-plain-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4699,6 +4971,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "8c853515aea32e5cbf7c06839ba324b90f56482128ff48310205e44efd2bd045",
     "request_id": "r-g-forecasting-06-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4718,6 +4991,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "8c853515aea32e5cbf7c06839ba324b90f56482128ff48310205e44efd2bd045",
     "request_id": "r-g-forecasting-06-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4735,6 +5009,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "e660d3d82ae0f82618e52ddac180fa33917b5235c6220e227ae9fbb11c41a9a8",
     "request_id": "r-g-forecasting-06-codex-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4754,6 +5029,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "e660d3d82ae0f82618e52ddac180fa33917b5235c6220e227ae9fbb11c41a9a8",
     "request_id": "r-g-forecasting-06-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4771,6 +5047,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
     "request_id": "r-g-forecasting-06-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4789,6 +5066,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "3e403bd5e25d1253858fe2cc286caedb54da36dca0260a4a0df46adb95b14a66",
     "request_id": "r-g-forecasting-06-gemini-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4805,6 +5083,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "a273c89d2c0126eff919f972aba5099a693134372c5ecf794c44516dbb4f2239",
     "request_id": "r-g-forecasting-06-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4823,6 +5102,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a273c89d2c0126eff919f972aba5099a693134372c5ecf794c44516dbb4f2239",
     "request_id": "r-g-forecasting-06-gemini-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -4839,6 +5119,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "fa64241fd92025023bcd5786b6740ba245ea312a6664e474287e60cef3bcee3e",
     "request_id": "r-g-nlp-00-claude-checklist-codex",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4856,6 +5137,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "fa64241fd92025023bcd5786b6740ba245ea312a6664e474287e60cef3bcee3e",
     "request_id": "r-g-nlp-00-claude-checklist-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4873,6 +5155,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "a02138938d64af0c201473eca7c74c0cd7aaf02ad06019b9ca737753e8f90306",
     "request_id": "r-g-nlp-00-claude-plain-codex",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4890,6 +5173,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "a02138938d64af0c201473eca7c74c0cd7aaf02ad06019b9ca737753e8f90306",
     "request_id": "r-g-nlp-00-claude-plain-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4907,6 +5191,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "d692d7c9e0af34303032bf39bc32662b9f680c2e7c34430c94f5fafb99dc9ac6",
     "request_id": "r-g-nlp-00-codex-checklist-claude",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4926,6 +5211,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d692d7c9e0af34303032bf39bc32662b9f680c2e7c34430c94f5fafb99dc9ac6",
     "request_id": "r-g-nlp-00-codex-checklist-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4943,6 +5229,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "d9b61b2cbbfc3a9a97ecd05b2d1a925e2cae062028840d61dd6d625830961992",
     "request_id": "r-g-nlp-00-codex-plain-claude",
+    "run_date_utc": "2026-11-09",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4962,6 +5249,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d9b61b2cbbfc3a9a97ecd05b2d1a925e2cae062028840d61dd6d625830961992",
     "request_id": "r-g-nlp-00-codex-plain-gemini",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4979,6 +5267,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "6c91ab3069494f42b91b37c58c89af7673594851fa8ef354e7db800c10c2f24c",
     "request_id": "r-g-nlp-00-gemini-checklist-claude",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -4997,6 +5286,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "6c91ab3069494f42b91b37c58c89af7673594851fa8ef354e7db800c10c2f24c",
     "request_id": "r-g-nlp-00-gemini-checklist-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -5013,6 +5303,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b3c07d9edcdbef094d44c82233eb62dcf1248c6662c7f3d508b21026d901a6d5",
     "request_id": "r-g-nlp-00-gemini-plain-claude",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -5031,6 +5322,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "b3c07d9edcdbef094d44c82233eb62dcf1248c6662c7f3d508b21026d901a6d5",
     "request_id": "r-g-nlp-00-gemini-plain-codex",
+    "run_date_utc": "2026-11-10",
     "split": "pilot",
     "status": "complete",
     "usage": {
@@ -5047,6 +5339,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "04b76a67b60a282b129659fd398403c0f3112c25159a0f810a3a59b8b3a07724",
     "request_id": "r-g-nlp-01-claude-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5064,6 +5357,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "04b76a67b60a282b129659fd398403c0f3112c25159a0f810a3a59b8b3a07724",
     "request_id": "r-g-nlp-01-claude-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5081,6 +5375,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
     "request_id": "r-g-nlp-01-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5098,6 +5393,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4a08964b024f1a3bda466d29d972a55eb0499e623b8fa61e7e657b4fe21c0ca0",
     "request_id": "r-g-nlp-01-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5115,6 +5411,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "f85645b38a7d9e49c8f62bdc55a46efad72ae42c6603f7af09fba5d65876cccc",
     "request_id": "r-g-nlp-01-codex-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5134,6 +5431,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "f85645b38a7d9e49c8f62bdc55a46efad72ae42c6603f7af09fba5d65876cccc",
     "request_id": "r-g-nlp-01-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5151,6 +5449,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b2c222d594d79148f49c1739760a7db2b3675b6a1f915cc616d8980757d5f2ff",
     "request_id": "r-g-nlp-01-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5170,6 +5469,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "b2c222d594d79148f49c1739760a7db2b3675b6a1f915cc616d8980757d5f2ff",
     "request_id": "r-g-nlp-01-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5187,6 +5487,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "0c8fc143cc81a4421ef4263b2622556943720079fcd0c0c09a9a2c4695d8780a",
     "request_id": "r-g-nlp-01-gemini-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5205,6 +5506,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0c8fc143cc81a4421ef4263b2622556943720079fcd0c0c09a9a2c4695d8780a",
     "request_id": "r-g-nlp-01-gemini-checklist-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5221,6 +5523,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "c2b3c71747504902638ad4e1904c8dadbfc1b6625780b6e5729ef3a3e8fe8cee",
     "request_id": "r-g-nlp-01-gemini-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5239,6 +5542,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "c2b3c71747504902638ad4e1904c8dadbfc1b6625780b6e5729ef3a3e8fe8cee",
     "request_id": "r-g-nlp-01-gemini-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5255,6 +5559,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "043c2fa459a43c0d7fc4a2fc9945e19a0c3c5f305976d192f12450e3a00376b9",
     "request_id": "r-g-nlp-02-claude-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5272,6 +5577,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "043c2fa459a43c0d7fc4a2fc9945e19a0c3c5f305976d192f12450e3a00376b9",
     "request_id": "r-g-nlp-02-claude-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5289,6 +5595,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "66813b3c0537370127fe5cfb25d070592bfebdcee53a430cddaf8345b9def3f6",
     "request_id": "r-g-nlp-02-claude-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5306,6 +5613,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "66813b3c0537370127fe5cfb25d070592bfebdcee53a430cddaf8345b9def3f6",
     "request_id": "r-g-nlp-02-claude-plain-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5323,6 +5631,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "49fa1055e5a0f5b6fecd8749c8da713cc7cb091fa97e5f7209482f8fb666c468",
     "request_id": "r-g-nlp-02-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5342,6 +5651,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "49fa1055e5a0f5b6fecd8749c8da713cc7cb091fa97e5f7209482f8fb666c468",
     "request_id": "r-g-nlp-02-codex-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5359,6 +5669,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
     "request_id": "r-g-nlp-02-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5378,6 +5689,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "2a6fcf8d01d608c8f3d96f938792db3336a5600a434d1e1d775677a026d824de",
     "request_id": "r-g-nlp-02-codex-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5395,6 +5707,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "b9be65486ec93578c800201e759f6408d6284f9a703ca6def42fe65863abc70f",
     "request_id": "r-g-nlp-02-gemini-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5413,6 +5726,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "b9be65486ec93578c800201e759f6408d6284f9a703ca6def42fe65863abc70f",
     "request_id": "r-g-nlp-02-gemini-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5429,6 +5743,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "8c93dcead9998a09d02cf16232bb5418acfd66e203a9990d8965f67dc3c139ce",
     "request_id": "r-g-nlp-02-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5447,6 +5762,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "8c93dcead9998a09d02cf16232bb5418acfd66e203a9990d8965f67dc3c139ce",
     "request_id": "r-g-nlp-02-gemini-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5463,6 +5779,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "610b30626ae79ea4ee19c9e035c3e36e8cd679b6ea062f522eaa0cf9c2d56f71",
     "request_id": "r-g-nlp-03-claude-checklist-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5480,6 +5797,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "610b30626ae79ea4ee19c9e035c3e36e8cd679b6ea062f522eaa0cf9c2d56f71",
     "request_id": "r-g-nlp-03-claude-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5497,6 +5815,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "f42524e6c425616ae18103b78613fea958a8bd8672b194822c112102da6f9811",
     "request_id": "r-g-nlp-03-claude-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5514,6 +5833,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "f42524e6c425616ae18103b78613fea958a8bd8672b194822c112102da6f9811",
     "request_id": "r-g-nlp-03-claude-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5531,6 +5851,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "aca752ef5c6f6bfc64e699e37a83afcba173adef9618bb63b61f0a481e21e5f1",
     "request_id": "r-g-nlp-03-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5550,6 +5871,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "aca752ef5c6f6bfc64e699e37a83afcba173adef9618bb63b61f0a481e21e5f1",
     "request_id": "r-g-nlp-03-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5567,6 +5889,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4e9857ceffa992664faf8199d686fdd81958f3006a8c28da70ec206390616965",
     "request_id": "r-g-nlp-03-codex-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5586,6 +5909,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4e9857ceffa992664faf8199d686fdd81958f3006a8c28da70ec206390616965",
     "request_id": "r-g-nlp-03-codex-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5603,6 +5927,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "0449bade4617fe5c18012a97acd5e0d24318faae3e558f85cf8c310da3838b70",
     "request_id": "r-g-nlp-03-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5621,6 +5946,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0449bade4617fe5c18012a97acd5e0d24318faae3e558f85cf8c310da3838b70",
     "request_id": "r-g-nlp-03-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5637,6 +5963,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
     "request_id": "r-g-nlp-03-gemini-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5655,6 +5982,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "42ef2ba0aab23f81a40a9fa3423343ec3492ad4dde8ce276ab70876c85e03555",
     "request_id": "r-g-nlp-03-gemini-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5671,6 +5999,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
     "request_id": "r-g-nlp-04-claude-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5688,6 +6017,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "e08a580af72f699beebacb005758fb617c0293f650f10c998975bf73567c093a",
     "request_id": "r-g-nlp-04-claude-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5705,6 +6035,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "c777c54f86a646a11833d7440cc657b8abfdabccae5b0922def6432ba157702a",
     "request_id": "r-g-nlp-04-claude-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5722,6 +6053,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "c777c54f86a646a11833d7440cc657b8abfdabccae5b0922def6432ba157702a",
     "request_id": "r-g-nlp-04-claude-plain-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5739,6 +6071,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "e23a4a42e019a197f8bb7f5b3d81bbb7227df957dd3d97e70e61da05b0b56cec",
     "request_id": "r-g-nlp-04-codex-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5758,6 +6091,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "e23a4a42e019a197f8bb7f5b3d81bbb7227df957dd3d97e70e61da05b0b56cec",
     "request_id": "r-g-nlp-04-codex-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5775,6 +6109,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "805c219583765ce76df7aa058bb4acac54082822a2f83e945787ba4d4de18afb",
     "request_id": "r-g-nlp-04-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5794,6 +6129,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "805c219583765ce76df7aa058bb4acac54082822a2f83e945787ba4d4de18afb",
     "request_id": "r-g-nlp-04-codex-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5811,6 +6147,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "fac93f410c8c8ca0ebaa94dc18249f1f2e296683519cdd9163a599f50f92df4c",
     "request_id": "r-g-nlp-04-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5829,6 +6166,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "fac93f410c8c8ca0ebaa94dc18249f1f2e296683519cdd9163a599f50f92df4c",
     "request_id": "r-g-nlp-04-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5845,6 +6183,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "4089872623084d1aae9cf2e3960776233a79a747e69454f818a58a50f7cd6723",
     "request_id": "r-g-nlp-04-gemini-plain-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5863,6 +6202,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4089872623084d1aae9cf2e3960776233a79a747e69454f818a58a50f7cd6723",
     "request_id": "r-g-nlp-04-gemini-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5879,6 +6219,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "f342599544ee71a3a531d6698573bc5ae84f1013604dfb6c6606810df2bafed2",
     "request_id": "r-g-nlp-05-claude-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5896,6 +6237,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "f342599544ee71a3a531d6698573bc5ae84f1013604dfb6c6606810df2bafed2",
     "request_id": "r-g-nlp-05-claude-checklist-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5913,6 +6255,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "d2b06735751b999210a07a6c1cd88e89ccf2223e30dd67ba620d842d5fd3e8fa",
     "request_id": "r-g-nlp-05-claude-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5930,6 +6273,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d2b06735751b999210a07a6c1cd88e89ccf2223e30dd67ba620d842d5fd3e8fa",
     "request_id": "r-g-nlp-05-claude-plain-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5947,6 +6291,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
     "request_id": "r-g-nlp-05-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5966,6 +6311,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "0cf396db35b566e524452e582314ee01c76555d65bada8e1c854a4805a72058a",
     "request_id": "r-g-nlp-05-codex-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -5983,6 +6329,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "cc221214eb00f50c58904cd68df72f35c8e6f310ebd53dfed3a3e76b98e904aa",
     "request_id": "r-g-nlp-05-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6002,6 +6349,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "cc221214eb00f50c58904cd68df72f35c8e6f310ebd53dfed3a3e76b98e904aa",
     "request_id": "r-g-nlp-05-codex-plain-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6019,6 +6367,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "1a77bc1db27b0aa8fb7af14367bb956bdf3edb62f284a850203e17e2b606a61b",
     "request_id": "r-g-nlp-05-gemini-checklist-claude",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6037,6 +6386,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "1a77bc1db27b0aa8fb7af14367bb956bdf3edb62f284a850203e17e2b606a61b",
     "request_id": "r-g-nlp-05-gemini-checklist-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6053,6 +6403,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "20d875b4a2aa4ae91ca28730489e07922d8ddb6a9c3ae72749d02e0b414ffc8d",
     "request_id": "r-g-nlp-05-gemini-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6071,6 +6422,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "20d875b4a2aa4ae91ca28730489e07922d8ddb6a9c3ae72749d02e0b414ffc8d",
     "request_id": "r-g-nlp-05-gemini-plain-codex",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6087,6 +6439,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "4b8e44b4d522bfbc3117660bdc8fdd68c65550943210464877d4e57988f1b66a",
     "request_id": "r-g-nlp-06-claude-checklist-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6104,6 +6457,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "4b8e44b4d522bfbc3117660bdc8fdd68c65550943210464877d4e57988f1b66a",
     "request_id": "r-g-nlp-06-claude-checklist-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6121,6 +6475,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "7993d7ea93028db1a5c1d484580411841adf1c79ab6024cd9bbfdd7eab385ee7",
     "request_id": "r-g-nlp-06-claude-plain-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6138,6 +6493,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "7993d7ea93028db1a5c1d484580411841adf1c79ab6024cd9bbfdd7eab385ee7",
     "request_id": "r-g-nlp-06-claude-plain-gemini",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6155,6 +6511,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "d95931e1ec3e13f4a40cc28222b2c20e06d154d19ee05b6d951979a5006fd0d4",
     "request_id": "r-g-nlp-06-codex-checklist-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6174,6 +6531,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "d95931e1ec3e13f4a40cc28222b2c20e06d154d19ee05b6d951979a5006fd0d4",
     "request_id": "r-g-nlp-06-codex-checklist-gemini",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6191,6 +6549,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "f3870ea932af4adb683018ab0546369ba537765a576906e4e817a17d3aa20b56",
     "request_id": "r-g-nlp-06-codex-plain-claude",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6210,6 +6569,7 @@
     "model_requested": "gemini-3-flash-preview",
     "prompt_sha256": "f3870ea932af4adb683018ab0546369ba537765a576906e4e817a17d3aa20b56",
     "request_id": "r-g-nlp-06-codex-plain-gemini",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6227,6 +6587,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
     "request_id": "r-g-nlp-06-gemini-checklist-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6245,6 +6606,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "92b741fef6aaff30fb10f63e443590b8ecf606af4eb529c508dda09f41f7d1bc",
     "request_id": "r-g-nlp-06-gemini-checklist-codex",
+    "run_date_utc": "2026-11-18",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6261,6 +6623,7 @@
     "model": "claude-opus-5-5",
     "prompt_sha256": "0a89ee900be70d7d949b29b200b1b70396c120966fb3e46bf2c962e8fad7702b",
     "request_id": "r-g-nlp-06-gemini-plain-claude",
+    "run_date_utc": "2026-11-17",
     "split": "test",
     "status": "complete",
     "usage": {
@@ -6279,6 +6642,7 @@
     "model": "gpt-6.1-sol",
     "prompt_sha256": "0a89ee900be70d7d949b29b200b1b70396c120966fb3e46bf2c962e8fad7702b",
     "request_id": "r-g-nlp-06-gemini-plain-codex",
+    "run_date_utc": "2026-11-19",
     "split": "test",
     "status": "complete",
     "usage": {

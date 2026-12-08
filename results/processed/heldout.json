@@ -4235,6 +4235,11 @@
       }
     }
   },
+  "paired_sign_flip": {
+    "assignments": 4096,
+    "n_papers": 12,
+    "two_sided_p": 0.3671875
+  },
   "paper_effects": [
     {
       "difference": -1.6666666666666667,
@@ -4315,6 +4320,53 @@
     },
     "penalized_designs": [],
     "status": "complete"
+  },
+  "posthoc_length_score": {
+    "claude": {
+      "by_generator": {
+        "codex": {
+          "n": 24,
+          "r": 0.031902519481328814
+        },
+        "gemini": {
+          "n": 24,
+          "r": -0.038531785208701826
+        }
+      },
+      "generator_centered_r": -0.019162416701054747,
+      "n": 48,
+      "pooled_r": 0.7223199201867044
+    },
+    "codex": {
+      "by_generator": {
+        "claude": {
+          "n": 24,
+          "r": 0.11987731237692065
+        },
+        "gemini": {
+          "n": 24,
+          "r": -0.41428788479574163
+        }
+      },
+      "generator_centered_r": -0.051325267989658266,
+      "n": 48,
+      "pooled_r": 0.6959170383539354
+    },
+    "gemini": {
+      "by_generator": {
+        "claude": {
+          "n": 24,
+          "r": 0.3186643269513013
+        },
+        "codex": {
+          "n": 24,
+          "r": 0.17366396694549835
+        }
+      },
+      "generator_centered_r": 0.2615079964325561,
+      "n": 48,
+      "pooled_r": 0.37484562698409785
+    }
   },
   "primary_index": {
     "checklist": 76.80555555555556,
@@ -4664,5 +4716,135 @@
         "right_mean": 92.5
       }
     ]
+  },
+  "sensitivity_intervals": {
+    "critical": {
+      "both_fraction": {
+        "defined_draws": 2000,
+        "interval": [
+          0.0,
+          0.041666666666666664
+        ]
+      },
+      "either_fraction": {
+        "defined_draws": 2000,
+        "interval": [
+          0.08333333333333333,
+          0.2361111111111111
+        ]
+      }
+    },
+    "length": {
+      "claude": {
+        "generator_centered_r": {
+          "defined_draws": 2000,
+          "interval": [
+            -0.2798261857159385,
+            0.2852866841997869
+          ]
+        },
+        "pooled_r": {
+          "defined_draws": 2000,
+          "interval": [
+            0.6194621850024495,
+            0.8321207864804286
+          ]
+        }
+      },
+      "codex": {
+        "generator_centered_r": {
+          "defined_draws": 2000,
+          "interval": [
+            -0.30218392058669374,
+            0.19381058102505289
+          ]
+        },
+        "pooled_r": {
+          "defined_draws": 2000,
+          "interval": [
+            0.6572313271728277,
+            0.7514121121032684
+          ]
+        }
+      },
+      "gemini": {
+        "generator_centered_r": {
+          "defined_draws": 2000,
+          "interval": [
+            -0.017314616762841534,
+            0.4969117680549887
+          ]
+        },
+        "pooled_r": {
+          "defined_draws": 2000,
+          "interval": [
+            0.05617175979127387,
+            0.6356237593061098
+          ]
+        }
+      }
+    },
+    "linear_kappa": {
+      "claude/codex": {
+        "defined_draws": 2000,
+        "interval": [
+          0.16662524850894628,
+          0.6019445467897502
+        ]
+      },
+      "claude/gemini": {
+        "defined_draws": 2000,
+        "interval": [
+          0.48115361761567443,
+          0.8389261744966443
+        ]
+      },
+      "codex/gemini": {
+        "defined_draws": 2000,
+        "interval": [
+          0.028496330174058,
+          0.16666666666666663
+        ]
+      }
+    },
+    "own_minus_outside": {
+      "claude": {
+        "defined_draws": 2000,
+        "interval": [
+          0.0,
+          7.5
+        ],
+        "n_papers": 4,
+        "n_plans": 4
+      },
+      "codex": {
+        "defined_draws": 2000,
+        "interval": [
+          -12.5,
+          -7.5
+        ],
+        "n_papers": 4,
+        "n_plans": 4
+      },
+      "gemini": {
+        "defined_draws": 2000,
+        "interval": [
+          35.0,
+          50.0
+        ],
+        "n_papers": 4,
+        "n_plans": 4
+      }
+    },
+    "resamples": 2000,
+    "seed": 5063,
+    "shared_judge_claude_minus_codex": {
+      "defined_draws": 2000,
+      "interval": [
+        0.4166666666666714,
+        6.25
+      ]
+    },
+    "unit": "paper within field"
   }
 }

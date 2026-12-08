@@ -86,3 +86,25 @@ def test_audit_contrast_uses_both_cross_scores_for_same_design():
     assert result['groups']['all']['mean_index_delta'] == 15
     assert result['groups']['all']['mean_critical_delta'] == -.5
     assert result['groups']['all']['n'] == 6
+
+
+def test_resampled_papers_keep_conditions_and_field_counts_together():
+    from collections import Counter
+    import numpy as np
+    from design_eval.heldout import paper_draws
+
+    rows = [{'field': field, 'paper_id': field + str(i), 'condition': cond}
+            for field in ('forecasting', 'nlp') for i in range(2)
+            for cond in ('plain', 'checklist')]
+    for sample in paper_draws(rows, np.random.default_rng(5063), 10):
+        assert Counter(r['field'] for r in sample) == {'forecasting': 4, 'nlp': 4}
+        counts = Counter((r['paper_id'], r['condition']) for r in sample)
+        for r in rows:
+            assert counts[r['paper_id'], 'plain'] == counts[r['paper_id'], 'checklist']
+
+
+def test_two_sided_sign_flip_counts_ties_at_the_observed_difference():
+    from design_eval.heldout import paired_sign_flip
+
+    result = paired_sign_flip([{'difference': x} for x in (2, 2, 0)])
+    assert result == {'n_papers': 3, 'assignments': 8, 'two_sided_p': .5}

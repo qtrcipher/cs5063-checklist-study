@@ -1,8 +1,10 @@
 """Held-out descriptive analyses on the frozen design, rating and control cells."""
-from collections import Counter
-from itertools import combinations
-from statistics import mean
+from collections import Counter, defaultdict
+from itertools import combinations, product
+from statistics import StatisticsError, correlation, mean
 import re
+
+import numpy as np
 
 from .analysis import audit_index, concordance
 from .common import Blocked, read_json
@@ -29,6 +31,101 @@ def ordinal_agreement(pairs):
 def condition_means(rows, value):
     means = {c: mean(value(r) for r in rows if r['condition'] == c) for c in CONDITIONS}
     return {**means, 'checklist_minus_plain': means['checklist'] - means['plain']}
+
+
+def length_score_correlations(rows):
+    """Describe the post-hoc word count association for each outside judge."""
+    def pearson(words, scores):
+        try:
+            return correlation(words, scores)
+        except StatisticsError:
+            return None  # Constant margins or fewer than two observations.
+
+    results = {}
+    for judge in FAMILIES:
+        all_words, all_scores = [], []
+        centered_words, centered_scores = [], []
+        groups = {}
+        for generator in FAMILIES:
+            group = [r for r in rows if r['generator'] == generator and judge in r['cross']]
+            if not group:
+                continue
+            words = [r['words'] for r in group]
+            scores = [r['cross'][judge]['index'] for r in group]
+            groups[generator] = {'n': len(group), 'r': pearson(words, scores)}
+            all_words.extend(words)
+            all_scores.extend(scores)
+            mean_words, mean_score = mean(words), mean(scores)
+            centered_words.extend(w - mean_words for w in words)
+            centered_scores.extend(s - mean_score for s in scores)
+        results[judge] = {'n': len(all_words), 'pooled_r': pearson(all_words, all_scores),
+                          'generator_centered_r': pearson(centered_words, centered_scores),
+                          'by_generator': groups}
+    return results
+
+
+def paper_draws(rows, rng, count):
+    """Resample papers within field, retaining all rows for each sampled paper."""
+    strata = defaultdict(lambda: defaultdict(list))
+    for row in rows:
+        strata[row['field']][row['paper_id']].append(row)
+    blocks = [list(papers.values()) for papers in strata.values()]
+    for _ in range(count):
+        sample = []
+        for papers in blocks:
+            for i in rng.integers(len(papers), size=len(papers)):
+                sample.extend(papers[i])
+        yield sample
+
+
+def sensitivity_intervals(rows, seed=5063, draws=2000):
+    def interval(values):
+        defined = [v for v in values if v is not None]
+        return {'interval': np.quantile(defined, [.025, .975]).tolist() if defined else None,
+                'defined_draws': len(defined)}
+
+    rng = np.random.default_rng(seed)
+    lengths = {j: defaultdict(list) for j in FAMILIES}
+    kappas = defaultdict(list)
+    critical = defaultdict(list)
+    shared = []
+    for sample in paper_draws(rows, rng, draws):
+        for judge, stats in length_score_correlations(sample).items():
+            for key in ('pooled_r', 'generator_centered_r'):
+                lengths[judge][key].append(stats[key])
+        agreement = consistency(sample)
+        for pair, stats in agreement['agreement'].items():
+            kappas[pair].append(stats['all_checks']['linear_kappa'])
+        for key in ('both_fraction', 'either_fraction'):
+            critical[key].append(agreement['critical'][key])
+        # Both generator groups contain the same sampled papers and prompts.
+        means = [mean(r['cross']['gemini']['index'] for r in sample if r['generator'] == g)
+                 for g in ('claude', 'codex')]
+        shared.append(means[0] - means[1])
+
+    audit = {}
+    for family in FAMILIES:
+        subset = [r for r in rows if r['generator'] == family and r['own'] is not None]
+        differences = [mean(r['own']['index'] - r['index'] for r in sample)
+                       for sample in paper_draws(subset, rng, draws)]
+        audit[family] = {'n_plans': len(subset), 'n_papers': len({r['paper_id'] for r in subset}),
+                         **interval(differences)}
+    return {'unit': 'paper within field', 'resamples': draws, 'seed': seed,
+            'own_minus_outside': audit,
+            'length': {j: {k: interval(v) for k, v in stats.items()} for j, stats in lengths.items()},
+            'linear_kappa': {pair: interval(v) for pair, v in kappas.items()},
+            'critical': {key: interval(v) for key, v in critical.items()},
+            'shared_judge_claude_minus_codex': interval(shared)}
+
+
+def paired_sign_flip(paper_effects):
+    """Exact two-sided sign-flip test on the twelve paired paper contrasts."""
+    effects = [r['difference'] for r in paper_effects]
+    observed = abs(sum(effects))
+    extreme = sum(abs(sum(d * s for d, s in zip(effects, signs))) >= observed - 1e-10
+                  for signs in product((-1, 1), repeat=len(effects)))
+    return {'n_papers': len(effects), 'assignments': 2 ** len(effects),
+            'two_sided_p': extreme / 2 ** len(effects)}
 
 
 def control_pairs(queue, answers, specs, summary):
@@ -329,8 +426,11 @@ def write_heldout(root, ledger, papers, controls, queue, answers, records, summa
     analysis = {'controls': targets, 'primary_index': condition_means(rows, lambda r: r['index']),
                 'paper_effects': summary['paper_effects'], 'bootstrap': summary['bootstrap'],
                 'pessimistic': pessimistic_effect(queue, answers, {r['generation_id']: r['index'] for r in rows}),
+                'sensitivity_intervals': sensitivity_intervals(rows),
+                'paired_sign_flip': paired_sign_flip(summary['paper_effects']),
                 'sensitivity': family_sensitivity(rows), 'consistency': consistency(rows),
                 'own_family': own_audit(rows), 'resources': resource_summary(rows), 'lengths': usage,
+                'posthoc_length_score': length_score_correlations(rows),
                 'coverage': coverage(ledger, records, queue, answers), 'corpus': corpus, 'models': model_ids}
     save_json(out / 'designs.json', rows)
     save_json(out / 'control-pairs.json', pairs)

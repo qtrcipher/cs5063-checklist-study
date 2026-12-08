@@ -1,0 +1,26 @@
+{
+  "models": {
+    "claude": "claude-opus-5-5",
+    "codex": "gpt-6.1-sol",
+    "gemini": "gemini-3-flash-preview"
+  },
+  "reasoning_effort": "medium",
+  "temperature": "omitted on all requests; effective provider values unobserved",
+  "sampling_seed": "unset",
+  "schedule_seed": 5063,
+  "system_prompt": "configs/profiles/subject-system.txt",
+  "task_templates": "prompts/",
+  "visible_token_targets": {
+    "generation": 1200,
+    "rating": 1200,
+    "control": 600
+  },
+  "max_output_tokens": {
+    "claude": "no explicit request cap",
+    "codex": "no explicit request cap",
+    "gemini": 16384
+  },
+  "gemini_cap_includes_thinking": true,
+  "completed_runs_per_scheduled_cell": 1,
+  "run_dates": "results/replacement-raw/attempts.json, run_date_utc"
+}

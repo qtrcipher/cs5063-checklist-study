@@ -3,6 +3,7 @@
   "input_hashes": {
     "configs/profiles/subject-system.txt": "e503993016e117a739b086e9dd9039274cafd9de75b28d36c6111c10c113b574",
     "configs/request-schedule.json": "a82868eb672a3c5a9ac0439da671459e5ea39e6f82f1b8982bbe740ffb8afa71",
+    "configs/run-settings.json": "0febd270c3729ceed1c38ffc49ac9a06f4d7e465ab51721fc84eafcb27a3c794",
     "data/PROVENANCE.md": "0228d15d59e47c64982a0931c567d32f5b0d2ca266d64ad0161d1cda1cc08586",
     "data/controls/specs.json": "ce0f82aaed5f62e01833a389b0b4e7067bdfe70ac0889a3e0bcc273e6e5d61d8",
     "data/manifest.json": "67fb310152f15a093a87336846a62d7465af4a1a8d65cc52389bf4fcf7e4550c",
@@ -65,7 +66,7 @@
     "results/replacement-raw/a-g-nlp-04-claude-checklist/result.json": "fa3fe6fa3aec33b417a41df18f732cda5d3bfb9444c785a9fce728172c505d93",
     "results/replacement-raw/a-g-nlp-05-codex-checklist/result.json": "0cfee440a8848d25363169860d46848ad0c39800e1f0f257d5f7ebdb006958bc",
     "results/replacement-raw/a-g-nlp-06-gemini-checklist/result.json": "b03f95ac801b38002aea55602a4df1e846fb4b72678837bab826194865d15b7e",
-    "results/replacement-raw/attempts.json": "231f752e7c2d4f054c2ce772170f246d5b24d1b95f83a7f0baf69bd1478681dc",
+    "results/replacement-raw/attempts.json": "9a51a995cc04aa56ab0db02371d33b6b63317bc88ac128c2748129927fd70364",
     "results/replacement-raw/c-013f46c45664aa44/result.json": "8ff5d571fac3724017ad610b85a6bc46709bdf223487c1bb8217f1edbf539053",
     "results/replacement-raw/c-01bce347cb4c8faa/result.json": "b6fd3f428fd2ecb027fe0c72dde29bf62f85c8696ff9a0feb2a05eb495cf17b2",
     "results/replacement-raw/c-02b2ad7ad7d50ae3/result.json": "b0c3027875b558790eeb812ce53313129ba3a55a849c4ed11d732199f4493b87",
